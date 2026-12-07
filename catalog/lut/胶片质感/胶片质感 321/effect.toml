@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-fujixtransiii-cube"
+name = "胶片质感 321"
+kind = "filter"
+category = "胶片质感"
+order = 320
+description = "G'MIC 调色预设 fujixtransiii_cube · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

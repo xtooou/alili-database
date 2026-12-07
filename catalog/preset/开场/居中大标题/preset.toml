@@ -1,0 +1,13 @@
+id = "alili.cn.4.01"
+name = "居中大标题"
+language = "Chinese"
+order = 131
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 900
+fontSize = 0.17
+color = "#FFFFFF"
+strokeWidth = 0.016
+strokeColor = "#000000"
+content = "第一集"

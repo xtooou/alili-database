@@ -1,0 +1,25 @@
+format = 2
+
+[effect]
+id = "alili.tr-smoothup"
+name = "平滑上"
+version = 2
+kind = "transition"
+category = "滑动"
+order = 29
+intensity = "soft"
+description = "ffmpeg 原生转场 · smoothup"
+
+[[param]]
+key = "soft"
+label = "边缘柔和"
+type = "float"
+min = 0.001
+max = 0.35
+default = 0.08
+step = 0.001
+
+[transition]
+fallback = "cross-fade"
+xfade = "smoothup"
+entry = "effect.wgsl"

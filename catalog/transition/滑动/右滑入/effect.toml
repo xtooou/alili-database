@@ -1,0 +1,25 @@
+format = 2
+
+[effect]
+id = "alili.tr-slideright"
+name = "右滑入"
+version = 2
+kind = "transition"
+category = "滑动"
+order = 24
+intensity = "soft"
+description = "ffmpeg 原生转场 · slideright"
+
+[[param]]
+key = "soft"
+label = "边缘柔和"
+type = "float"
+min = 0.001
+max = 0.35
+default = 0.08
+step = 0.001
+
+[transition]
+fallback = "cross-fade"
+xfade = "slideright"
+entry = "effect.wgsl"

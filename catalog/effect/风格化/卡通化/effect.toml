@@ -1,0 +1,33 @@
+format = 2
+
+[effect]
+id = "alili.sty-cartoon"
+name = "卡通化"
+version = 2
+kind = "effect"
+category = "风格化"
+order = 72
+intensity = "amount"
+description = "色块量化加边缘压暗，做出动画片质感。"
+
+[[param]]
+key = "amount"
+label = "强度"
+type = "float"
+min = 0.0
+max = 1.0
+default = 0.8
+step = 0.01
+
+[[param]]
+key = "levels"
+label = "色阶"
+type = "float"
+min = 2.0
+max = 12.0
+default = 5.0
+step = 1.0
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

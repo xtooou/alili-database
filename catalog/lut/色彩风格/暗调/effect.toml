@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-dark-man-x"
+name = "暗调"
+kind = "filter"
+category = "色彩风格"
+order = 325
+description = "G'MIC 调色预设 dark_man_x · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

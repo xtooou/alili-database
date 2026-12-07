@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-fuji-astia-100-generic"
+name = "富士阿斯蒂亚通用100"
+kind = "filter"
+category = "胶片质感"
+order = 138
+description = "G'MIC 调色预设 fuji_astia_100_generic · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

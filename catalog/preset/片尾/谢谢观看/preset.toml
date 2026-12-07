@@ -1,0 +1,13 @@
+id = "alili.cn.5.01"
+name = "谢谢观看"
+language = "Chinese"
+order = 141
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 700
+fontSize = 0.13
+color = "#FFFFFF"
+strokeWidth = 0.01
+strokeColor = "#000000"
+content = "谢谢观看"

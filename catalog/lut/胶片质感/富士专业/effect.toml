@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-fuji-xtrans-iii-pro-neg-hi"
+name = "富士专业"
+kind = "filter"
+category = "胶片质感"
+order = 315
+description = "G'MIC 调色预设 fuji_xtrans_iii_pro_neg_hi · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

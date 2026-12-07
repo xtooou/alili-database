@@ -1,0 +1,24 @@
+format = 2
+
+[effect]
+id = "alili.blur-radial"
+name = "径向模糊"
+version = 2
+kind = "effect"
+category = "模糊特效"
+order = 41
+intensity = "amount"
+description = "沿画面中心向外拉出速度线，强调冲刺感。"
+
+[[param]]
+key = "amount"
+label = "强度"
+type = "float"
+min = 0.0
+max = 1.0
+default = 0.45
+step = 0.01
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

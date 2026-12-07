@@ -1,0 +1,14 @@
+id = "alili.cn.3.01"
+name = "快乐体花字"
+language = "Chinese"
+order = 121
+font = "站酷快乐体.ttf"
+
+[style]
+fontFamily = "ZCOOL KuaiLe"
+fontWeight = 400
+fontSize = 0.13
+color = "#FFB300"
+strokeWidth = 0.011
+strokeColor = "#FFFFFF"
+content = "划重点"

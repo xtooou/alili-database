@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-faded-print"
+name = "褪色正片"
+kind = "filter"
+category = "胶片质感"
+order = 698
+description = "G'MIC 调色预设 faded_print · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

@@ -1,0 +1,42 @@
+format = 2
+
+[effect]
+id = "alili.glitch-jitter"
+name = "行抖动"
+version = 2
+kind = "effect"
+category = "故障特效"
+order = 24
+intensity = "amount"
+description = "每一行单独左右跳动，做出录像带跟踪失锁的样子。"
+
+[[param]]
+key = "amount"
+label = "强度"
+type = "float"
+min = 0.0
+max = 1.0
+default = 0.35
+step = 0.01
+
+[[param]]
+key = "lines"
+label = "行数"
+type = "float"
+min = 20.0
+max = 400.0
+default = 120.0
+step = 1.0
+
+[[param]]
+key = "speed"
+label = "速度"
+type = "float"
+min = 0.0
+max = 40.0
+default = 12.0
+step = 0.1
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

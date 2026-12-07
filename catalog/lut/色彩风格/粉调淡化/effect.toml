@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-pink-fade"
+name = "粉调淡化"
+kind = "filter"
+category = "色彩风格"
+order = 632
+description = "G'MIC 调色预设 pink_fade · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

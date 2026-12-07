@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-fuji-fp-3000b-negative"
+name = "富士负片 7"
+kind = "filter"
+category = "复古怀旧"
+order = 419
+description = "G'MIC 调色预设 fuji_fp-3000b_negative · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

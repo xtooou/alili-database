@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-fuji-neopan-1600-5"
+name = "富士尼奥潘1600 4"
+kind = "filter"
+category = "胶片质感"
+order = 544
+description = "G'MIC 调色预设 fuji_neopan_1600_- · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

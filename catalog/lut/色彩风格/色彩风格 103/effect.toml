@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-cineblue"
+name = "色彩风格 103"
+kind = "filter"
+category = "色彩风格"
+order = 102
+description = "G'MIC 调色预设 cineblue · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-fuji-xtrans-iii-mono"
+name = "富士单色 4"
+kind = "filter"
+category = "胶片质感"
+order = 314
+description = "G'MIC 调色预设 fuji_xtrans_iii_mono · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

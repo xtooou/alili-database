@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-uzbek-marriage"
+name = "胶片质感 717"
+kind = "filter"
+category = "胶片质感"
+order = 716
+description = "G'MIC 调色预设 uzbek_marriage · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

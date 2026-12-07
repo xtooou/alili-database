@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-orange-dark-4"
+name = "橙暗调"
+kind = "filter"
+category = "色彩风格"
+order = 83
+description = "G'MIC 调色预设 orange_dark_4 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

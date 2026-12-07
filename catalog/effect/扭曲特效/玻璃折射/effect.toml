@@ -1,0 +1,33 @@
+format = 2
+
+[effect]
+id = "alili.dist-glass"
+name = "玻璃折射"
+version = 2
+kind = "effect"
+category = "扭曲特效"
+order = 112
+intensity = "amount"
+description = "整片被不规则地推挤，像隔着一块毛玻璃看。"
+
+[[param]]
+key = "amount"
+label = "幅度"
+type = "float"
+min = 0.0
+max = 0.12
+default = 0.03
+step = 0.001
+
+[[param]]
+key = "scale"
+label = "格子"
+type = "float"
+min = 4.0
+max = 60.0
+default = 16.0
+step = 1.0
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

@@ -1,0 +1,15 @@
+id = "alili.cn.2.08"
+name = "文楷字幕"
+language = "Chinese"
+order = 118
+font = "霞鹜文楷.ttf"
+offsetY = 0.32
+
+[style]
+fontFamily = "霞鹜文楷"
+fontWeight = 400
+fontSize = 0.08
+color = "#FFFFFF"
+strokeWidth = 0.007
+strokeColor = "#000000"
+content = "这一段话要打字幕"

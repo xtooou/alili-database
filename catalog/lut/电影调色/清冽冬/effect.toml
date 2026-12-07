@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-crispwinter"
+name = "清冽冬"
+kind = "filter"
+category = "电影调色"
+order = 172
+description = "G'MIC 调色预设 crispwinter · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-rollei-ortho-25"
+name = "禄来25"
+kind = "filter"
+category = "黑白单色"
+order = 134
+description = "G'MIC 调色预设 rollei_ortho_25 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-expired-69"
+name = "过期卷69"
+kind = "filter"
+category = "胶片质感"
+order = 697
+description = "G'MIC 调色预设 expired_69 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

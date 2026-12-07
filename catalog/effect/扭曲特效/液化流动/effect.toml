@@ -1,0 +1,42 @@
+format = 2
+
+[effect]
+id = "alili.dist-liquefy"
+name = "液化流动"
+version = 2
+kind = "effect"
+category = "扭曲特效"
+order = 34
+intensity = "amount"
+description = "画面被两组合成波推着缓慢流动，像隔着热气看。"
+
+[[param]]
+key = "amount"
+label = "幅度"
+type = "float"
+min = 0.0
+max = 0.1
+default = 0.025
+step = 0.001
+
+[[param]]
+key = "scale"
+label = "密度"
+type = "float"
+min = 1.0
+max = 20.0
+default = 5.0
+step = 0.1
+
+[[param]]
+key = "speed"
+label = "速度"
+type = "float"
+min = 0.0
+max = 6.0
+default = 0.8
+step = 0.05
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

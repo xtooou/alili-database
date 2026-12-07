@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-ilford-xp-2"
+name = "依尔福"
+kind = "filter"
+category = "黑白单色"
+order = 123
+description = "G'MIC 调色预设 ilford_xp_2 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

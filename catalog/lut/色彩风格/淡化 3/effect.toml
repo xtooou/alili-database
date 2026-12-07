@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-smooth-fade"
+name = "淡化 3"
+kind = "filter"
+category = "色彩风格"
+order = 640
+description = "G'MIC 调色预设 smooth_fade · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

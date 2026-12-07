@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-kodak-2393-cuspclip"
+name = "柯达2393 3"
+kind = "filter"
+category = "胶片质感"
+order = 733
+description = "G'MIC 调色预设 kodak_2393_cuspclip · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

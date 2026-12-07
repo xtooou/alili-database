@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-latesunset"
+name = "迟暮"
+kind = "filter"
+category = "电影调色"
+order = 182
+description = "G'MIC 调色预设 latesunset · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

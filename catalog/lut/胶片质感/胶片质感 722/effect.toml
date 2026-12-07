@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-pixlsus-cube"
+name = "胶片质感 722"
+kind = "filter"
+category = "胶片质感"
+order = 721
+description = "G'MIC 调色预设 pixlsus_cube · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

@@ -1,0 +1,14 @@
+id = "alili.cn.2.06"
+name = "小字说明"
+language = "Chinese"
+order = 116
+offsetY = 0.36
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 400
+fontSize = 0.055
+color = "#E8E8E8"
+strokeWidth = 0.005
+strokeColor = "#000000"
+content = "这一段话要打字幕"

@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-faux-infrared-color-r0b"
+name = "红外 5"
+kind = "filter"
+category = "色彩风格"
+order = 675
+description = "G'MIC 调色预设 faux_infrared_color_r0b · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

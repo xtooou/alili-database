@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-cine-11"
+name = "电影11"
+kind = "filter"
+category = "风景调色"
+order = 200
+description = "G'MIC 调色预设 cine-11 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

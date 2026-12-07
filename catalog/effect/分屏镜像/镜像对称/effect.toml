@@ -1,0 +1,33 @@
+format = 2
+
+[effect]
+id = "alili.split-mirror"
+name = "镜像对称"
+version = 2
+kind = "effect"
+category = "分屏镜像"
+order = 93
+intensity = "amount"
+description = "左半边原样，右半边镜像过去，做对称构图。"
+
+[[param]]
+key = "amount"
+label = "强度"
+type = "float"
+min = 0.0
+max = 1.0
+default = 1.0
+step = 0.01
+
+[[param]]
+key = "center"
+label = "中心"
+type = "float"
+min = 0.0
+max = 1.0
+default = 0.5
+step = 0.01
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

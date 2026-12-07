@@ -1,0 +1,24 @@
+format = 2
+
+[effect]
+id = "alili.tex-noise"
+name = "彩色噪点"
+version = 2
+kind = "effect"
+category = "纹理噪点"
+order = 62
+intensity = "amount"
+description = "三通道各走各的随机噪点，冷色偏重。"
+
+[[param]]
+key = "amount"
+label = "强度"
+type = "float"
+min = 0.0
+max = 1.0
+default = 0.4
+step = 0.01
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

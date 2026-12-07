@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-agressive-highligjtes-recovery-5"
+name = "强烈恢复"
+kind = "filter"
+category = "色彩风格"
+order = 26
+description = "G'MIC 调色预设 agressive_highligjtes_recovery_5 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

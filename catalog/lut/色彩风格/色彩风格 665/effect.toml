@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-analogfx-anno-1870-color"
+name = "色彩风格 665"
+kind = "filter"
+category = "色彩风格"
+order = 664
+description = "G'MIC 调色预设 analogfx_anno_1870_color · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

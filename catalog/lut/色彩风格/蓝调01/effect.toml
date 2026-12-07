@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-blue-shadows-01"
+name = "蓝调01"
+kind = "filter"
+category = "色彩风格"
+order = 30
+description = "G'MIC 调色预设 blue_shadows_01 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

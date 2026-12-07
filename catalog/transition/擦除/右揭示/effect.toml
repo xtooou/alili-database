@@ -1,0 +1,25 @@
+format = 2
+
+[effect]
+id = "alili.tr-revealright"
+name = "右揭示"
+version = 2
+kind = "transition"
+category = "擦除"
+order = 20
+intensity = "soft"
+description = "ffmpeg 原生转场 · revealright"
+
+[[param]]
+key = "soft"
+label = "边缘柔和"
+type = "float"
+min = 0.001
+max = 0.35
+default = 0.08
+step = 0.001
+
+[transition]
+fallback = "cross-fade"
+xfade = "revealright"
+entry = "effect.wgsl"

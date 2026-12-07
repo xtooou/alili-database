@@ -1,0 +1,33 @@
+format = 2
+
+[effect]
+id = "alili.dist-bulge"
+name = "球面凸起"
+version = 2
+kind = "effect"
+category = "扭曲特效"
+order = 32
+intensity = "amount"
+description = "把中心顶起来像放大镜，负值则凹陷。"
+
+[[param]]
+key = "amount"
+label = "强度"
+type = "float"
+min = -1.0
+max = 1.0
+default = 0.55
+step = 0.01
+
+[[param]]
+key = "radius"
+label = "半径"
+type = "float"
+min = 0.05
+max = 1.0
+default = 0.45
+step = 0.01
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

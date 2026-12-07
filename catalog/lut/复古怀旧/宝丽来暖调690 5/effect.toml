@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-polaroid-690-warm-5"
+name = "宝丽来暖调690 5"
+kind = "filter"
+category = "复古怀旧"
+order = 459
+description = "G'MIC 调色预设 polaroid_690_warm_- · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

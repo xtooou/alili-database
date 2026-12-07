@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-agfa-vista-200"
+name = "爱克发维斯塔200"
+kind = "filter"
+category = "胶片质感"
+order = 488
+description = "G'MIC 调色预设 agfa_vista_200 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

@@ -1,0 +1,33 @@
+format = 2
+
+[effect]
+id = "alili.sty-posterize"
+name = "海报分层"
+version = 2
+kind = "effect"
+category = "风格化"
+order = 73
+intensity = "levels"
+description = "把连续色调压成有限色阶，像印刷海报。"
+
+[[param]]
+key = "levels"
+label = "色阶"
+type = "float"
+min = 2.0
+max = 16.0
+default = 6.0
+step = 1.0
+
+[[param]]
+key = "amount"
+label = "强度"
+type = "float"
+min = 0.0
+max = 1.0
+default = 1.0
+step = 0.01
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

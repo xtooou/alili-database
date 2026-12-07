@@ -1,0 +1,15 @@
+id = "alili.cn.1.07"
+name = "得意黑倾斜"
+language = "Chinese"
+order = 107
+font = "得意黑.ttf"
+
+[style]
+fontFamily = "得意黑"
+fontWeight = 700
+fontSize = 0.14
+color = "#FFFFFF"
+italic = true
+strokeWidth = 0.012
+strokeColor = "#000000"
+content = "开场大片"

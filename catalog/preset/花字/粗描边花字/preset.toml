@@ -1,0 +1,13 @@
+id = "alili.cn.3.03"
+name = "粗描边花字"
+language = "Chinese"
+order = 123
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 900
+fontSize = 0.14
+color = "#FFFFFF"
+strokeWidth = 0.022
+strokeColor = "#FF2E63"
+content = "划重点"

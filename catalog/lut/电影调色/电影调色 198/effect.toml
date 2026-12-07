@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-creative-cube"
+name = "电影调色 198"
+kind = "filter"
+category = "电影调色"
+order = 197
+description = "G'MIC 调色预设 creative_cube · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

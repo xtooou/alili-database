@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-lomography-redscale-100"
+name = "胶片质感 500"
+kind = "filter"
+category = "胶片质感"
+order = 499
+description = "G'MIC 调色预设 lomography_redscale_100 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

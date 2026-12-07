@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-fuji-3510-constlclip"
+name = "富士3510"
+kind = "filter"
+category = "胶片质感"
+order = 722
+description = "G'MIC 调色预设 fuji_3510_constlclip · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

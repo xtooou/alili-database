@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-kodak-tmax-3200"
+name = "柯达3200"
+kind = "filter"
+category = "胶片质感"
+order = 530
+description = "G'MIC 调色预设 kodak_tmax_3200 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

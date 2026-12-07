@@ -1,0 +1,12 @@
+id = "alili.cn.1.06"
+name = "细体极简"
+language = "Chinese"
+order = 106
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 400
+fontSize = 0.12
+color = "#F5F5F5"
+tracking = 0.02
+content = "开场大片"

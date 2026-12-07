@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-cinematic-02"
+name = "电影感02"
+kind = "filter"
+category = "色彩风格"
+order = 602
+description = "G'MIC 调色预设 cinematic_02 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

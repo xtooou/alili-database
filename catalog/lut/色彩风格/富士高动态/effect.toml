@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-fuji-hdr"
+name = "富士高动态"
+kind = "filter"
+category = "色彩风格"
+order = 15
+description = "G'MIC 调色预设 fuji_hdr · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

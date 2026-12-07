@@ -1,0 +1,13 @@
+id = "alili.cn.5.02"
+name = "求关注"
+language = "Chinese"
+order = 142
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 800
+fontSize = 0.12
+color = "#FFE14D"
+strokeWidth = 0.012
+strokeColor = "#1A1A1A"
+content = "谢谢观看"

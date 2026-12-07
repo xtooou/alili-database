@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-kodak-t-max-100"
+name = "柯达100"
+kind = "filter"
+category = "黑白单色"
+order = 126
+description = "G'MIC 调色预设 kodak_t-max_100 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

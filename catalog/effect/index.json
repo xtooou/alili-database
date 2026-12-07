@@ -1,0 +1,909 @@
+{
+ "type": "effect",
+ "name": "画面特效",
+ "total": 82,
+ "items": [
+  {
+   "name": "体积光线",
+   "category": "光影特效",
+   "asset": "catalog/effect/光影特效/体积光线/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1228,
+   "sha256": "154faef4aa697faf2d518c402efce28f60c099dbaca706c18767ac9dd3d861c2"
+  },
+  {
+   "name": "光斑颗粒",
+   "category": "光影特效",
+   "asset": "catalog/effect/光影特效/光斑颗粒/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1429,
+   "sha256": "3bc02256f15f176ef3b03a57580180c06427a6ebc8e7f907fa8d333c1e0aabbb"
+  },
+  {
+   "name": "光束扫过",
+   "category": "光影特效",
+   "asset": "catalog/effect/光影特效/光束扫过/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1034,
+   "sha256": "0fcd449453e3f523140a4d05747906534e78510fbe73efca0bff37ab1b00485e"
+  },
+  {
+   "name": "星光闪烁",
+   "category": "光影特效",
+   "asset": "catalog/effect/光影特效/星光闪烁/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1161,
+   "sha256": "9e6eff4ab175e9ac79466740662969eeef64ec40a0de471a811254e4f4b7d2f3"
+  },
+  {
+   "name": "星芒",
+   "category": "光影特效",
+   "asset": "catalog/effect/光影特效/星芒/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1162,
+   "sha256": "e0254b17d3c462cee421485e355e510c2d15d82029963b0510ce0c8a0b94ff25"
+  },
+  {
+   "name": "柔光晕影",
+   "category": "光影特效",
+   "asset": "catalog/effect/光影特效/柔光晕影/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 898,
+   "sha256": "adf2c91db1d2c4f92851f8e0976924b995f6dd9c852c58daf9bbd8ed952579fe"
+  },
+  {
+   "name": "漏光",
+   "category": "光影特效",
+   "asset": "catalog/effect/光影特效/漏光/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1269,
+   "sha256": "c9b7f9b784dd4578a13eab41f5d4f85507df63b5d42c6d7b82cc0e172f228691"
+  },
+  {
+   "name": "辉光溢出",
+   "category": "光影特效",
+   "asset": "catalog/effect/光影特效/辉光溢出/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1271,
+   "sha256": "6fbf88656c5df7ca4621c106ffd3c64a5fb8a4a0b1104fb6331c0d9b630ab164"
+  },
+  {
+   "name": "逆光",
+   "category": "光影特效",
+   "asset": "catalog/effect/光影特效/逆光/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 836,
+   "sha256": "a3c20c35eaf4cd17fad7087396ccb2d0673bc3995e5d06a379be54390de16e67"
+  },
+  {
+   "name": "镜头光斑",
+   "category": "光影特效",
+   "asset": "catalog/effect/光影特效/镜头光斑/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1113,
+   "sha256": "a7d77457735efbb3cfac746a4061557ae887ff25703d26a1ea328e3c6e1b8c49"
+  },
+  {
+   "name": "镜头脏污",
+   "category": "光影特效",
+   "asset": "catalog/effect/光影特效/镜头脏污/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1032,
+   "sha256": "57e40eed1b99082ea71d3df431c5feb39e51fb2f08ab962f77de536001535c5f"
+  },
+  {
+   "name": "万花筒",
+   "category": "分屏镜像",
+   "asset": "catalog/effect/分屏镜像/万花筒/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1039,
+   "sha256": "bde473044e00117315c93aa89dd87382af3df1fa8c57b405f45e2bfa2b710a26"
+  },
+  {
+   "name": "上下分屏",
+   "category": "分屏镜像",
+   "asset": "catalog/effect/分屏镜像/上下分屏/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 768,
+   "sha256": "c33d9dc9c5e8bb8932629498555099e08a50420669032052aa9b0b4d306e55b7"
+  },
+  {
+   "name": "上下镜像",
+   "category": "分屏镜像",
+   "asset": "catalog/effect/分屏镜像/上下镜像/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 843,
+   "sha256": "0bee12160928b2cde30ab01e2daa9c3998214421ed305e139a2c5831dd109cc5"
+  },
+  {
+   "name": "九宫格",
+   "category": "分屏镜像",
+   "asset": "catalog/effect/分屏镜像/九宫格/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 714,
+   "sha256": "29589f14ed2da59ee09f5aa3b248821268cf54a4e07c0621b046283c71f87bd2"
+  },
+  {
+   "name": "四宫格",
+   "category": "分屏镜像",
+   "asset": "catalog/effect/分屏镜像/四宫格/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 799,
+   "sha256": "64c59eeb505e84d0520a9fef5e25a165a98b75d42a33c05f0e681a77f1a4c234"
+  },
+  {
+   "name": "左右分屏",
+   "category": "分屏镜像",
+   "asset": "catalog/effect/分屏镜像/左右分屏/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 787,
+   "sha256": "c529d6cdecb3022d98eb77f657db5e583f1c10f2977f4657385b83a1b097468f"
+  },
+  {
+   "name": "条纹平铺",
+   "category": "分屏镜像",
+   "asset": "catalog/effect/分屏镜像/条纹平铺/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 869,
+   "sha256": "c401023ab86129f9d9543a0d4bd965ae67b743fff6a3def7ff86f5992a2fd7d2"
+  },
+  {
+   "name": "重复平铺",
+   "category": "分屏镜像",
+   "asset": "catalog/effect/分屏镜像/重复平铺/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 726,
+   "sha256": "85088503248bc6c764a1e752a990d90649ba7e640668c4425fc62d6f039d1fd2"
+  },
+  {
+   "name": "镜像对称",
+   "category": "分屏镜像",
+   "asset": "catalog/effect/分屏镜像/镜像对称/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 850,
+   "sha256": "7b32ab88c5c1a538969890f117c3384fb1843bb4c56c362671bc6819156bc9ff"
+  },
+  {
+   "name": "卷曲",
+   "category": "扭曲特效",
+   "asset": "catalog/effect/扭曲特效/卷曲/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 780,
+   "sha256": "3ad9432d8757279bc54e83c256c104a340fe72c380a6540ce74e15b752f27fb2"
+  },
+  {
+   "name": "拖影拉伸",
+   "category": "扭曲特效",
+   "asset": "catalog/effect/扭曲特效/拖影拉伸/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1113,
+   "sha256": "21ea1e6bb7e39feb47da3dc93949182446ea07d7f83fba4c2053e53c5b010ef5"
+  },
+  {
+   "name": "梯形透视",
+   "category": "扭曲特效",
+   "asset": "catalog/effect/扭曲特效/梯形透视/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 666,
+   "sha256": "eb5c27bbef6e663a34acd5c373e8cc67aed7d92ee8dca65091a4d30b30c429a8"
+  },
+  {
+   "name": "波浪扭曲",
+   "category": "扭曲特效",
+   "asset": "catalog/effect/扭曲特效/波浪扭曲/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1256,
+   "sha256": "df196b7331c17cec9e59ac719ea65e25a71c55508e61b870f87473b3f1689992"
+  },
+  {
+   "name": "涟漪",
+   "category": "扭曲特效",
+   "asset": "catalog/effect/扭曲特效/涟漪/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1006,
+   "sha256": "6fb8577c9af1298d4e002f4c0ea32e5f5484591d2c37d1db8f436f633d84cb14"
+  },
+  {
+   "name": "液化流动",
+   "category": "扭曲特效",
+   "asset": "catalog/effect/扭曲特效/液化流动/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1082,
+   "sha256": "1d6500cbc2e5c2a373a6c1cbb65d4af041e247ef768ceda8671fb8189b0e070f"
+  },
+  {
+   "name": "漩涡",
+   "category": "扭曲特效",
+   "asset": "catalog/effect/扭曲特效/漩涡/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 952,
+   "sha256": "145608451dd1061a8e42ab4e9e223bb8544a397d825e5bd154058fbf4c56e427"
+  },
+  {
+   "name": "玻璃折射",
+   "category": "扭曲特效",
+   "asset": "catalog/effect/扭曲特效/玻璃折射/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 940,
+   "sha256": "49f54aa140e7552e85637cbeec373380883af3b2929b70bb15d44d47fa110c0b"
+  },
+  {
+   "name": "球面凸起",
+   "category": "扭曲特效",
+   "asset": "catalog/effect/扭曲特效/球面凸起/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 862,
+   "sha256": "dd07716fd54dee655aaec70bbc9a35fd41788270c2c78cf49561e2d4e9882c10"
+  },
+  {
+   "name": "镜像折叠",
+   "category": "扭曲特效",
+   "asset": "catalog/effect/扭曲特效/镜像折叠/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 904,
+   "sha256": "907c91ef1f21c6b4737875f1949a52f8e8b2c63eca198fd27fc3d6957b8f3474"
+  },
+  {
+   "name": "鱼眼",
+   "category": "扭曲特效",
+   "asset": "catalog/effect/扭曲特效/鱼眼/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 684,
+   "sha256": "e173b050ac090738535954e56027ea91ac2c3db915057f94731729f47fc85885"
+  },
+  {
+   "name": "呼吸旋转",
+   "category": "抖动动感",
+   "asset": "catalog/effect/抖动动感/呼吸旋转/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 902,
+   "sha256": "f2755a14883c129ff17575d9431405e6ddfb5ae2f61419405e98acc70e39f611"
+  },
+  {
+   "name": "呼吸缩放",
+   "category": "抖动动感",
+   "asset": "catalog/effect/抖动动感/呼吸缩放/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 803,
+   "sha256": "22fa26708d01c663bf164b70ff8cb3daac2b405fb43dfd55c572f9b4aa66ed55"
+  },
+  {
+   "name": "地震",
+   "category": "抖动动感",
+   "asset": "catalog/effect/抖动动感/地震/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 855,
+   "sha256": "b592f595f611c6024f3bbccc49565b8d129aff34c53c28f443be9fb2e089e9c6"
+  },
+  {
+   "name": "快速抖动",
+   "category": "抖动动感",
+   "asset": "catalog/effect/抖动动感/快速抖动/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 795,
+   "sha256": "71353cef336da6564e73df65239fc3e6104dd413d3dfbba28daf5a1ae92eda95"
+  },
+  {
+   "name": "横向抖动",
+   "category": "抖动动感",
+   "asset": "catalog/effect/抖动动感/横向抖动/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 760,
+   "sha256": "399129a1eaefc14e8aa2e65ec3c4425088e9184914bbbad8de91f280f7904f7c"
+  },
+  {
+   "name": "节奏抖动",
+   "category": "抖动动感",
+   "asset": "catalog/effect/抖动动感/节奏抖动/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 974,
+   "sha256": "366018eabd4879534501c0d523a027e2cb3fcc20439389a5c6c00b66cfae28e4"
+  },
+  {
+   "name": "实线描边",
+   "category": "抠像描边",
+   "asset": "catalog/effect/抠像描边/实线描边/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1417,
+   "sha256": "c9a784955def20687eb03d4e855c96d0ba02994c779f965a4625f8635bec0f46"
+  },
+  {
+   "name": "投影",
+   "category": "抠像描边",
+   "asset": "catalog/effect/抠像描边/投影/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1286,
+   "sha256": "bc54f68cef05efddff737a5409ae11ae3af8218a4695fc733acc6dd43c2f1cb5"
+  },
+  {
+   "name": "描边发光",
+   "category": "抠像描边",
+   "asset": "catalog/effect/抠像描边/描边发光/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1256,
+   "sha256": "711a06ea4301b2cd4b38558e37bede488c22adedb0dc66073960edad1a939495"
+  },
+  {
+   "name": "绿幕抠像",
+   "category": "抠像描边",
+   "asset": "catalog/effect/抠像描边/绿幕抠像/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 877,
+   "sha256": "510aa552a6651ecf7dfb1b5d4eed95e4b8b868140a0e50428e7ded71fd2edfb9"
+  },
+  {
+   "name": "信号干扰块",
+   "category": "故障特效",
+   "asset": "catalog/effect/故障特效/信号干扰块/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1204,
+   "sha256": "f9ff9eeffb112160da3e3f43b68642d9c49b4612a71999a49c5705d439d299eb"
+  },
+  {
+   "name": "像素化",
+   "category": "故障特效",
+   "asset": "catalog/effect/故障特效/像素化/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 634,
+   "sha256": "2fd04e6a3e6e6727ffb02bf5c26d232de93305eb582198651096cd2062a68296"
+  },
+  {
+   "name": "扫描线",
+   "category": "故障特效",
+   "asset": "catalog/effect/故障特效/扫描线/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 996,
+   "sha256": "6764a4cd05f9ba57fe99a0dbed11efd215eff416b60d8d41a1566abc226b012e"
+  },
+  {
+   "name": "扫描错位",
+   "category": "故障特效",
+   "asset": "catalog/effect/故障特效/扫描错位/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 928,
+   "sha256": "e9e27c2bfb1a7d47add2a8c6de1ac82388e82e5b8a8118ca371a68de0932b0f9"
+  },
+  {
+   "name": "画面撕裂",
+   "category": "故障特效",
+   "asset": "catalog/effect/故障特效/画面撕裂/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1011,
+   "sha256": "3b2100b1ceffd451ce7360f2f4f0813229d030eb89360925d47dd017f509fb2d"
+  },
+  {
+   "name": "竖向错位",
+   "category": "故障特效",
+   "asset": "catalog/effect/故障特效/竖向错位/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1193,
+   "sha256": "29c3e46d2cfefb400a3c832461a2ad138df96dc53c47354afb37a0e777eafe95"
+  },
+  {
+   "name": "老录像带",
+   "category": "故障特效",
+   "asset": "catalog/effect/故障特效/老录像带/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1221,
+   "sha256": "e29d46a63c61d6edd69e369a1150f03418ca548b67bce2a7cb612d9ca76a3a7d"
+  },
+  {
+   "name": "色块乱码",
+   "category": "故障特效",
+   "asset": "catalog/effect/故障特效/色块乱码/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1235,
+   "sha256": "b701ead2f45e48831bab2da8dec08afaf49228eea2e94288012a2aac7d0a9e75"
+  },
+  {
+   "name": "色彩色散",
+   "category": "故障特效",
+   "asset": "catalog/effect/故障特效/色彩色散/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 743,
+   "sha256": "2d7d64b600487c9717baa5d32548153ee8b5f866a4cb02016e42d8c78d863168"
+  },
+  {
+   "name": "行抖动",
+   "category": "故障特效",
+   "asset": "catalog/effect/故障特效/行抖动/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1113,
+   "sha256": "05b66ba872ebbe6bf51b10c8469059d1939567424bf1a86f37572715395985b1"
+  },
+  {
+   "name": "负片跳动",
+   "category": "故障特效",
+   "asset": "catalog/effect/故障特效/负片跳动/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 928,
+   "sha256": "9bf67a20d26cd681aff5b76b4e20b80f71e676207478e3e8c1695aaaa2eb37f5"
+  },
+  {
+   "name": "动感模糊",
+   "category": "模糊特效",
+   "asset": "catalog/effect/模糊特效/动感模糊/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1131,
+   "sha256": "59ae98f05eb72a9763611668f68a4e0927bf849fab7827c4717935eba4ed885e"
+  },
+  {
+   "name": "块状模糊",
+   "category": "模糊特效",
+   "asset": "catalog/effect/模糊特效/块状模糊/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 958,
+   "sha256": "3037408374f5957ffb1d0423ad7cce27fc25887be846abceecfbad2db5e2c166"
+  },
+  {
+   "name": "径向模糊",
+   "category": "模糊特效",
+   "asset": "catalog/effect/模糊特效/径向模糊/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 863,
+   "sha256": "90a92b3feff983458755a86c82ce68e97691fe63e7f08d65ee1dadcb778a1976"
+  },
+  {
+   "name": "旋转模糊",
+   "category": "模糊特效",
+   "asset": "catalog/effect/模糊特效/旋转模糊/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1061,
+   "sha256": "58a58b1870751f9ade450848bac010aa519d32310570d34d3a7ed51147b14db9"
+  },
+  {
+   "name": "景深虚化",
+   "category": "模糊特效",
+   "asset": "catalog/effect/模糊特效/景深虚化/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1211,
+   "sha256": "5f904779fd39b57315e991465afec0ce31752247775ca4518b1e27673c6ae760"
+  },
+  {
+   "name": "柔焦",
+   "category": "模糊特效",
+   "asset": "catalog/effect/模糊特效/柔焦/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1022,
+   "sha256": "77a4c48ff955a549d0df6db344a82d02b2704298feaed9f4802a8bde605e270c"
+  },
+  {
+   "name": "划痕",
+   "category": "纹理噪点",
+   "asset": "catalog/effect/纹理噪点/划痕/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1108,
+   "sha256": "c2df7964e2030b5216e0f6192fc8c1af6a7c128d3c5f65dd76903117efa54485"
+  },
+  {
+   "name": "布纹",
+   "category": "纹理噪点",
+   "asset": "catalog/effect/纹理噪点/布纹/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 824,
+   "sha256": "bc8934224bc842d343f16b808cd2b50135e8eb08fa426c73d44c066d3ddb9df9"
+  },
+  {
+   "name": "彩色噪点",
+   "category": "纹理噪点",
+   "asset": "catalog/effect/纹理噪点/彩色噪点/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 908,
+   "sha256": "04e4fe32033c426020955486c5b964007575df5bf81cf8ac23a5c8617be2bd92"
+  },
+  {
+   "name": "扫描纹理",
+   "category": "纹理噪点",
+   "asset": "catalog/effect/纹理噪点/扫描纹理/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 782,
+   "sha256": "28a176136add1e145fa0041d8a84d9f921d26430486d957bba998fde4aa0988e"
+  },
+  {
+   "name": "灰尘斑点",
+   "category": "纹理噪点",
+   "asset": "catalog/effect/纹理噪点/灰尘斑点/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1145,
+   "sha256": "929ad201bf2a8a9d8df9370e383ad8b516313280f6a65cbce55718d2bcf0e477"
+  },
+  {
+   "name": "纸纹",
+   "category": "纹理噪点",
+   "asset": "catalog/effect/纹理噪点/纸纹/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 888,
+   "sha256": "a863ee579bd2e215c5dbbe9d85d742596d69139310c87696a1ad896e404bc4a0"
+  },
+  {
+   "name": "老胶片",
+   "category": "纹理噪点",
+   "asset": "catalog/effect/纹理噪点/老胶片/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1275,
+   "sha256": "91879d2ec5f3b0be60c169bf30d88c0bd442c7c7d92788e84de83153813bee85"
+  },
+  {
+   "name": "胶片颗粒",
+   "category": "纹理噪点",
+   "asset": "catalog/effect/纹理噪点/胶片颗粒/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 909,
+   "sha256": "3ec10b690f15635fab13c86b80d651d81184050a9c596816719c4f40df92c211"
+  },
+  {
+   "name": "金属划纹",
+   "category": "纹理噪点",
+   "asset": "catalog/effect/纹理噪点/金属划纹/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 815,
+   "sha256": "ddc5429e93a266c5bb979687a783aa5b4aa3f68c847fce1c8087d355c32e1418"
+  },
+  {
+   "name": "彩色闪光",
+   "category": "闪光特效",
+   "asset": "catalog/effect/闪光特效/彩色闪光/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 969,
+   "sha256": "8327d402dce4b5621b74ad0b63de07fb840b4f1b8e2767c012ab7d8c996b7e63"
+  },
+  {
+   "name": "闪白",
+   "category": "闪光特效",
+   "asset": "catalog/effect/闪光特效/闪白/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 809,
+   "sha256": "4dfde41538a4c6a3c473cde92143e5045e9929f3c6555c0ad0a3d7c0b5b3f569"
+  },
+  {
+   "name": "闪黑",
+   "category": "闪光特效",
+   "asset": "catalog/effect/闪光特效/闪黑/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 783,
+   "sha256": "7a8011732de287aca95f3867b59b760f62efd634d1e51f578496093ebddd74df"
+  },
+  {
+   "name": "频闪",
+   "category": "闪光特效",
+   "asset": "catalog/effect/闪光特效/频闪/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 786,
+   "sha256": "d31f778b2567a3161deadb049dc9832b063f8e07172e01cd52554a4df626ed99"
+  },
+  {
+   "name": "像素艺术",
+   "category": "风格化",
+   "asset": "catalog/effect/风格化/像素艺术/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1070,
+   "sha256": "96a6442940b3550d33b1aa468dc7ef6d12b488c58def6b9505972258712373cc"
+  },
+  {
+   "name": "半调网点",
+   "category": "风格化",
+   "asset": "catalog/effect/风格化/半调网点/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1028,
+   "sha256": "d20452f09220a056cb3075a4d0d1f130eb4ccb8bfb6c7989dff3a4f372645d77"
+  },
+  {
+   "name": "卡通化",
+   "category": "风格化",
+   "asset": "catalog/effect/风格化/卡通化/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1297,
+   "sha256": "507d1a69a0d155e5a1f803ac1c4e2641b65661c1f13f40f342112e3675236eb8"
+  },
+  {
+   "name": "双色版画",
+   "category": "风格化",
+   "asset": "catalog/effect/风格化/双色版画/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1019,
+   "sha256": "67d5b1d187d1dc6310b036cbbba444c83780b48cb6b7fb74ca45158d04fc1d79"
+  },
+  {
+   "name": "水彩涂抹",
+   "category": "风格化",
+   "asset": "catalog/effect/风格化/水彩涂抹/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1030,
+   "sha256": "ac7b512f3677c71f870b9bc97319bd9430d04e066bcb59d9b0d23485306f9fd6"
+  },
+  {
+   "name": "油画笔触",
+   "category": "风格化",
+   "asset": "catalog/effect/风格化/油画笔触/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1143,
+   "sha256": "403adc257f0f4d919da8fbc29194c374d63a8869a81aebaeed92f4de101e4d66"
+  },
+  {
+   "name": "浮雕",
+   "category": "风格化",
+   "asset": "catalog/effect/风格化/浮雕/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1184,
+   "sha256": "d81daed958b074ae53f5ecba7e2636e3d5a714d23c7ddfc94f1629daf67be3db"
+  },
+  {
+   "name": "海报分层",
+   "category": "风格化",
+   "asset": "catalog/effect/风格化/海报分层/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 767,
+   "sha256": "1b016e9e1a9499f9403f78108b7ce3ccae592f18eedcd5510217f62854ede6d9"
+  },
+  {
+   "name": "漫画描边",
+   "category": "风格化",
+   "asset": "catalog/effect/风格化/漫画描边/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1295,
+   "sha256": "3d57d1c6c00447af6dc57948c33f02f3fd9694c1ececa6f091e26d5caa02e2ca"
+  },
+  {
+   "name": "素描线稿",
+   "category": "风格化",
+   "asset": "catalog/effect/风格化/素描线稿/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1138,
+   "sha256": "08ae608c68b3846e8335b25dbd709213ee9f18a8c49478a7b81d0c4e0352ba1c"
+  },
+  {
+   "name": "边缘发光",
+   "category": "风格化",
+   "asset": "catalog/effect/风格化/边缘发光/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 1369,
+   "sha256": "9b84445b05e8ee454c732a2a6668511ca848cfc7ad422c89ff9f4141fd20ffb9"
+  }
+ ]
+}

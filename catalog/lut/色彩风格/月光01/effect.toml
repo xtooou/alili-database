@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-moonlight-01"
+name = "月光01"
+kind = "filter"
+category = "色彩风格"
+order = 76
+description = "G'MIC 调色预设 moonlight_01 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

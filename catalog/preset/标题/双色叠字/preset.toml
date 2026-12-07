@@ -1,0 +1,13 @@
+id = "alili.cn.1.04"
+name = "双色叠字"
+language = "Chinese"
+order = 104
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 800
+fontSize = 0.13
+color = "#FFFFFF"
+strokeWidth = 0.01
+strokeColor = "#111111"
+content = "开场大片"

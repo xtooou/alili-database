@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-red-day-01"
+name = "红调日光01"
+kind = "filter"
+category = "色彩风格"
+order = 89
+description = "G'MIC 调色预设 red_day_01 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

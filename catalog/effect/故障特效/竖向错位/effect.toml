@@ -1,0 +1,42 @@
+format = 2
+
+[effect]
+id = "alili.glitch-column"
+name = "竖向错位"
+version = 2
+kind = "effect"
+category = "故障特效"
+order = 107
+intensity = "amount"
+description = "按列随机上下错位，横屏抖动变成竖屏错位。"
+
+[[param]]
+key = "amount"
+label = "强度"
+type = "float"
+min = 0.0
+max = 1.0
+default = 0.45
+step = 0.01
+
+[[param]]
+key = "columns"
+label = "列数"
+type = "float"
+min = 4.0
+max = 80.0
+default = 20.0
+step = 1.0
+
+[[param]]
+key = "speed"
+label = "速度"
+type = "float"
+min = 0.0
+max = 30.0
+default = 9.0
+step = 0.1
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

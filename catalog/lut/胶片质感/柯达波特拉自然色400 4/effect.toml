@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-kodak-portra-400-nc-4"
+name = "柯达波特拉自然色400 4"
+kind = "filter"
+category = "胶片质感"
+order = 576
+description = "G'MIC 调色预设 kodak_portra_400_nc_- · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-cinema"
+name = "色彩风格 006"
+kind = "filter"
+category = "色彩风格"
+order = 5
+description = "G'MIC 调色预设 cinema · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

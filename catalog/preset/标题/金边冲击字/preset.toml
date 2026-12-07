@@ -1,0 +1,13 @@
+id = "alili.cn.1.03"
+name = "金边冲击字"
+language = "Chinese"
+order = 103
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 800
+fontSize = 0.16
+color = "#FFE14D"
+strokeWidth = 0.018
+strokeColor = "#7A3B00"
+content = "开场大片"

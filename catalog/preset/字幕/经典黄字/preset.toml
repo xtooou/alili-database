@@ -1,0 +1,14 @@
+id = "alili.cn.2.02"
+name = "经典黄字"
+language = "Chinese"
+order = 112
+offsetY = 0.32
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 600
+fontSize = 0.085
+color = "#FFD400"
+strokeWidth = 0.009
+strokeColor = "#1A1A1A"
+content = "这一段话要打字幕"

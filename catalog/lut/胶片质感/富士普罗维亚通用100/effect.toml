@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-fuji-provia-100-generic"
+name = "富士普罗维亚通用100"
+kind = "filter"
+category = "胶片质感"
+order = 141
+description = "G'MIC 调色预设 fuji_provia_100_generic · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

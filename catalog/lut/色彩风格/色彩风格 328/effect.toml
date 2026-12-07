@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-formula-b"
+name = "色彩风格 328"
+kind = "filter"
+category = "色彩风格"
+order = 327
+description = "G'MIC 调色预设 formula_b · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

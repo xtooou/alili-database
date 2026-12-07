@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-fuji-800z"
+name = "富士 11"
+kind = "filter"
+category = "胶片质感"
+order = 509
+description = "G'MIC 调色预设 fuji_800z · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-faux-infrared-color-p2"
+name = "红外 2"
+kind = "filter"
+category = "色彩风格"
+order = 672
+description = "G'MIC 调色预设 faux_infrared_color_p2 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

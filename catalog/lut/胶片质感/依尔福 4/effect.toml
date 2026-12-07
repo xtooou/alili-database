@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-ilford-hp-5-4"
+name = "依尔福 4"
+kind = "filter"
+category = "胶片质感"
+order = 516
+description = "G'MIC 调色预设 ilford_hp_5_- · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

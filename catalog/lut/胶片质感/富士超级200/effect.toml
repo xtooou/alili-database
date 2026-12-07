@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-fuji-superia-200-xpro"
+name = "富士超级200"
+kind = "filter"
+category = "胶片质感"
+order = 146
+description = "G'MIC 调色预设 fuji_superia_200_xpro · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

@@ -1,0 +1,33 @@
+format = 2
+
+[effect]
+id = "alili.light-dirt"
+name = "镜头脏污"
+version = 2
+kind = "effect"
+category = "光影特效"
+order = 104
+intensity = "amount"
+description = "镜片上散布小暗斑，推翻真实镜头的脏感。"
+
+[[param]]
+key = "amount"
+label = "强度"
+type = "float"
+min = 0.0
+max = 1.0
+default = 0.4
+step = 0.01
+
+[[param]]
+key = "count"
+label = "密度"
+type = "float"
+min = 10.0
+max = 200.0
+default = 60.0
+step = 1.0
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

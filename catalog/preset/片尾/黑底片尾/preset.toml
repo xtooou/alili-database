@@ -1,0 +1,15 @@
+id = "alili.cn.5.05"
+name = "黑底片尾"
+language = "Chinese"
+order = 145
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 600
+fontSize = 0.1
+color = "#FFFFFF"
+background = "#000000"
+backgroundRadius = 0.006
+backgroundPaddingX = 0.03
+backgroundPaddingY = 0.016
+content = "谢谢观看"

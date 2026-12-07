@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-agfa-apx-25"
+name = "爱克发25"
+kind = "filter"
+category = "黑白单色"
+order = 113
+description = "G'MIC 调色预设 agfa_apx_25 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-lomography-x-pro-slide-200"
+name = "专业反转片200"
+kind = "filter"
+category = "胶片质感"
+order = 159
+description = "G'MIC 调色预设 lomography_x-pro_slide_200 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

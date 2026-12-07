@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-cross-process-cp-6"
+name = "交叉冲洗冲洗 3"
+kind = "filter"
+category = "色彩风格"
+order = 45
+description = "G'MIC 调色预设 cross_process_cp_6 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

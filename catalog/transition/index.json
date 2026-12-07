@@ -1,0 +1,645 @@
+{
+ "type": "transition",
+ "name": "转场",
+ "total": 58,
+ "items": [
+  {
+   "name": "上切片",
+   "category": "切片",
+   "asset": "catalog/transition/切片/上切片/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 825,
+   "sha256": "5fe83ef51e0da427b7f9f345222d280f83f7d355fabbe4c4b5779c708d993afe"
+  },
+  {
+   "name": "下切片",
+   "category": "切片",
+   "asset": "catalog/transition/切片/下切片/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 826,
+   "sha256": "d82c8099a01020a759d43d760649c4c89025e835408ec4e15b53f1110ff068f1"
+  },
+  {
+   "name": "右半切片",
+   "category": "切片",
+   "asset": "catalog/transition/切片/右半切片/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 829,
+   "sha256": "d82c8099a01020a759d43d760649c4c89025e835408ec4e15b53f1110ff068f1"
+  },
+  {
+   "name": "左半切片",
+   "category": "切片",
+   "asset": "catalog/transition/切片/左半切片/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 828,
+   "sha256": "5fe83ef51e0da427b7f9f345222d280f83f7d355fabbe4c4b5779c708d993afe"
+  },
+  {
+   "name": "快淡",
+   "category": "叠化",
+   "asset": "catalog/transition/叠化/快淡/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 607,
+   "sha256": "e7bb3b86dc2b03424dfd44b2117e474bf70bf731c888264f6fd59098ddce2fe5"
+  },
+  {
+   "name": "慢淡",
+   "category": "叠化",
+   "asset": "catalog/transition/叠化/慢淡/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 607,
+   "sha256": "e7bb3b86dc2b03424dfd44b2117e474bf70bf731c888264f6fd59098ddce2fe5"
+  },
+  {
+   "name": "淡化",
+   "category": "叠化",
+   "asset": "catalog/transition/叠化/淡化/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 595,
+   "sha256": "e7bb3b86dc2b03424dfd44b2117e474bf70bf731c888264f6fd59098ddce2fe5"
+  },
+  {
+   "name": "溶解",
+   "category": "叠化",
+   "asset": "catalog/transition/叠化/溶解/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 607,
+   "sha256": "e7bb3b86dc2b03424dfd44b2117e474bf70bf731c888264f6fd59098ddce2fe5"
+  },
+  {
+   "name": "经灰场",
+   "category": "叠化",
+   "asset": "catalog/transition/叠化/经灰场/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 824,
+   "sha256": "1e26d27bdc3989e1313d6db6862791b549c848f7ee0f450a074c47e9cba7482b"
+  },
+  {
+   "name": "经白场",
+   "category": "叠化",
+   "asset": "catalog/transition/叠化/经白场/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 818,
+   "sha256": "562969bf10ef264bfb880dfb4173ae77efecec20e2d93f00fd9969c5cce30323"
+  },
+  {
+   "name": "经黑场",
+   "category": "叠化",
+   "asset": "catalog/transition/叠化/经黑场/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 818,
+   "sha256": "be25dd8e8e441294b93e7150eacc48d26a3bd1ab49c18de950115e1fb880a945"
+  },
+  {
+   "name": "圆形展开",
+   "category": "形状遮罩",
+   "asset": "catalog/transition/形状遮罩/圆形展开/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 832,
+   "sha256": "da98ff8b8b4e2bfb8300418fd869bef2149638864c9e9b20a5eabb2b2ea610cd"
+  },
+  {
+   "name": "圆形收拢",
+   "category": "形状遮罩",
+   "asset": "catalog/transition/形状遮罩/圆形收拢/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 843,
+   "sha256": "81c048a370e586dd97c0ff3424cf3131a408c42cc45c8367ec2fc84897e7d5fd"
+  },
+  {
+   "name": "圆形裁切",
+   "category": "形状遮罩",
+   "asset": "catalog/transition/形状遮罩/圆形裁切/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 840,
+   "sha256": "81c048a370e586dd97c0ff3424cf3131a408c42cc45c8367ec2fc84897e7d5fd"
+  },
+  {
+   "name": "横向展开",
+   "category": "形状遮罩",
+   "asset": "catalog/transition/形状遮罩/横向展开/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 730,
+   "sha256": "c29bf1aa89212b6b6f726be16d4c4f1b773f85086994d9aa9b836b277664ab1e"
+  },
+  {
+   "name": "横向收拢",
+   "category": "形状遮罩",
+   "asset": "catalog/transition/形状遮罩/横向收拢/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 732,
+   "sha256": "aafed7d960eb47356d0c2298676a84e373f44c14687d8fcbf80c37b22f40d367"
+  },
+  {
+   "name": "矩形裁切",
+   "category": "形状遮罩",
+   "asset": "catalog/transition/形状遮罩/矩形裁切/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 750,
+   "sha256": "b2c86e97f5d5b151ff98bafd8abb79b70725d250dcb29e41ea65a5f8e2d2afa0"
+  },
+  {
+   "name": "纵向展开",
+   "category": "形状遮罩",
+   "asset": "catalog/transition/形状遮罩/纵向展开/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 730,
+   "sha256": "5020ed0b4115f96ee0a5b72100cab1e23a73fd9afcd500e7f8d6a52d330eb639"
+  },
+  {
+   "name": "纵向收拢",
+   "category": "形状遮罩",
+   "asset": "catalog/transition/形状遮罩/纵向收拢/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 732,
+   "sha256": "2a9ce5deca09d7d7c93548aea2827270501c9a6e445d9d9956f3371641485c10"
+  },
+  {
+   "name": "径向扫过",
+   "category": "扭曲",
+   "asset": "catalog/transition/扭曲/径向扫过/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 763,
+   "sha256": "581c36c56704e7880b28b9ddd039c9549d2b9ff48aaa411e375f07122329f4c1"
+  },
+  {
+   "name": "上揭示",
+   "category": "擦除",
+   "asset": "catalog/transition/擦除/上揭示/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 782,
+   "sha256": "bdffd3af04f658fd49c3dec907a985c11468ace78c2b0197cde8fda62c0c8085"
+  },
+  {
+   "name": "上擦除",
+   "category": "擦除",
+   "asset": "catalog/transition/擦除/上擦除/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 775,
+   "sha256": "bdffd3af04f658fd49c3dec907a985c11468ace78c2b0197cde8fda62c0c8085"
+  },
+  {
+   "name": "下揭示",
+   "category": "擦除",
+   "asset": "catalog/transition/擦除/下揭示/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 790,
+   "sha256": "f77e6a5e377a7ce9b09b70a246874888de10e50ed5bf3d1477bed5f76e03c4bc"
+  },
+  {
+   "name": "下擦除",
+   "category": "擦除",
+   "asset": "catalog/transition/擦除/下擦除/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 784,
+   "sha256": "f77e6a5e377a7ce9b09b70a246874888de10e50ed5bf3d1477bed5f76e03c4bc"
+  },
+  {
+   "name": "右上对角",
+   "category": "擦除",
+   "asset": "catalog/transition/擦除/右上对角/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 780,
+   "sha256": "e2c649ab7edcefcac3fd30b93837778663f227593f79aa4b9ec2b643b3ba8058"
+  },
+  {
+   "name": "右上擦除",
+   "category": "擦除",
+   "asset": "catalog/transition/擦除/右上擦除/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 780,
+   "sha256": "2084da14e92687d62ed59d7450daf15ebdf120c146b04ea4c25225be6cfb2581"
+  },
+  {
+   "name": "右下对角",
+   "category": "擦除",
+   "asset": "catalog/transition/擦除/右下对角/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 781,
+   "sha256": "8cd63f8e9505c039a14653a4d7b08badbd47c8c2a0f4f98576eefa826ede9fb0"
+  },
+  {
+   "name": "右下擦除",
+   "category": "擦除",
+   "asset": "catalog/transition/擦除/右下擦除/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 781,
+   "sha256": "eb03d45d20ef8e1b015e17f72143698412da2e9f76e62dcafcf416b6af611004"
+  },
+  {
+   "name": "右揭示",
+   "category": "擦除",
+   "asset": "catalog/transition/擦除/右揭示/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 793,
+   "sha256": "4a036993665b27381f6c10a0d26311e787c71b1d2bd2cdf6f81ed3ea1ab388c9"
+  },
+  {
+   "name": "右擦除",
+   "category": "擦除",
+   "asset": "catalog/transition/擦除/右擦除/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 786,
+   "sha256": "4a036993665b27381f6c10a0d26311e787c71b1d2bd2cdf6f81ed3ea1ab388c9"
+  },
+  {
+   "name": "左上对角",
+   "category": "擦除",
+   "asset": "catalog/transition/擦除/左上对角/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 779,
+   "sha256": "ae5d74ccdceeba3656246cc893f75ee58778884ae15dd3ca536724ca7388b030"
+  },
+  {
+   "name": "左上擦除",
+   "category": "擦除",
+   "asset": "catalog/transition/擦除/左上擦除/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 779,
+   "sha256": "788d5df7ee3af6cc6c2b7095b8503a3ca15a053e7fd2376bb1ee4f22e8366a31"
+  },
+  {
+   "name": "左下对角",
+   "category": "擦除",
+   "asset": "catalog/transition/擦除/左下对角/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 780,
+   "sha256": "43986e27ef6293f29515ad4ff8a26bfe238184824b5197964ee0be1d5108bda8"
+  },
+  {
+   "name": "左下擦除",
+   "category": "擦除",
+   "asset": "catalog/transition/擦除/左下擦除/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 780,
+   "sha256": "c44cd1b5572735a1306a9440f478f0aa2c37d237b915a3bf3b617f9144ff1c02"
+  },
+  {
+   "name": "左揭示",
+   "category": "擦除",
+   "asset": "catalog/transition/擦除/左揭示/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 788,
+   "sha256": "91b4d7d05d9a74c73e1d37c7dd6b6ce08680cee736447dd22cb7f42876799608"
+  },
+  {
+   "name": "左擦除",
+   "category": "擦除",
+   "asset": "catalog/transition/擦除/左擦除/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 781,
+   "sha256": "91b4d7d05d9a74c73e1d37c7dd6b6ce08680cee736447dd22cb7f42876799608"
+  },
+  {
+   "name": "像素化溶解",
+   "category": "故障",
+   "asset": "catalog/transition/故障/像素化溶解/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 849,
+   "sha256": "a8f6c55f96cd0c26ff5e92f2c8009a9e994d20c67ee066fe61de38310c985ab1"
+  },
+  {
+   "name": "横模糊过渡",
+   "category": "故障",
+   "asset": "catalog/transition/故障/横模糊过渡/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 872,
+   "sha256": "13fd99198dea07f3a519acb767522266e9061476e73d53faba019ae3c9a1b6c6"
+  },
+  {
+   "name": "上滑入",
+   "category": "滑动",
+   "asset": "catalog/transition/滑动/上滑入/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 870,
+   "sha256": "924e40ef22c01b50d9debddc5dfe64097a27d93288ebb29da9dd0ceac6fcff20"
+  },
+  {
+   "name": "上覆盖",
+   "category": "滑动",
+   "asset": "catalog/transition/滑动/上覆盖/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 870,
+   "sha256": "924e40ef22c01b50d9debddc5dfe64097a27d93288ebb29da9dd0ceac6fcff20"
+  },
+  {
+   "name": "下滑入",
+   "category": "滑动",
+   "asset": "catalog/transition/滑动/下滑入/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 877,
+   "sha256": "29b01dcaa72d55dc4a81d418611ab9887cf585af55016deeeb00321918bea634"
+  },
+  {
+   "name": "下覆盖",
+   "category": "滑动",
+   "asset": "catalog/transition/滑动/下覆盖/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 877,
+   "sha256": "29b01dcaa72d55dc4a81d418611ab9887cf585af55016deeeb00321918bea634"
+  },
+  {
+   "name": "右滑入",
+   "category": "滑动",
+   "asset": "catalog/transition/滑动/右滑入/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 880,
+   "sha256": "de86f60b5a6abc997aa1c3c78650904b9af2cb88e1d087d7a5d9438e1cee70ec"
+  },
+  {
+   "name": "右覆盖",
+   "category": "滑动",
+   "asset": "catalog/transition/滑动/右覆盖/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 880,
+   "sha256": "de86f60b5a6abc997aa1c3c78650904b9af2cb88e1d087d7a5d9438e1cee70ec"
+  },
+  {
+   "name": "左滑入",
+   "category": "滑动",
+   "asset": "catalog/transition/滑动/左滑入/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 876,
+   "sha256": "4f1365fff4c3d6eac512a72666223ae463c6717a90019583df6f55a7a457a92c"
+  },
+  {
+   "name": "左覆盖",
+   "category": "滑动",
+   "asset": "catalog/transition/滑动/左覆盖/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 876,
+   "sha256": "4f1365fff4c3d6eac512a72666223ae463c6717a90019583df6f55a7a457a92c"
+  },
+  {
+   "name": "平滑上",
+   "category": "滑动",
+   "asset": "catalog/transition/滑动/平滑上/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 873,
+   "sha256": "924e40ef22c01b50d9debddc5dfe64097a27d93288ebb29da9dd0ceac6fcff20"
+  },
+  {
+   "name": "平滑下",
+   "category": "滑动",
+   "asset": "catalog/transition/滑动/平滑下/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 880,
+   "sha256": "29b01dcaa72d55dc4a81d418611ab9887cf585af55016deeeb00321918bea634"
+  },
+  {
+   "name": "平滑右",
+   "category": "滑动",
+   "asset": "catalog/transition/滑动/平滑右/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 883,
+   "sha256": "de86f60b5a6abc997aa1c3c78650904b9af2cb88e1d087d7a5d9438e1cee70ec"
+  },
+  {
+   "name": "平滑左",
+   "category": "滑动",
+   "asset": "catalog/transition/滑动/平滑左/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 879,
+   "sha256": "4f1365fff4c3d6eac512a72666223ae463c6717a90019583df6f55a7a457a92c"
+  },
+  {
+   "name": "推近",
+   "category": "缩放推拉",
+   "asset": "catalog/transition/缩放推拉/推近/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 858,
+   "sha256": "9aed3b80202716a6cc086be92583bc84f0f4184fc1308a056306697c1d47dbbf"
+  },
+  {
+   "name": "横向挤压",
+   "category": "缩放推拉",
+   "asset": "catalog/transition/缩放推拉/横向挤压/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 835,
+   "sha256": "00ee474ba5ba7821c48cc584b55af599701051afdee9f890e6db34852c78dd84"
+  },
+  {
+   "name": "纵向挤压",
+   "category": "缩放推拉",
+   "asset": "catalog/transition/缩放推拉/纵向挤压/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 835,
+   "sha256": "5c6a5ae40235c689d60dca8b5f6600e0502931dc6be147cb725fdbdba1602986"
+  },
+  {
+   "name": "距离扩散",
+   "category": "透视三维",
+   "asset": "catalog/transition/透视三维/距离扩散/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 825,
+   "sha256": "687fcec6adb19074383f720f4bcf1eef83bdb7f190c4dec0cc247b5cc8e97693"
+  },
+  {
+   "name": "上风扫",
+   "category": "风扫",
+   "asset": "catalog/transition/风扫/上风扫/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 902,
+   "sha256": "5f5d8acbfa1c13c579d7d35e5b25852e1e976ee98d45d8be6d8940fe6dc3291f"
+  },
+  {
+   "name": "下风扫",
+   "category": "风扫",
+   "asset": "catalog/transition/风扫/下风扫/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 903,
+   "sha256": "a9dc821cf13f62088b3354f3f13d3fe38fe28855d6a9bf448ace26a501a586df"
+  },
+  {
+   "name": "右风扫",
+   "category": "风扫",
+   "asset": "catalog/transition/风扫/右风扫/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 903,
+   "sha256": "a9dc821cf13f62088b3354f3f13d3fe38fe28855d6a9bf448ace26a501a586df"
+  },
+  {
+   "name": "左风扫",
+   "category": "风扫",
+   "asset": "catalog/transition/风扫/左风扫/",
+   "files": [
+    "effect.toml",
+    "effect.wgsl"
+   ],
+   "bytes": 902,
+   "sha256": "5f5d8acbfa1c13c579d7d35e5b25852e1e976ee98d45d8be6d8940fe6dc3291f"
+  }
+ ]
+}

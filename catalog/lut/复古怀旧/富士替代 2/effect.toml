@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-fuji-fp-100c-alt-2"
+name = "富士替代 2"
+kind = "filter"
+category = "复古怀旧"
+order = 399
+description = "G'MIC 调色预设 fuji_fp-100c_alt · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-desert-gold-37"
+name = "沙漠金37"
+kind = "filter"
+category = "色彩风格"
+order = 740
+description = "G'MIC 调色预设 desert_gold_37 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

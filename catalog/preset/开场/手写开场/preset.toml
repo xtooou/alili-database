@@ -1,0 +1,14 @@
+id = "alili.cn.4.06"
+name = "手写开场"
+language = "Chinese"
+order = 136
+font = "志莽行书.ttf"
+
+[style]
+fontFamily = "钟齐志莽行书"
+fontWeight = 400
+fontSize = 0.16
+color = "#FFFFFF"
+strokeWidth = 0.012
+strokeColor = "#1A1A1A"
+content = "第一集"

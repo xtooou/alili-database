@@ -1,0 +1,33 @@
+format = 2
+
+[effect]
+id = "alili.light-backlight"
+name = "逆光"
+version = 2
+kind = "effect"
+category = "光影特效"
+order = 102
+intensity = "amount"
+description = "光从底下漫上来，越靠下越亮，做逆光的呼吸感。"
+
+[[param]]
+key = "amount"
+label = "强度"
+type = "float"
+min = 0.0
+max = 1.5
+default = 0.55
+step = 0.01
+
+[[param]]
+key = "height"
+label = "高度"
+type = "float"
+min = 0.05
+max = 0.9
+default = 0.35
+step = 0.01
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

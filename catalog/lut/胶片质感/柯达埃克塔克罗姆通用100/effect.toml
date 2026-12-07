@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-kodak-ektachrome-100-vs-generic"
+name = "柯达埃克塔克罗姆通用100"
+kind = "filter"
+category = "胶片质感"
+order = 151
+description = "G'MIC 调色预设 kodak_ektachrome_100_vs_generic · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

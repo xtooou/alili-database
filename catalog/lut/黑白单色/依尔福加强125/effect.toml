@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-ilford-fp-4-plus-125"
+name = "依尔福加强125"
+kind = "filter"
+category = "黑白单色"
+order = 119
+description = "G'MIC 调色预设 ilford_fp_4_plus_125 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

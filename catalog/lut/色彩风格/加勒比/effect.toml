@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-caribe"
+name = "加勒比"
+kind = "filter"
+category = "色彩风格"
+order = 4
+description = "G'MIC 调色预设 caribe · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

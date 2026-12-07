@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-fuji-superia-800-4"
+name = "富士超级800 5"
+kind = "filter"
+category = "胶片质感"
+order = 560
+description = "G'MIC 调色预设 fuji_superia_800_- · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

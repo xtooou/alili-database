@@ -1,0 +1,12 @@
+id = "alili.cn.4.02"
+name = "上主下副"
+language = "Chinese"
+order = 132
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 700
+fontSize = 0.12
+color = "#FFFFFF"
+lineHeight = 1.4
+content = "第一集"

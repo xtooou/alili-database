@@ -1,0 +1,14 @@
+id = "alili.cn.2.04"
+name = "重点词高亮"
+language = "Chinese"
+order = 114
+offsetY = 0.32
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 600
+fontSize = 0.08
+color = "#FFFFFF"
+strokeWidth = 0.008
+strokeColor = "#000000"
+content = "这一段话要打字幕"

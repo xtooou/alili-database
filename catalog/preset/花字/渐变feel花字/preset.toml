@@ -1,0 +1,15 @@
+id = "alili.cn.3.08"
+name = "渐变feel花字"
+language = "Chinese"
+order = 128
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 700
+fontSize = 0.12
+color = "#8B5CF6"
+background = "#F5F3FF"
+backgroundRadius = 0.02
+backgroundPaddingX = 0.03
+backgroundPaddingY = 0.016
+content = "划重点"

@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-analogfx-sepia-color"
+name = "棕褐"
+kind = "filter"
+category = "色彩风格"
+order = 668
+description = "G'MIC 调色预设 analogfx_sepia_color · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

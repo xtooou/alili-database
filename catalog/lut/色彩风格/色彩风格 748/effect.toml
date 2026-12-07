@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-happyness-133"
+name = "色彩风格 748"
+kind = "filter"
+category = "色彩风格"
+order = 747
+description = "G'MIC 调色预设 happyness_133 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

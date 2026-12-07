@@ -1,0 +1,14 @@
+id = "alili.cn.1.08"
+name = "站酷圆润标题"
+language = "Chinese"
+order = 108
+font = "站酷庆科黄油体.ttf"
+
+[style]
+fontFamily = "站酷庆科黄油体"
+fontWeight = 400
+fontSize = 0.13
+color = "#FFF6E0"
+strokeWidth = 0.012
+strokeColor = "#C2410C"
+content = "开场大片"

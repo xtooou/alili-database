@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-fuji-superia-hg-1600"
+name = "富士超级1600"
+kind = "filter"
+category = "胶片质感"
+order = 490
+description = "G'MIC 调色预设 fuji_superia_hg_1600 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

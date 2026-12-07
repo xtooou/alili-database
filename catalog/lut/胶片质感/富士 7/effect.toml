@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-fuji-400h"
+name = "富士 7"
+kind = "filter"
+category = "胶片质感"
+order = 505
+description = "G'MIC 调色预设 fuji_400h · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

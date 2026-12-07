@@ -1,0 +1,33 @@
+format = 2
+
+[effect]
+id = "alili.shake-beat"
+name = "节奏抖动"
+version = 2
+kind = "effect"
+category = "抖动动感"
+order = 51
+intensity = "amount"
+description = "按设定频率整幅位移，做卡点震动。"
+
+[[param]]
+key = "amount"
+label = "幅度"
+type = "float"
+min = 0.0
+max = 1.0
+default = 0.4
+step = 0.01
+
+[[param]]
+key = "speed"
+label = "频率"
+type = "float"
+min = 1.0
+max = 40.0
+default = 8.0
+step = 0.1
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

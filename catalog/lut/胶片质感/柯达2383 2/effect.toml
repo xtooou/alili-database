@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-kodak-2383-constlmap"
+name = "柯达2383 2"
+kind = "filter"
+category = "胶片质感"
+order = 729
+description = "G'MIC 调色预设 kodak_2383_constlmap · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

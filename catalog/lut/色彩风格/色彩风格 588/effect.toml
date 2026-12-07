@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-d-o-1"
+name = "色彩风格 588"
+kind = "filter"
+category = "色彩风格"
+order = 587
+description = "G'MIC 调色预设 d_o_1 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

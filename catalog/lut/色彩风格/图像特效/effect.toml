@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-picturefx-cube"
+name = "图像特效"
+kind = "filter"
+category = "色彩风格"
+order = 689
+description = "G'MIC 调色预设 picturefx_cube · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

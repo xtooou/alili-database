@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-kodak-hie-hs-infra"
+name = "柯达"
+kind = "filter"
+category = "黑白单色"
+order = 125
+description = "G'MIC 调色预设 kodak_hie_hs_infra · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

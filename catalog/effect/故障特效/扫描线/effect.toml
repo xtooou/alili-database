@@ -1,0 +1,33 @@
+format = 2
+
+[effect]
+id = "alili.scanline"
+name = "扫描线"
+version = 2
+kind = "effect"
+category = "故障特效"
+order = 20
+intensity = "strength"
+description = "等距的横向暗线压在画面上，像旧显示器或录像机重放。"
+
+[[param]]
+key = "strength"
+label = "深度"
+type = "float"
+min = 0.0
+max = 1.0
+default = 0.55
+step = 0.01
+
+[[param]]
+key = "density"
+label = "密度"
+type = "float"
+min = 40.0
+max = 900.0
+default = 260.0
+step = 1.0
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

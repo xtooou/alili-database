@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-goldfx-summer-heat"
+name = "夏日 3"
+kind = "filter"
+category = "色彩风格"
+order = 684
+description = "G'MIC 调色预设 goldfx_summer_heat · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-film-9879"
+name = "胶片9879"
+kind = "filter"
+category = "色彩风格"
+order = 54
+description = "G'MIC 调色预设 film_9879 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

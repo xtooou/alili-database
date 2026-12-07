@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-agfa-precisa-100"
+name = "爱克发100"
+kind = "filter"
+category = "胶片质感"
+order = 137
+description = "G'MIC 调色预设 agfa_precisa_100 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

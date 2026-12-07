@@ -1,0 +1,14 @@
+id = "alili.cn.3.07"
+name = "毛笔花字"
+language = "Chinese"
+order = 127
+font = "龙藏体.ttf"
+
+[style]
+fontFamily = "有字库龙藏体"
+fontWeight = 400
+fontSize = 0.15
+color = "#FFFFFF"
+strokeWidth = 0.012
+strokeColor = "#111111"
+content = "划重点"

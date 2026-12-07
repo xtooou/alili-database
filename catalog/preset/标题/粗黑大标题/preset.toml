@@ -1,0 +1,13 @@
+id = "alili.cn.1.01"
+name = "粗黑大标题"
+language = "Chinese"
+order = 101
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 900
+fontSize = 0.15
+color = "#FFFFFF"
+strokeWidth = 0.014
+strokeColor = "#000000"
+content = "开场大片"

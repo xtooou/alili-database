@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-contrast-with-highlights-protection"
+name = "对比高光"
+kind = "filter"
+category = "色彩风格"
+order = 35
+description = "G'MIC 调色预设 contrast_with_highlights_protection · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

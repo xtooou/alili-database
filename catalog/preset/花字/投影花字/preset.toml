@@ -1,0 +1,14 @@
+id = "alili.cn.3.04"
+name = "投影花字"
+language = "Chinese"
+order = 124
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 800
+fontSize = 0.13
+color = "#7CFFCB"
+shadow = true
+strokeWidth = 0.01
+strokeColor = "#0B3B2E"
+content = "划重点"

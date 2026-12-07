@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-vintage-mob"
+name = "怀旧"
+kind = "filter"
+category = "色彩风格"
+order = 335
+description = "G'MIC 调色预设 vintage_mob · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

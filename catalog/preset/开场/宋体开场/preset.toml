@@ -1,0 +1,13 @@
+id = "alili.cn.4.07"
+name = "宋体开场"
+language = "Chinese"
+order = 137
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 600
+fontSize = 0.14
+color = "#FFFFFF"
+strokeWidth = 0.008
+strokeColor = "#000000"
+content = "第一集"

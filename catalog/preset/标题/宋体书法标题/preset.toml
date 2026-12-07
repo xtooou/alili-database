@@ -1,0 +1,14 @@
+id = "alili.cn.1.09"
+name = "宋体书法标题"
+language = "Chinese"
+order = 109
+font = "思源宋体.ttf"
+
+[style]
+fontFamily = "Noto Serif SC"
+fontWeight = 700
+fontSize = 0.14
+color = "#FFFFFF"
+strokeWidth = 0.008
+strokeColor = "#1A1A1A"
+content = "开场大片"

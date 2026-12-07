@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-ilford-delta-3200-5"
+name = "依尔福德尔塔3200 4"
+kind = "filter"
+category = "胶片质感"
+order = 564
+description = "G'MIC 调色预设 ilford_delta_3200_- · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

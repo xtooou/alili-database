@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-polaroid-665-2"
+name = "宝丽来665 2"
+kind = "filter"
+category = "复古怀旧"
+order = 427
+description = "G'MIC 调色预设 polaroid_665_++ · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

@@ -1,0 +1,25 @@
+format = 2
+
+[effect]
+id = "alili.tr-vertopen"
+name = "纵向展开"
+version = 2
+kind = "transition"
+category = "形状遮罩"
+order = 39
+intensity = "soft"
+description = "ffmpeg 原生转场 · vertopen"
+
+[[param]]
+key = "soft"
+label = "边缘柔和"
+type = "float"
+min = 0.001
+max = 0.35
+default = 0.08
+step = 0.001
+
+[transition]
+fallback = "cross-fade"
+xfade = "vertopen"
+entry = "effect.wgsl"

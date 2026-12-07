@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-kodak-e-100-gx-ektachrome-100"
+name = "柯达埃克塔克罗姆100"
+kind = "filter"
+category = "胶片质感"
+order = 149
+description = "G'MIC 调色预设 kodak_e-100_gx_ektachrome_100 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

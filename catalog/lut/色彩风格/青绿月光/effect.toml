@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-teal-moonlight"
+name = "青绿月光"
+kind = "filter"
+category = "色彩风格"
+order = 590
+description = "G'MIC 调色预设 teal_moonlight · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

@@ -1,0 +1,13 @@
+id = "alili.cn.5.06"
+name = "两行落款"
+language = "Chinese"
+order = 146
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 500
+fontSize = 0.075
+color = "#FFFFFF"
+lineHeight = 1.5
+align = "center"
+content = "谢谢观看"

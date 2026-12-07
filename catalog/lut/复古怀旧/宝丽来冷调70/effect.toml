@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-polaroid-px-70-cold"
+name = "宝丽来冷调70"
+kind = "filter"
+category = "复古怀旧"
+order = 371
+description = "G'MIC 调色预设 polaroid_px-70_cold · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-color-rich"
+name = "浓郁"
+kind = "filter"
+category = "色彩风格"
+order = 604
+description = "G'MIC 调色预设 color_rich · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

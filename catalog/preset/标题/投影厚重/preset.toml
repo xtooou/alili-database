@@ -1,0 +1,14 @@
+id = "alili.cn.1.05"
+name = "投影厚重"
+language = "Chinese"
+order = 105
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 700
+fontSize = 0.13
+color = "#FFFFFF"
+shadow = true
+strokeWidth = 0.008
+strokeColor = "#141414"
+content = "开场大片"

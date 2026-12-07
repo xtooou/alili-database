@@ -1,0 +1,33 @@
+format = 2
+
+[effect]
+id = "alili.dist-swirl"
+name = "漩涡"
+version = 2
+kind = "effect"
+category = "扭曲特效"
+order = 31
+intensity = "amount"
+description = "中心区域被拧转，越靠内转得越多，可以调到整幅旋转。"
+
+[[param]]
+key = "amount"
+label = "强度"
+type = "float"
+min = -10.0
+max = 10.0
+default = 3.2
+step = 0.1
+
+[[param]]
+key = "radius"
+label = "范围"
+type = "float"
+min = 0.05
+max = 1.0
+default = 0.55
+step = 0.01
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

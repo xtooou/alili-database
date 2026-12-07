@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-futuristicbleak-3"
+name = "电影调色 180"
+kind = "filter"
+category = "电影调色"
+order = 179
+description = "G'MIC 调色预设 futuristicbleak_3 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

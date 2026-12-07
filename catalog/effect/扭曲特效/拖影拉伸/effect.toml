@@ -1,0 +1,33 @@
+format = 2
+
+[effect]
+id = "alili.dist-smear"
+name = "拖影拉伸"
+version = 2
+kind = "effect"
+category = "扭曲特效"
+order = 116
+intensity = "amount"
+description = "按一个方向把像素向回拖，做出拉伸模糊的错觉。"
+
+[[param]]
+key = "amount"
+label = "长度"
+type = "float"
+min = 0.0
+max = 0.3
+default = 0.06
+step = 0.005
+
+[[param]]
+key = "angle"
+label = "角度"
+type = "float"
+min = 0.0
+max = 360.0
+default = 200.0
+step = 1.0
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

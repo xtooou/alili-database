@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-analogfx-soft-sepia-ii"
+name = "柔和棕褐 2"
+kind = "filter"
+category = "色彩风格"
+order = 670
+description = "G'MIC 调色预设 analogfx_soft_sepia_ii · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

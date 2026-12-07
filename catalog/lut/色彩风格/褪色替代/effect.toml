@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-60s-faded-alt"
+name = "褪色替代"
+kind = "filter"
+category = "色彩风格"
+order = 596
+description = "G'MIC 调色预设 60s_faded_alt · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

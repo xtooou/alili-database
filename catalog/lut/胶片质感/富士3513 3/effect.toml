@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-fuji-3513-cuspclip"
+name = "富士3513 3"
+kind = "filter"
+category = "胶片质感"
+order = 727
+description = "G'MIC 调色预设 fuji_3513_cuspclip · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

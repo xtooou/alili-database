@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-analogfx-old-style-ii"
+name = "老式 3"
+kind = "filter"
+category = "色彩风格"
+order = 666
+description = "G'MIC 调色预设 analogfx_old_style_ii · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

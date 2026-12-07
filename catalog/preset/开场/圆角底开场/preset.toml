@@ -1,0 +1,15 @@
+id = "alili.cn.4.08"
+name = "圆角底开场"
+language = "Chinese"
+order = 138
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 800
+fontSize = 0.13
+color = "#FFFDF5"
+background = "#1D4ED8"
+backgroundRadius = 0.03
+backgroundPaddingX = 0.04
+backgroundPaddingY = 0.022
+content = "第一集"

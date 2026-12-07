@@ -1,0 +1,25 @@
+format = 2
+
+[effect]
+id = "alili.tr-fade"
+name = "淡化"
+version = 2
+kind = "transition"
+category = "叠化"
+order = 0
+intensity = "soft"
+description = "ffmpeg 原生转场 · fade"
+
+[[param]]
+key = "soft"
+label = "边缘柔和"
+type = "float"
+min = 0.001
+max = 0.35
+default = 0.08
+step = 0.001
+
+[transition]
+fallback = "cross-fade"
+xfade = "fade"
+entry = "effect.wgsl"

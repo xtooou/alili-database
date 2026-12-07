@@ -1,0 +1,24 @@
+format = 2
+
+[effect]
+id = "alili.dist-curl"
+name = "卷曲"
+version = 2
+kind = "effect"
+category = "扭曲特效"
+order = 113
+intensity = "amount"
+description = "把画面沿对角卷成螺旋，比漩涡更顺滑。"
+
+[[param]]
+key = "amount"
+label = "强度"
+type = "float"
+min = -6.0
+max = 6.0
+default = 2.4
+step = 0.1
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

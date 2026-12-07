@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-basuco"
+name = "色彩风格 233"
+kind = "filter"
+category = "色彩风格"
+order = 232
+description = "G'MIC 调色预设 basuco · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

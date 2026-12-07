@@ -1,0 +1,24 @@
+format = 2
+
+[effect]
+id = "alili.dist-keystone"
+name = "梯形透视"
+version = 2
+kind = "effect"
+category = "扭曲特效"
+order = 115
+intensity = "amount"
+description = "让画面像被斜着投影到墙上，上窄下宽。"
+
+[[param]]
+key = "amount"
+label = "强度"
+type = "float"
+min = -1.0
+max = 1.0
+default = 0.35
+step = 0.01
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-goldfx-perfect-sunset-10min"
+name = "落日 4"
+kind = "filter"
+category = "色彩风格"
+order = 682
+description = "G'MIC 调色预设 goldfx_perfect_sunset_10min · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

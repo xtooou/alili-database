@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-golden"
+name = "色彩风格 616"
+kind = "filter"
+category = "色彩风格"
+order = 615
+description = "G'MIC 调色预设 golden · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

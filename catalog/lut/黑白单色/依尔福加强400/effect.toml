@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-ilford-hp-5-plus-400"
+name = "依尔福加强400"
+kind = "filter"
+category = "黑白单色"
+order = 120
+description = "G'MIC 调色预设 ilford_hp_5_plus_400 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

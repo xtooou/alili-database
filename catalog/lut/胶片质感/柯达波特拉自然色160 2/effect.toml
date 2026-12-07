@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-kodak-portra-160-nc-2"
+name = "柯达波特拉自然色160 2"
+kind = "filter"
+category = "胶片质感"
+order = 565
+description = "G'MIC 调色预设 kodak_portra_160_nc · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

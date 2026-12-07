@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-polaroid-690-4"
+name = "宝丽来690 3"
+kind = "filter"
+category = "复古怀旧"
+order = 447
+description = "G'MIC 调色预设 polaroid_690_+ · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

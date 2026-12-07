@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-warm-vintage"
+name = "暖调怀旧"
+kind = "filter"
+category = "胶片质感"
+order = 719
+description = "G'MIC 调色预设 warm_vintage · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

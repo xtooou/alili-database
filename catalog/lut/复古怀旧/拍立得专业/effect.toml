@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-instant-pro-cube"
+name = "拍立得专业"
+kind = "filter"
+category = "复古怀旧"
+order = 460
+description = "G'MIC 调色预设 instant_pro_cube · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

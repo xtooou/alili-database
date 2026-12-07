@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-industrial-33"
+name = "色彩风格 750"
+kind = "filter"
+category = "色彩风格"
+order = 749
+description = "G'MIC 调色预设 industrial_33 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

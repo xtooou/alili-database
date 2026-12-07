@@ -1,0 +1,507 @@
+{
+ "type": "preset",
+ "name": "文字预设",
+ "total": 49,
+ "items": [
+  {
+   "name": "双行字幕",
+   "category": "字幕",
+   "asset": "catalog/preset/字幕/双行字幕/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 297,
+   "sha256": ""
+  },
+  {
+   "name": "小字说明",
+   "category": "字幕",
+   "asset": "catalog/preset/字幕/小字说明/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 279,
+   "sha256": ""
+  },
+  {
+   "name": "手写字幕",
+   "category": "字幕",
+   "asset": "catalog/preset/字幕/手写字幕/",
+   "files": [
+    "preset.toml",
+    "马善政毛笔体.ttf"
+   ],
+   "bytes": 5858244,
+   "sha256": ""
+  },
+  {
+   "name": "文楷字幕",
+   "category": "字幕",
+   "asset": "catalog/preset/字幕/文楷字幕/",
+   "files": [
+    "preset.toml",
+    "霞鹜文楷.ttf"
+   ],
+   "bytes": 24744801,
+   "sha256": ""
+  },
+  {
+   "name": "标准白字黑边",
+   "category": "字幕",
+   "asset": "catalog/preset/字幕/标准白字黑边/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 285,
+   "sha256": ""
+  },
+  {
+   "name": "经典黄字",
+   "category": "字幕",
+   "asset": "catalog/preset/字幕/经典黄字/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 279,
+   "sha256": ""
+  },
+  {
+   "name": "重点词高亮",
+   "category": "字幕",
+   "asset": "catalog/preset/字幕/重点词高亮/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 281,
+   "sha256": ""
+  },
+  {
+   "name": "黑底白字",
+   "category": "字幕",
+   "asset": "catalog/preset/字幕/黑底白字/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 355,
+   "sha256": ""
+  },
+  {
+   "name": "上主下副",
+   "category": "开场",
+   "asset": "catalog/preset/开场/上主下副/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 219,
+   "sha256": ""
+  },
+  {
+   "name": "圆角底开场",
+   "category": "开场",
+   "asset": "catalog/preset/开场/圆角底开场/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 308,
+   "sha256": ""
+  },
+  {
+   "name": "宋体开场",
+   "category": "开场",
+   "asset": "catalog/preset/开场/宋体开场/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 247,
+   "sha256": ""
+  },
+  {
+   "name": "居中大标题",
+   "category": "开场",
+   "asset": "catalog/preset/开场/居中大标题/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 250,
+   "sha256": ""
+  },
+  {
+   "name": "手写开场",
+   "category": "开场",
+   "asset": "catalog/preset/开场/手写开场/",
+   "files": [
+    "preset.toml",
+    "志莽行书.ttf"
+   ],
+   "bytes": 4063808,
+   "sha256": ""
+  },
+  {
+   "name": "细线开场",
+   "category": "开场",
+   "asset": "catalog/preset/开场/细线开场/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 233,
+   "sha256": ""
+  },
+  {
+   "name": "金色开场",
+   "category": "开场",
+   "asset": "catalog/preset/开场/金色开场/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 246,
+   "sha256": ""
+  },
+  {
+   "name": "黑底开场",
+   "category": "开场",
+   "asset": "catalog/preset/开场/黑底开场/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 304,
+   "sha256": ""
+  },
+  {
+   "name": "双色叠字",
+   "category": "标题",
+   "asset": "catalog/preset/标题/双色叠字/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 249,
+   "sha256": ""
+  },
+  {
+   "name": "宋体书法标题",
+   "category": "标题",
+   "asset": "catalog/preset/标题/宋体书法标题/",
+   "files": [
+    "preset.toml",
+    "思源宋体.ttf"
+   ],
+   "bytes": 25125792,
+   "sha256": ""
+  },
+  {
+   "name": "得意黑倾斜",
+   "category": "标题",
+   "asset": "catalog/preset/标题/得意黑倾斜/",
+   "files": [
+    "preset.toml",
+    "得意黑.ttf"
+   ],
+   "bytes": 2630049,
+   "sha256": ""
+  },
+  {
+   "name": "投影厚重",
+   "category": "标题",
+   "asset": "catalog/preset/标题/投影厚重/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 265,
+   "sha256": ""
+  },
+  {
+   "name": "站酷圆润标题",
+   "category": "标题",
+   "asset": "catalog/preset/标题/站酷圆润标题/",
+   "files": [
+    "preset.toml",
+    "站酷庆科黄油体.ttf"
+   ],
+   "bytes": 8328981,
+   "sha256": ""
+  },
+  {
+   "name": "粗黑大标题",
+   "category": "标题",
+   "asset": "catalog/preset/标题/粗黑大标题/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 253,
+   "sha256": ""
+  },
+  {
+   "name": "细体极简",
+   "category": "标题",
+   "asset": "catalog/preset/标题/细体极简/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 221,
+   "sha256": ""
+  },
+  {
+   "name": "金边冲击字",
+   "category": "标题",
+   "asset": "catalog/preset/标题/金边冲击字/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 253,
+   "sha256": ""
+  },
+  {
+   "name": "黑底白字条",
+   "category": "标题",
+   "asset": "catalog/preset/标题/黑底白字条/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 312,
+   "sha256": ""
+  },
+  {
+   "name": "双行歌词",
+   "category": "歌词",
+   "asset": "catalog/preset/歌词/双行歌词/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 285,
+   "sha256": ""
+  },
+  {
+   "name": "圆底歌词",
+   "category": "歌词",
+   "asset": "catalog/preset/歌词/圆底歌词/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 341,
+   "sha256": ""
+  },
+  {
+   "name": "居中歌词",
+   "category": "歌词",
+   "asset": "catalog/preset/歌词/居中歌词/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 266,
+   "sha256": ""
+  },
+  {
+   "name": "底部小字歌词",
+   "category": "歌词",
+   "asset": "catalog/preset/歌词/底部小字歌词/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 272,
+   "sha256": ""
+  },
+  {
+   "name": "斜体歌词",
+   "category": "歌词",
+   "asset": "catalog/preset/歌词/斜体歌词/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 280,
+   "sha256": ""
+  },
+  {
+   "name": "毛笔歌词",
+   "category": "歌词",
+   "asset": "catalog/preset/歌词/毛笔歌词/",
+   "files": [
+    "preset.toml",
+    "刘建毛草体.ttf"
+   ],
+   "bytes": 4952105,
+   "sha256": ""
+  },
+  {
+   "name": "淡入歌词",
+   "category": "歌词",
+   "asset": "catalog/preset/歌词/淡入歌词/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 281,
+   "sha256": ""
+  },
+  {
+   "name": "黄字歌词",
+   "category": "歌词",
+   "asset": "catalog/preset/歌词/黄字歌词/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 265,
+   "sha256": ""
+  },
+  {
+   "name": "下期见",
+   "category": "片尾",
+   "asset": "catalog/preset/片尾/下期见/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 247,
+   "sha256": ""
+  },
+  {
+   "name": "两行落款",
+   "category": "片尾",
+   "asset": "catalog/preset/片尾/两行落款/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 241,
+   "sha256": ""
+  },
+  {
+   "name": "圆角片尾",
+   "category": "片尾",
+   "asset": "catalog/preset/片尾/圆角片尾/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 309,
+   "sha256": ""
+  },
+  {
+   "name": "手写落款",
+   "category": "片尾",
+   "asset": "catalog/preset/片尾/手写落款/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 249,
+   "sha256": ""
+  },
+  {
+   "name": "极简落款",
+   "category": "片尾",
+   "asset": "catalog/preset/片尾/极简落款/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 222,
+   "sha256": ""
+  },
+  {
+   "name": "求关注",
+   "category": "片尾",
+   "asset": "catalog/preset/片尾/求关注/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 247,
+   "sha256": ""
+  },
+  {
+   "name": "谢谢观看",
+   "category": "片尾",
+   "asset": "catalog/preset/片尾/谢谢观看/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 249,
+   "sha256": ""
+  },
+  {
+   "name": "黑底片尾",
+   "category": "片尾",
+   "asset": "catalog/preset/片尾/黑底片尾/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 308,
+   "sha256": ""
+  },
+  {
+   "name": "倾斜花字",
+   "category": "花字",
+   "asset": "catalog/preset/花字/倾斜花字/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 262,
+   "sha256": ""
+  },
+  {
+   "name": "圆角贴纸字",
+   "category": "花字",
+   "asset": "catalog/preset/花字/圆角贴纸字/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 308,
+   "sha256": ""
+  },
+  {
+   "name": "快乐体花字",
+   "category": "花字",
+   "asset": "catalog/preset/花字/快乐体花字/",
+   "files": [
+    "preset.toml",
+    "站酷快乐体.ttf"
+   ],
+   "bytes": 1515244,
+   "sha256": ""
+  },
+  {
+   "name": "投影花字",
+   "category": "花字",
+   "asset": "catalog/preset/花字/投影花字/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 261,
+   "sha256": ""
+  },
+  {
+   "name": "毛笔花字",
+   "category": "花字",
+   "asset": "catalog/preset/花字/毛笔花字/",
+   "files": [
+    "preset.toml",
+    "龙藏体.ttf"
+   ],
+   "bytes": 5162781,
+   "sha256": ""
+  },
+  {
+   "name": "渐变feel花字",
+   "category": "花字",
+   "asset": "catalog/preset/花字/渐变feel花字/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 309,
+   "sha256": ""
+  },
+  {
+   "name": "温柔花字",
+   "category": "花字",
+   "asset": "catalog/preset/花字/温柔花字/",
+   "files": [
+    "preset.toml",
+    "站酷小薇体.ttf"
+   ],
+   "bytes": 6314083,
+   "sha256": ""
+  },
+  {
+   "name": "粗描边花字",
+   "category": "花字",
+   "asset": "catalog/preset/花字/粗描边花字/",
+   "files": [
+    "preset.toml"
+   ],
+   "bytes": 250,
+   "sha256": ""
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-kodak-kodachrome-25"
+name = "柯达柯达克罗姆25"
+kind = "filter"
+category = "胶片质感"
+order = 156
+description = "G'MIC 调色预设 kodak_kodachrome_25 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

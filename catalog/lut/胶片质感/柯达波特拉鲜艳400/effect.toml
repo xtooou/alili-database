@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-kodak-portra-400-vc"
+name = "柯达波特拉鲜艳400"
+kind = "filter"
+category = "胶片质感"
+order = 581
+description = "G'MIC 调色预设 kodak_portra_400_vc · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

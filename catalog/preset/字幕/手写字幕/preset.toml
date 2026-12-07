@@ -1,0 +1,15 @@
+id = "alili.cn.2.07"
+name = "手写字幕"
+language = "Chinese"
+order = 117
+font = "马善政毛笔体.ttf"
+offsetY = 0.32
+
+[style]
+fontFamily = "Ma Shan Zheng"
+fontWeight = 400
+fontSize = 0.09
+color = "#FFF3D6"
+strokeWidth = 0.008
+strokeColor = "#2B2B2B"
+content = "这一段话要打字幕"

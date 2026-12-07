@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-agfa-ultra-color-100"
+name = "爱克发100 2"
+kind = "filter"
+category = "胶片质感"
+order = 487
+description = "G'MIC 调色预设 agfa_ultra_color_100 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

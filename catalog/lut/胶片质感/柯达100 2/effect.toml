@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-kodak-elite-100-xpro"
+name = "柯达100 2"
+kind = "filter"
+category = "胶片质感"
+order = 494
+description = "G'MIC 调色预设 kodak_elite_100_xpro · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

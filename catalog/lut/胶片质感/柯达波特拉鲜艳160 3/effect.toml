@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-kodak-portra-160-vc-3"
+name = "柯达波特拉鲜艳160 3"
+kind = "filter"
+category = "胶片质感"
+order = 570
+description = "G'MIC 调色预设 kodak_portra_160_vc_++ · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

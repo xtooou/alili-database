@@ -1,0 +1,42 @@
+format = 2
+
+[effect]
+id = "alili.wave-warp"
+name = "波浪扭曲"
+version = 2
+kind = "effect"
+category = "扭曲特效"
+order = 30
+intensity = "amplitude"
+description = "画面像水面一样起伏，横向纵向各一组正弦波，随时间缓慢流动。"
+
+[[param]]
+key = "amplitude"
+label = "幅度"
+type = "float"
+min = 0.0
+max = 0.06
+default = 0.012
+step = 0.001
+
+[[param]]
+key = "scale"
+label = "波长"
+type = "float"
+min = 2.0
+max = 40.0
+default = 9.0
+step = 0.1
+
+[[param]]
+key = "speed"
+label = "速度"
+type = "float"
+min = 0.0
+max = 4.0
+default = 1.2
+step = 0.01
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

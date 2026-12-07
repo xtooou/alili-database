@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-tealmagentagold"
+name = "青洋红金"
+kind = "filter"
+category = "电影调色"
+order = 188
+description = "G'MIC 调色预设 tealmagentagold · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

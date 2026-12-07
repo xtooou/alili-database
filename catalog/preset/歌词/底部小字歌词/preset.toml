@@ -1,0 +1,14 @@
+id = "alili.cn.6.03"
+name = "底部小字歌词"
+language = "Chinese"
+order = 153
+offsetY = 0.36
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 400
+fontSize = 0.06
+color = "#EDEDED"
+strokeWidth = 0.006
+strokeColor = "#000000"
+content = "风继续吹"

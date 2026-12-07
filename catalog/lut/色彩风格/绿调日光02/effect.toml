@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-green-day-02"
+name = "绿调日光02"
+kind = "filter"
+category = "色彩风格"
+order = 62
+description = "G'MIC 调色预设 green_day_02 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

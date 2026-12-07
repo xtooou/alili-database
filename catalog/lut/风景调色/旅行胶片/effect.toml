@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-debrup-travel-films-cube"
+name = "旅行胶片"
+kind = "filter"
+category = "风景调色"
+order = 228
+description = "G'MIC 调色预设 debrup_travel_films_cube · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

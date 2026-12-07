@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-wooden-gold-20"
+name = "色彩风格 760"
+kind = "filter"
+category = "色彩风格"
+order = 759
+description = "G'MIC 调色预设 wooden_gold_20 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

@@ -1,0 +1,48 @@
+{
+ "name": "alili-database",
+ "version": 1,
+ "types": [
+  {
+   "type": "effect",
+   "name": "画面特效",
+   "total": 82,
+   "index": "catalog/effect/index.json"
+  },
+  {
+   "type": "lut",
+   "name": "调色",
+   "total": 781,
+   "index": "catalog/lut/index.json"
+  },
+  {
+   "type": "transition",
+   "name": "转场",
+   "total": 58,
+   "index": "catalog/transition/index.json"
+  },
+  {
+   "type": "sticker",
+   "name": "贴纸",
+   "total": 2927,
+   "index": "catalog/sticker/index.json"
+  },
+  {
+   "type": "sound",
+   "name": "音效",
+   "total": 744,
+   "index": "catalog/sound/index.json"
+  },
+  {
+   "type": "font",
+   "name": "字体",
+   "total": 3136,
+   "index": "catalog/font/index.json"
+  },
+  {
+   "type": "preset",
+   "name": "文字预设",
+   "total": 49,
+   "index": "catalog/preset/index.json"
+  }
+ ]
+}

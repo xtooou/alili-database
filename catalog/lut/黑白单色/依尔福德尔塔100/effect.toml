@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-ilford-delta-100"
+name = "依尔福德尔塔100"
+kind = "filter"
+category = "黑白单色"
+order = 116
+description = "G'MIC 调色预设 ilford_delta_100 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

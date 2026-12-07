@@ -1,0 +1,25 @@
+format = 2
+
+[effect]
+id = "alili.tr-hrwind"
+name = "右风扫"
+version = 2
+kind = "transition"
+category = "风扫"
+order = 48
+intensity = "soft"
+description = "ffmpeg 原生转场 · hrwind"
+
+[[param]]
+key = "soft"
+label = "边缘柔和"
+type = "float"
+min = 0.001
+max = 0.35
+default = 0.08
+step = 0.001
+
+[transition]
+fallback = "cross-fade"
+xfade = "hrwind"
+entry = "effect.wgsl"

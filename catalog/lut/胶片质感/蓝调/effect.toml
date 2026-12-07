@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-prussian-blue"
+name = "蓝调"
+kind = "filter"
+category = "胶片质感"
+order = 707
+description = "G'MIC 调色预设 prussian_blue · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

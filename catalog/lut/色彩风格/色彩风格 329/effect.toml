@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-gremerta"
+name = "色彩风格 329"
+kind = "filter"
+category = "色彩风格"
+order = 328
+description = "G'MIC 调色预设 gremerta · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

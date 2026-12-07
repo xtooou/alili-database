@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-fatos"
+name = "色彩风格 246"
+kind = "filter"
+category = "色彩风格"
+order = 245
+description = "G'MIC 调色预设 fatos · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

@@ -1,0 +1,24 @@
+format = 2
+
+[effect]
+id = "alili.split-grid4"
+name = "四宫格"
+version = 2
+kind = "effect"
+category = "分屏镜像"
+order = 137
+intensity = "amount"
+description = "画面复制四份排成两行两列，每格独立留边。"
+
+[[param]]
+key = "amount"
+label = "强度"
+type = "float"
+min = 0.0
+max = 1.0
+default = 1.0
+step = 0.01
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

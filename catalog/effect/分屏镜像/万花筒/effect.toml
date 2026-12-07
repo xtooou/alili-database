@@ -1,0 +1,33 @@
+format = 2
+
+[effect]
+id = "alili.split-kaleido"
+name = "万花筒"
+version = 2
+kind = "effect"
+category = "分屏镜像"
+order = 92
+intensity = "segments"
+description = "按角度切成若干镜面拼成一个圆，转起来像万花筒。"
+
+[[param]]
+key = "segments"
+label = "镜面数"
+type = "float"
+min = 3.0
+max = 24.0
+default = 6.0
+step = 1.0
+
+[[param]]
+key = "rotate"
+label = "旋转"
+type = "float"
+min = 0.0
+max = 360.0
+default = 0.0
+step = 1.0
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

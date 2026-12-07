@@ -1,0 +1,17 @@
+id = "alili.cn.6.04"
+name = "圆底歌词"
+language = "Chinese"
+order = 154
+offsetY = 0.32
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 500
+fontSize = 0.07
+color = "#FFFFFF"
+background = "#000000"
+backgroundRadius = 0.008
+backgroundPaddingX = 0.022
+backgroundPaddingY = 0.01
+opacity = 0.88
+content = "风继续吹"

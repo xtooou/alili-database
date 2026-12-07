@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-mute-shift"
+name = "色彩风格 628"
+kind = "filter"
+category = "色彩风格"
+order = 627
+description = "G'MIC 调色预设 mute_shift · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

@@ -1,0 +1,33 @@
+format = 2
+
+[effect]
+id = "alili.blur-direction"
+name = "动感模糊"
+version = 2
+kind = "effect"
+category = "模糊特效"
+order = 42
+intensity = "amount"
+description = "按一个角度拉出方向性拖影，像快门较慢的运动镜头。"
+
+[[param]]
+key = "amount"
+label = "强度"
+type = "float"
+min = 0.0
+max = 1.0
+default = 0.5
+step = 0.01
+
+[[param]]
+key = "angle"
+label = "角度"
+type = "float"
+min = 0.0
+max = 360.0
+default = 15.0
+step = 1.0
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

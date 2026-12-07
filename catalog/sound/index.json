@@ -1,0 +1,5959 @@
+{
+ "type": "sound",
+ "name": "音效",
+ "total": 744,
+ "items": [
+  {
+   "id": "bf4b8f0641a0",
+   "name": "交火中-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/交火中-01.ogg",
+   "bytes": 12049,
+   "sha256": "bf4b8f0641a00e3264daa1992e9de1c5e14239eb18746f742ca81e12ffe92ea8"
+  },
+  {
+   "id": "5b0f1d0097c8",
+   "name": "交火中-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/交火中-02.ogg",
+   "bytes": 10485,
+   "sha256": "5b0f1d0097c8a88eb3108ccd1029ab37087419a1b1858adcb59f6a2298c27d54"
+  },
+  {
+   "id": "459483accfda",
+   "name": "任务失败-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/任务失败-01.ogg",
+   "bytes": 12610,
+   "sha256": "459483accfda6db7984e3afc109d00dee0be1f7f768efcbf5903cef9944ea43b"
+  },
+  {
+   "id": "294f2ae0df52",
+   "name": "任务失败-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/任务失败-02.ogg",
+   "bytes": 10178,
+   "sha256": "294f2ae0df520a5e669bd2c4b5e070c457a05a2593bf60aa56a6f9d793a8f105"
+  },
+  {
+   "id": "c2483f31d58e",
+   "name": "任务完成-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/任务完成-01.ogg",
+   "bytes": 13752,
+   "sha256": "c2483f31d58ec7ec2bf1271667f4beefc8767c58409a0335648f8ce0b4a46da7"
+  },
+  {
+   "id": "e6afa79a7e64",
+   "name": "任务完成-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/任务完成-02.ogg",
+   "bytes": 11493,
+   "sha256": "e6afa79a7e648291280d57454d7d09091c5a5af8b5865c9087bac233c567adb0"
+  },
+  {
+   "id": "06d29e7e129d",
+   "name": "冲上去-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/冲上去-01.ogg",
+   "bytes": 12514,
+   "sha256": "06d29e7e129dc00d8caf0b2a4951137538a54e830d8a6facce24d10081c85823"
+  },
+  {
+   "id": "f8ca2d8e7713",
+   "name": "冲上去-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/冲上去-02.ogg",
+   "bytes": 9655,
+   "sha256": "f8ca2d8e7713a471e9b5ad16806d4ad726c6ad76d6c70d64ccb73735b416dc40"
+  },
+  {
+   "id": "0aad0d7abd1f",
+   "name": "决胜局-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/决胜局-01.ogg",
+   "bytes": 12026,
+   "sha256": "0aad0d7abd1f12d52173da2267e2b4e671da3f33c0dbb78f0ba1c727dbcd9d86"
+  },
+  {
+   "id": "0b0841531f75",
+   "name": "决胜局-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/决胜局-02.ogg",
+   "bytes": 9952,
+   "sha256": "0b0841531f750dd6dcfb40a52eddbe51d0097f4a976a523e559c11a1d48aad6d"
+  },
+  {
+   "id": "ae0a2e596698",
+   "name": "决胜局-03",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/决胜局-03.ogg",
+   "bytes": 24529,
+   "sha256": "ae0a2e59669888e6ec93d8b061c91267895a18c29fb5045572cb25e2792bdc90"
+  },
+  {
+   "id": "4a49258fab1f",
+   "name": "准备-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/准备-01.ogg",
+   "bytes": 7313,
+   "sha256": "4a49258fab1f84b00d0060e1535218b22a3b4bba61ef4d989b82e4cab15d69b3"
+  },
+  {
+   "id": "64e189a22bcf",
+   "name": "准备-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/准备-02.ogg",
+   "bytes": 7644,
+   "sha256": "64e189a22bcf6768a46d34bdade886e7698502d1e2864a9407c29638199c5f1c"
+  },
+  {
+   "id": "9d72b8c15293",
+   "name": "准备-03",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/准备-03.ogg",
+   "bytes": 17018,
+   "sha256": "9d72b8c1529384edbf075eaf0f37b41b6087a2528d916b6fb6ac40d864470570"
+  },
+  {
+   "id": "220a1dc842b4",
+   "name": "准备好",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/准备好.ogg",
+   "bytes": 23701,
+   "sha256": "220a1dc842b4ff3ed42d449d1b2ef059c928f55ec0cd56c162bda470ea96938f"
+  },
+  {
+   "id": "1ba6aa2cb371",
+   "name": "出发-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/出发-01.ogg",
+   "bytes": 8283,
+   "sha256": "1ba6aa2cb3710fd7c6e021622b4ef0428a0107c8f2db2e0dda8de8bcbdb56fd3"
+  },
+  {
+   "id": "35c7b85d7493",
+   "name": "出发-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/出发-02.ogg",
+   "bytes": 7537,
+   "sha256": "35c7b85d74935a2718e067ba26cdddbb114ccea23fa7253ad2586a9065f1bec1"
+  },
+  {
+   "id": "9f67c1a3a07b",
+   "name": "击倒他",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/击倒他.ogg",
+   "bytes": 15769,
+   "sha256": "9f67c1a3a07bb705d5bf39cb6b6e9ec3aaae933bc7bb7501b6b093599b4b1532"
+  },
+  {
+   "id": "213a42a8af8d",
+   "name": "击倒她",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/击倒她.ogg",
+   "bytes": 16478,
+   "sha256": "213a42a8af8d9389f4d70b62350e94f0a66df0d06a4961eda7330d46b30b2201"
+  },
+  {
+   "id": "95ccb0e8effe",
+   "name": "击倒它",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/击倒它.ogg",
+   "bytes": 14518,
+   "sha256": "95ccb0e8effed790d82a8a83c2382cd3eaa327c4f1a329a0fb687e5371348265"
+  },
+  {
+   "id": "a3475e806d00",
+   "name": "剧情模式",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/剧情模式.ogg",
+   "bytes": 25645,
+   "sha256": "a3475e806d005a0e154f58e7e56b21f6bb900d249419bd7dad34d37c3562f4d7"
+  },
+  {
+   "id": "4dd9b9d914f6",
+   "name": "加时赛",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/加时赛.ogg",
+   "bytes": 18469,
+   "sha256": "4dd9b9d914f64719dfc1764516dcc3fd0fc430f409767eaa47aa14b911423157"
+  },
+  {
+   "id": "fdeff2e096b1",
+   "name": "升级-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/升级-01.ogg",
+   "bytes": 9796,
+   "sha256": "fdeff2e096b1e5b9e9239f79488b2914db4e9e54d2fd703a3082430e729abede"
+  },
+  {
+   "id": "a8f24cc9397f",
+   "name": "升级-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/升级-02.ogg",
+   "bytes": 8599,
+   "sha256": "a8f24cc9397f943d5c16244bac4f79338355f620a66b7c41088c0c46017779eb"
+  },
+  {
+   "id": "0b7772ed381e",
+   "name": "压制火力-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/压制火力-01.ogg",
+   "bytes": 10924,
+   "sha256": "0b7772ed381e60d38f7ff7f0074254873e98c440015b63e53828014f16992d58"
+  },
+  {
+   "id": "7894609d0c43",
+   "name": "压制火力-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/压制火力-02.ogg",
+   "bytes": 12883,
+   "sha256": "7894609d0c434d1781d246e5f98925e9f328fe2efe881181cc00a632ba67ea4f"
+  },
+  {
+   "id": "b3a6dfbe5f0c",
+   "name": "呼叫支援-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/呼叫支援-01.ogg",
+   "bytes": 10556,
+   "sha256": "b3a6dfbe5f0c2e6fe65e46fd2bcefd9ec00df5ce606c84ffaeb7b3d717cc2fb3"
+  },
+  {
+   "id": "f1956bb5ece7",
+   "name": "呼叫支援-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/呼叫支援-02.ogg",
+   "bytes": 9860,
+   "sha256": "f1956bb5ece744b6696d4e8a6ab2b6649c157eb5c2c122559ccf8b118dd2d125"
+  },
+  {
+   "id": "03a61b0df573",
+   "name": "回合-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/回合-01.ogg",
+   "bytes": 8652,
+   "sha256": "03a61b0df57363f1e6ded55f065bdd963f6b0aae884aad8cb36ae011a6917279"
+  },
+  {
+   "id": "8af1256ac2ab",
+   "name": "回合-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/回合-02.ogg",
+   "bytes": 7918,
+   "sha256": "8af1256ac2ab1a917e71a60c7593ef6b2b59b789a2d021de5df6e1e86d060e5c"
+  },
+  {
+   "id": "cb553cdc3654",
+   "name": "回合-03",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/回合-03.ogg",
+   "bytes": 21527,
+   "sha256": "cb553cdc365409f927a659088ff08a47bcc20a20a4a113ac1a0e8d325b394df7"
+  },
+  {
+   "id": "0ab798f390fc",
+   "name": "回合-04",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/回合-04.ogg",
+   "bytes": 22489,
+   "sha256": "0ab798f390fcdbc58d5062fdac62ded70191ce20a7d459d2c78309ce6912408d"
+  },
+  {
+   "id": "1c5e74232f32",
+   "name": "回合-05",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/回合-05.ogg",
+   "bytes": 23004,
+   "sha256": "1c5e74232f32dbe3e28556e17f485badaed777f0961b0f688523757ee59494b9"
+  },
+  {
+   "id": "77f821add1c1",
+   "name": "回合-06",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/回合-06.ogg",
+   "bytes": 22109,
+   "sha256": "77f821add1c100e0149bb0b86fdbe0410fcb7a37adc3b6cda79970cfa49daf0e"
+  },
+  {
+   "id": "9f20a3a037d2",
+   "name": "回合-07",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/回合-07.ogg",
+   "bytes": 22937,
+   "sha256": "9f20a3a037d2937f8ac43727b9a68b416ddb66a27c976f26e72ed0ad9c9b4943"
+  },
+  {
+   "id": "7e8508073624",
+   "name": "坚守",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/坚守.ogg",
+   "bytes": 7554,
+   "sha256": "7e8508073624c60dc967b0af9f7ec2fdaba6defa29f39bc3d223fc05370e5fee"
+  },
+  {
+   "id": "bf5439f10774",
+   "name": "多杀",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/多杀.ogg",
+   "bytes": 19452,
+   "sha256": "bf5439f1077424c593d8908220aaed2e2bbe9fd474cdff5eda5fe3f641b75867"
+  },
+  {
+   "id": "0871612a0cb9",
+   "name": "失败-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/失败-01.ogg",
+   "bytes": 12277,
+   "sha256": "0871612a0cb9ac839db974e5c674dcf246156a3dd6106d23e6437533d1575b36"
+  },
+  {
+   "id": "6544b106f384",
+   "name": "失败-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/失败-02.ogg",
+   "bytes": 11538,
+   "sha256": "6544b106f384eea4dd4c3e885b708c0b2781311381db317527d47118ed15a0c0"
+  },
+  {
+   "id": "b21aab4d4897",
+   "name": "失败-03",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/失败-03.ogg",
+   "bytes": 20539,
+   "sha256": "b21aab4d4897f6d331fc354a4827edd56ab621a2a74dbbffd123e379d2f0c858"
+  },
+  {
+   "id": "64d142a3c956",
+   "name": "守住",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/守住.ogg",
+   "bytes": 7245,
+   "sha256": "64d142a3c956cb6025e607f08402e06f339ebc86a58013bcc4c1452f5dd16011"
+  },
+  {
+   "id": "70d80e1bdd30",
+   "name": "完胜",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/完胜.ogg",
+   "bytes": 24628,
+   "sha256": "70d80e1bdd30649edd17419e6f8cddc9c69694b4c9a4890d132e40c65bc91a5b"
+  },
+  {
+   "id": "2694898b5d28",
+   "name": "对战模式",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/对战模式.ogg",
+   "bytes": 22354,
+   "sha256": "2694898b5d28e2894b6fd9e6c4b9a8bca8dfdf6cbd36b3f3ace9066b9c41af23"
+  },
+  {
+   "id": "f7cf8b756fb6",
+   "name": "小心-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/小心-01.ogg",
+   "bytes": 8750,
+   "sha256": "f7cf8b756fb63dd6785a288577ed95bff24d8dfd514f58d25962a6c479c78dff"
+  },
+  {
+   "id": "f2b8648f0f8e",
+   "name": "小心-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/小心-02.ogg",
+   "bytes": 7251,
+   "sha256": "f2b8648f0f8e6c47dbf4eaa3340de8b3d6ae1f200b4e462b07c0daa78cd5d9fd"
+  },
+  {
+   "id": "70480d6bc7b4",
+   "name": "就位-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/就位-01.ogg",
+   "bytes": 7876,
+   "sha256": "70480d6bc7b48ddd14b3c9a3d1f9ec3b4dca13fce3596cff4229ed60f2f3d98e"
+  },
+  {
+   "id": "bf1995b0ea70",
+   "name": "就位-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/就位-02.ogg",
+   "bytes": 7085,
+   "sha256": "bf1995b0ea70de3c8c1c3a64e52abc9d841f13f614e93b6a79406ad94752baca"
+  },
+  {
+   "id": "0ef08cd68145",
+   "name": "平局-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/平局-01.ogg",
+   "bytes": 20186,
+   "sha256": "0ef08cd681459052e4173da5f5aa479a77040d9e1ce38c8e09f9f9ca0a806989"
+  },
+  {
+   "id": "cdaed06d3748",
+   "name": "平局-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/平局-02.ogg",
+   "bytes": 10606,
+   "sha256": "cdaed06d374835a7e741883cbbe38188cad0e1c042644323c69c6f4697a63864"
+  },
+  {
+   "id": "50f77ed116d6",
+   "name": "平局-03",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/平局-03.ogg",
+   "bytes": 10072,
+   "sha256": "50f77ed116d64f01ce96f0da085f6018333f08b4ec91e7acd6ac5721c22e6685"
+  },
+  {
+   "id": "6a7619c14a02",
+   "name": "平局-04",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/平局-04.ogg",
+   "bytes": 15534,
+   "sha256": "6a7619c14a021d9a69092fd891231d2d4ab15076135ff1404bc6216ae728ae97"
+  },
+  {
+   "id": "d08e8bad2146",
+   "name": "开始",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/开始.ogg",
+   "bytes": 17414,
+   "sha256": "d08e8bad2146c61d4431d0e5d8f6cf039417dba3ab0f5c4b63ac5360ef4b9904"
+  },
+  {
+   "id": "fc16c61cd474",
+   "name": "开打",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/开打.ogg",
+   "bytes": 14444,
+   "sha256": "fc16c61cd474da6c80fffe34fb3bfcee79b754fcc345bd916b0e66a826695e89"
+  },
+  {
+   "id": "badaeb219467",
+   "name": "强化-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/强化-01.ogg",
+   "bytes": 9356,
+   "sha256": "badaeb219467b3ffadcd6a8a20761e81613820c16432813a38468488a14c4fe3"
+  },
+  {
+   "id": "49ae4c253ec3",
+   "name": "强化-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/强化-02.ogg",
+   "bytes": 8472,
+   "sha256": "49ae4c253ec3ee63c26015959031eee8dd771c1c1ae4913a05ebf7d8fc2ac2e0"
+  },
+  {
+   "id": "afbbe1616054",
+   "name": "快点-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/快点-01.ogg",
+   "bytes": 9445,
+   "sha256": "afbbe16160541929d7565f4fd7c81b61b2c873aceb6478cc0ba2058c5aa80b41"
+  },
+  {
+   "id": "f5b03e3c048f",
+   "name": "快点-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/快点-02.ogg",
+   "bytes": 7779,
+   "sha256": "f5b03e3c048fa951ab41be56b4441e3714c44e98e3f33327a065692c1e8c9411"
+  },
+  {
+   "id": "a2a09925af45",
+   "name": "恭喜-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/恭喜-01.ogg",
+   "bytes": 13609,
+   "sha256": "a2a09925af456d0b20c017cf57d217a18ccf4d6c95beed245acc54aa63c92c98"
+  },
+  {
+   "id": "9e8421f498ec",
+   "name": "恭喜-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/恭喜-02.ogg",
+   "bytes": 13055,
+   "sha256": "9e8421f498ec6434a7c3d5101e29960e13301154076b927180a25fb6d6578e26"
+  },
+  {
+   "id": "6b27c070addc",
+   "name": "手雷来袭-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/手雷来袭-01.ogg",
+   "bytes": 10928,
+   "sha256": "6b27c070addc1fef360a2b557cf93dd87d0c2385325c8fe85d56c7405b7ffca7"
+  },
+  {
+   "id": "f4134f3c3dd2",
+   "name": "手雷来袭-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/手雷来袭-02.ogg",
+   "bytes": 11582,
+   "sha256": "f4134f3c3dd2572906c4d0832d4014c5983b2b8725d045563fcfc67ecfed1e3a"
+  },
+  {
+   "id": "030b73cd051b",
+   "name": "换弹-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/换弹-01.ogg",
+   "bytes": 9045,
+   "sha256": "030b73cd051b6d3b3104cb0f6c64ef5260258279a15c478963a56910cd280d99"
+  },
+  {
+   "id": "0f6a6336b0bd",
+   "name": "换弹-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/换弹-02.ogg",
+   "bytes": 8972,
+   "sha256": "0f6a6336b0bda452e84f691faf1f4abf706125cbefd799752db1d57f45dbe52d"
+  },
+  {
+   "id": "9adf16ec7b0b",
+   "name": "掩护我-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/掩护我-01.ogg",
+   "bytes": 7854,
+   "sha256": "9adf16ec7b0b9393f8128e1317b7983dd0a244dbbdeeeadf9912da0c4e216106"
+  },
+  {
+   "id": "3f0db8b18a7f",
+   "name": "掩护我-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/掩护我-02.ogg",
+   "bytes": 7230,
+   "sha256": "3f0db8b18a7f0d93dc7d8c0baea556886f3f23aa4fd2b15b284a16c0b96da5dd"
+  },
+  {
+   "id": "5ad14a582e95",
+   "name": "掩护背后-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/掩护背后-01.ogg",
+   "bytes": 10020,
+   "sha256": "5ad14a582e950b628056ccb17879bee5cdb9f8b9c419477b45c638c67f484b38"
+  },
+  {
+   "id": "beefb17ad63d",
+   "name": "掩护背后-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/掩护背后-02.ogg",
+   "bytes": 9132,
+   "sha256": "beefb17ad63dbbfa437c6d57de79920501e55e37c14ea9016ce682a5d6bc7ac8"
+  },
+  {
+   "id": "fb84ff9f243c",
+   "name": "播报-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/播报-01.ogg",
+   "bytes": 7348,
+   "sha256": "fb84ff9f243c2dcbbd22e6f1a553f2d39808686df06e4a83a75c557af7f8e802"
+  },
+  {
+   "id": "58ecc2a3d152",
+   "name": "播报-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/播报-02.ogg",
+   "bytes": 7331,
+   "sha256": "58ecc2a3d1528f75ee74d1fed84586afbafce5134a27e1ba1dcc3dcd42074d4d"
+  },
+  {
+   "id": "e0f9037d43ec",
+   "name": "播报-03",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/播报-03.ogg",
+   "bytes": 8165,
+   "sha256": "e0f9037d43ec91fee85acfe32c6d9447332847dc69d4fd50e5d4ce4dd28482bd"
+  },
+  {
+   "id": "cc322a3a0632",
+   "name": "播报-04",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/播报-04.ogg",
+   "bytes": 7849,
+   "sha256": "cc322a3a06323264862301664dcfd4e0dc53d27f65d5717d2d3977f62be433b4"
+  },
+  {
+   "id": "47fc7222f50c",
+   "name": "播报-05",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/播报-05.ogg",
+   "bytes": 8194,
+   "sha256": "47fc7222f50c56e6c242bfc0b669ee54085383f8afbd057489b09645f5e857e4"
+  },
+  {
+   "id": "9a1577f2e8f3",
+   "name": "播报-06",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/播报-06.ogg",
+   "bytes": 7352,
+   "sha256": "9a1577f2e8f3ca95d959bf542553aceb69c4a4d6872d21e862dbf30992472454"
+  },
+  {
+   "id": "6a3fec88dd24",
+   "name": "播报-07",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/播报-07.ogg",
+   "bytes": 8263,
+   "sha256": "6a3fec88dd24382bad14882d4cc1c1b32ef9db431cc3e19496ed888ad4ed89d5"
+  },
+  {
+   "id": "83de2bbeae91",
+   "name": "播报-08",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/播报-08.ogg",
+   "bytes": 8228,
+   "sha256": "83de2bbeae91edb680df856a947a7f781a737bc20702ebe29acd388541e68b62"
+  },
+  {
+   "id": "7365b37815c1",
+   "name": "播报-09",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/播报-09.ogg",
+   "bytes": 9082,
+   "sha256": "7365b37815c119d7ee23b8fd96e87d5643f8df4dd55583ef5943cdd4cc8713fa"
+  },
+  {
+   "id": "2f42f3f53c59",
+   "name": "播报-10",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/播报-10.ogg",
+   "bytes": 8122,
+   "sha256": "2f42f3f53c59e3bf9c04a1f0e80911b706a1928462b2c4f255b0510fae71a770"
+  },
+  {
+   "id": "79e166013887",
+   "name": "播报-11",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/播报-11.ogg",
+   "bytes": 8178,
+   "sha256": "79e166013887f7ebbb61de0be67321068f7bd5296f6add9b9798961e34358c0b"
+  },
+  {
+   "id": "d1722ed47354",
+   "name": "播报-12",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/播报-12.ogg",
+   "bytes": 8242,
+   "sha256": "d1722ed4735469edf5271f8b578e331e9a54f9a62e3e8162591a1b54b65a4630"
+  },
+  {
+   "id": "bd1ed64917b5",
+   "name": "播报-13",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/播报-13.ogg",
+   "bytes": 9054,
+   "sha256": "bd1ed64917b5ce436ad935d61c3ddeff2a9d5cf5e81c09701d4589dde818d72e"
+  },
+  {
+   "id": "5a80c1af8ee5",
+   "name": "播报-14",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/播报-14.ogg",
+   "bytes": 8716,
+   "sha256": "5a80c1af8ee5e6ed0e90406cca5012b129571068918b86c2248891ced1409231"
+  },
+  {
+   "id": "4d682893f7ac",
+   "name": "播报-15",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/播报-15.ogg",
+   "bytes": 8737,
+   "sha256": "4d682893f7acf2502bb896d9ab9f389255439259e0ca7fbe02b8b2b9a05b7339"
+  },
+  {
+   "id": "814fbcff6921",
+   "name": "播报-16",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/播报-16.ogg",
+   "bytes": 8860,
+   "sha256": "814fbcff692186336a01e4bba085b8fbd6273993c639f1f8657ef723ccbdd918"
+  },
+  {
+   "id": "bbfd65e9f6b8",
+   "name": "播报-17",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/播报-17.ogg",
+   "bytes": 7655,
+   "sha256": "bbfd65e9f6b87a1e0a6d93a10705c8cc05346311cf4f82e81b5a8bea623b5a81"
+  },
+  {
+   "id": "17c1ee85df6e",
+   "name": "播报-18",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/播报-18.ogg",
+   "bytes": 7240,
+   "sha256": "17c1ee85df6e488cda27fa983968b5ebfe62b4ee830402332d90cc4c650a40a0"
+  },
+  {
+   "id": "5c3c02854058",
+   "name": "播报-19",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/播报-19.ogg",
+   "bytes": 8645,
+   "sha256": "5c3c028540584ff83b50624513babef783eb9710db86433183d4ceb7c64d7abd"
+  },
+  {
+   "id": "b4af936b4a8d",
+   "name": "播报-20",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/播报-20.ogg",
+   "bytes": 7407,
+   "sha256": "b4af936b4a8d5b89483373119bd304eee7091b9fd42edbb2d31fbb782f3901e5"
+  },
+  {
+   "id": "92fdd7dd9148",
+   "name": "新纪录-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/新纪录-01.ogg",
+   "bytes": 12155,
+   "sha256": "92fdd7dd91489d531512c4fc65820317017eff34282ee09f35bb7349ef7b50ac"
+  },
+  {
+   "id": "ec6af44ac1ed",
+   "name": "新纪录-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/新纪录-02.ogg",
+   "bytes": 10900,
+   "sha256": "ec6af44ac1ed9af043ce3b460ebf31fcf0f7ee88d296d21c94794439f1ef2080"
+  },
+  {
+   "id": "648013cc8f86",
+   "name": "时间",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/时间.ogg",
+   "bytes": 16059,
+   "sha256": "648013cc8f86b0404b2fe23a24c252bf567f7b88ce8305c4580ad50b7b3532eb"
+  },
+  {
+   "id": "db3e3a877125",
+   "name": "时间到-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/时间到-01.ogg",
+   "bytes": 12749,
+   "sha256": "db3e3a87712591f4ea4fe0ac9d9ef0dddd760a34bd419dda24eea021b33ee149"
+  },
+  {
+   "id": "4dec7ee8c5d7",
+   "name": "时间到-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/时间到-02.ogg",
+   "bytes": 9289,
+   "sha256": "4dec7ee8c5d797fd5ef80ce43445ecca13457ce14a9802b3452826d771850b6f"
+  },
+  {
+   "id": "232c59c88113",
+   "name": "格斗喊声-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/格斗喊声-01.ogg",
+   "bytes": 15705,
+   "sha256": "232c59c88113298e4d7de15a0ad4e00efb4d040d3efec683dd5f9b1394ce0eac"
+  },
+  {
+   "id": "4bcce4637aca",
+   "name": "格斗喊声-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/格斗喊声-02.ogg",
+   "bytes": 14689,
+   "sha256": "4bcce4637acaad6cb0ce949ad2adaeb71a1f6382cc3c143488a65c47173e154d"
+  },
+  {
+   "id": "95155ea07826",
+   "name": "格斗喊声-03",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/格斗喊声-03.ogg",
+   "bytes": 13736,
+   "sha256": "95155ea07826b3c4f5fb034441f460e02e1d9e8646ee82260959f98045c86990"
+  },
+  {
+   "id": "44ea4ef78e6c",
+   "name": "格斗喊声-04",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/格斗喊声-04.ogg",
+   "bytes": 16480,
+   "sha256": "44ea4ef78e6cc9c871f9eb7c13398142109dcc657d33216f57b8883b767044a1"
+  },
+  {
+   "id": "983d7bcfa1ef",
+   "name": "格斗喊声-05",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/格斗喊声-05.ogg",
+   "bytes": 16416,
+   "sha256": "983d7bcfa1efdd1ffb80aaca4b5a28526d0acad4193398317a1dd210bae97723"
+  },
+  {
+   "id": "07df86630921",
+   "name": "格斗喊声-06",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/格斗喊声-06.ogg",
+   "bytes": 15379,
+   "sha256": "07df8663092138a779965fe27fbebd841fd5a944861b3d18ae44a60fd4557588"
+  },
+  {
+   "id": "7caef2f1872c",
+   "name": "格斗喊声-07",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/格斗喊声-07.ogg",
+   "bytes": 15939,
+   "sha256": "7caef2f1872c5422b63e66cc0f92b98d2e648361ac0a30f2cd88724adb0b54cb"
+  },
+  {
+   "id": "95252ecad565",
+   "name": "格斗喊声-08",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/格斗喊声-08.ogg",
+   "bytes": 16488,
+   "sha256": "95252ecad565d4bf0ef659b6d951d38a9f4ba93f1dfbc59897bf23590e002101"
+  },
+  {
+   "id": "3ac6ec321f4a",
+   "name": "格斗喊声-09",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/格斗喊声-09.ogg",
+   "bytes": 13153,
+   "sha256": "3ac6ec321f4a9bb64207cdd1a3ea11e6faa1d3bac3adb2ca181979d82a14a6c0"
+  },
+  {
+   "id": "41389bf806d2",
+   "name": "格斗喊声-10",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/格斗喊声-10.ogg",
+   "bytes": 17705,
+   "sha256": "41389bf806d221a287bb87568ddcba48f17bf22691a3aa008c29409de807340c"
+  },
+  {
+   "id": "1b365bf8b42c",
+   "name": "正确-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/正确-01.ogg",
+   "bytes": 8642,
+   "sha256": "1b365bf8b42c2ab6d1ba9baae123964cdc18661025734628432f59ea1d4e7c1d"
+  },
+  {
+   "id": "83666cb88864",
+   "name": "正确-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/正确-02.ogg",
+   "bytes": 7676,
+   "sha256": "83666cb88864e7eed60d231d006a4c115a6760cd38367a6636cc8517b20b6f46"
+  },
+  {
+   "id": "6a2b612d150f",
+   "name": "死斗",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/死斗.ogg",
+   "bytes": 18465,
+   "sha256": "6a2b612d150f57f922cbafc06c78013c2205ab12af4bb482f56194d00da36e67"
+  },
+  {
+   "id": "d9fe4a9817c5",
+   "name": "游戏结束-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/游戏结束-01.ogg",
+   "bytes": 13610,
+   "sha256": "d9fe4a9817c5ebb740f0be3dc0ff63d9acaae064e4b11dd6d0aa3daa05c38e47"
+  },
+  {
+   "id": "cfa5557052e6",
+   "name": "游戏结束-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/游戏结束-02.ogg",
+   "bytes": 11850,
+   "sha256": "cfa5557052e6ee604fe53925ef79edc2901f7c8288f51a7429b1cabab4da311d"
+  },
+  {
+   "id": "25ae813585ad",
+   "name": "游戏结束-03",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/游戏结束-03.ogg",
+   "bytes": 22605,
+   "sha256": "25ae813585ad19ccbbe65d09e1ab42b79daf1b1df75f3e5a03f40918ebee82c3"
+  },
+  {
+   "id": "57916845ee4f",
+   "name": "火箭筒-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/火箭筒-01.ogg",
+   "bytes": 9670,
+   "sha256": "57916845ee4f8c5573b074d53f23376621a9a2da1d57d3fea0a77082f78d5c36"
+  },
+  {
+   "id": "f4751983f437",
+   "name": "火箭筒-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/火箭筒-02.ogg",
+   "bytes": 9406,
+   "sha256": "f4751983f43796b07afd952f0aae5d981224927f22b64c4f38eacd7fe408f95f"
+  },
+  {
+   "id": "b9236560ae54",
+   "name": "狙击手-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/狙击手-01.ogg",
+   "bytes": 9210,
+   "sha256": "b9236560ae541c8afe027f919215f341e76776d4e201c1aff765a72ab89ac9de"
+  },
+  {
+   "id": "41942334f1c3",
+   "name": "狙击手-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/狙击手-02.ogg",
+   "bytes": 8586,
+   "sha256": "41942334f1c3b30a6762bbe012dd9aa2d0f37cfe28bbe952f1a379f124d170b0"
+  },
+  {
+   "id": "df1f1708cd85",
+   "name": "玩家-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/玩家-01.ogg",
+   "bytes": 22368,
+   "sha256": "df1f1708cd85986526f8d010e4e429e91fcc7d45e8f3ff3bea4da7e12a74e79c"
+  },
+  {
+   "id": "b5982a55feb5",
+   "name": "玩家-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/玩家-02.ogg",
+   "bytes": 18108,
+   "sha256": "b5982a55feb5772164f0c5a15695b08f92cde352d6e803abb07be0aaaa584ae3"
+  },
+  {
+   "id": "adc497742d22",
+   "name": "生存模式",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/生存模式.ogg",
+   "bytes": 25182,
+   "sha256": "adc497742d22a77d55ec7631c99bda94baeed99d605b9f12f02d1e40a38e2cf4"
+  },
+  {
+   "id": "f1d39f42616c",
+   "name": "目标摧毁-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/目标摧毁-01.ogg",
+   "bytes": 13813,
+   "sha256": "f1d39f42616c21b41f190a5968b16d74d5607d7d7adb277321f33358c08b1a83"
+  },
+  {
+   "id": "c247516343da",
+   "name": "目标摧毁-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/目标摧毁-02.ogg",
+   "bytes": 11668,
+   "sha256": "c247516343dad0eb8df3402c2be0377f4abc1d555a6e9d6a51d17e59ceb98ea3"
+  },
+  {
+   "id": "68f8443926d5",
+   "name": "目标达成-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/目标达成-01.ogg",
+   "bytes": 13915,
+   "sha256": "68f8443926d5cffce18661e123ad2119b61396ba655c31b1518cd36027fae1b4"
+  },
+  {
+   "id": "4c3f12a825d6",
+   "name": "目标达成-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/目标达成-02.ogg",
+   "bytes": 12594,
+   "sha256": "4c3f12a825d6f656c54aff93af25e9d6b63287a47821865a20c7ca638776a9c4"
+  },
+  {
+   "id": "cdca9b9946fe",
+   "name": "突然死亡",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/突然死亡.ogg",
+   "bytes": 20614,
+   "sha256": "cdca9b9946fe7104a767f74e6f7d69c727cc0595adfbbdb470df388a1bed37fc"
+  },
+  {
+   "id": "56481d2e7f43",
+   "name": "等级-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/等级-01.ogg",
+   "bytes": 8174,
+   "sha256": "56481d2e7f433cf697e98dae5c512602c95540c939ab2209e0378f541a2cd7de"
+  },
+  {
+   "id": "5525dadb547b",
+   "name": "等级-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/等级-02.ogg",
+   "bytes": 7821,
+   "sha256": "5525dadb547b1a7028399195073357321fe61e6e49dc8c8cccc53a7e00afe99e"
+  },
+  {
+   "id": "18907e24f8cb",
+   "name": "胜利-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/胜利-01.ogg",
+   "bytes": 10736,
+   "sha256": "18907e24f8cbd0751831eed8d2dd1c2501ed587da6a7451404edf0876aa56150"
+  },
+  {
+   "id": "21ee19097341",
+   "name": "胜利-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/胜利-02.ogg",
+   "bytes": 9533,
+   "sha256": "21ee1909734144ee0ad29fbdf8eda5c06fd360862f46ab89234d2d23af3fdead"
+  },
+  {
+   "id": "545b68cd40bc",
+   "name": "胜利-03",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/胜利-03.ogg",
+   "bytes": 17233,
+   "sha256": "545b68cd40bc3f91af565b70ea0abcd759ed715edd23e556fa61027374660992"
+  },
+  {
+   "id": "109cf00bedc2",
+   "name": "胜者",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/胜者.ogg",
+   "bytes": 22319,
+   "sha256": "109cf00bedc2dc6579dac8096c9026c66f5946074bf3d1586bc09366b6581357"
+  },
+  {
+   "id": "7913712826f1",
+   "name": "街机模式",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/街机模式.ogg",
+   "bytes": 24413,
+   "sha256": "7913712826f12d3072885e37f079103d3ac38d3b41a164d5d3d0cdc398a47188"
+  },
+  {
+   "id": "20c78cde5014",
+   "name": "要医护-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/要医护-01.ogg",
+   "bytes": 8891,
+   "sha256": "20c78cde5014f08c42dba71d786c58421708d84e93c90694e1e4bdd922dfcf37"
+  },
+  {
+   "id": "bcf8bdeb29b3",
+   "name": "要医护-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/要医护-02.ogg",
+   "bytes": 7620,
+   "sha256": "bcf8bdeb29b318e87d271e36725baccd0a6ed13277458781fb4be3dcf79f860e"
+  },
+  {
+   "id": "af51b89318e8",
+   "name": "败者",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/败者.ogg",
+   "bytes": 21629,
+   "sha256": "af51b89318e8a99e9c276ac4ab2043ef20b735178e7499492a1dfc9eff9218c0"
+  },
+  {
+   "id": "cb5a46ae0cee",
+   "name": "趴下-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/趴下-01.ogg",
+   "bytes": 8639,
+   "sha256": "cb5a46ae0cee5db449330c2fcd6c1ba343dcbab78182516614fde7c64bf52d4b"
+  },
+  {
+   "id": "ea5cc21f4a55",
+   "name": "趴下-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/趴下-02.ogg",
+   "bytes": 8754,
+   "sha256": "ea5cc21f4a55da6746e5a05e6e65187ae39cf50b9670d9d779e1b4f8a22a56ae"
+  },
+  {
+   "id": "d44f1f04ad07",
+   "name": "连击",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/连击.ogg",
+   "bytes": 17079,
+   "sha256": "d44f1f04ad079964b94a0a54289632fcf4086c807a179b3b9066ef226d2066aa"
+  },
+  {
+   "id": "134c92578245",
+   "name": "连击中断",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/连击中断.ogg",
+   "bytes": 21712,
+   "sha256": "134c92578245fa89a69dac489d64e2def2a74af1b0e7209a8ccd31bfafebceff"
+  },
+  {
+   "id": "46d420e047b7",
+   "name": "选角色",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/选角色.ogg",
+   "bytes": 27343,
+   "sha256": "46d420e047b743f2b4ac4807d485fd72d6b9bbd488a02e81d39d98a6f87eff7e"
+  },
+  {
+   "id": "1282f6d4efba",
+   "name": "错误-01",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/错误-01.ogg",
+   "bytes": 8695,
+   "sha256": "1282f6d4efbae17524000f13bebc6eb8dbfda3c501efd6d656410163fe0be6e9"
+  },
+  {
+   "id": "a4ff035640b1",
+   "name": "错误-02",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/错误-02.ogg",
+   "bytes": 7617,
+   "sha256": "a4ff035640b1212cf5d13cd73458a4079f4da83443b33953870748ca2732065f"
+  },
+  {
+   "id": "194b6c9b4109",
+   "name": "锦标赛",
+   "category": "人声语气",
+   "asset": "catalog/sound/人声语气/锦标赛.ogg",
+   "bytes": 23646,
+   "sha256": "194b6c9b4109776c5e038ada1557de284425e718aef7a1c67799826e1b4d7891"
+  },
+  {
+   "id": "4cd96dc630be",
+   "name": "刀切-01",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/刀切-01.ogg",
+   "bytes": 15532,
+   "sha256": "4cd96dc630bed9840c15f1dd2306da2cc56a4da26a5d3f1a03c5a7265ac5e54f"
+  },
+  {
+   "id": "6c2064d0ef98",
+   "name": "刀切-02",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/刀切-02.ogg",
+   "bytes": 15099,
+   "sha256": "6c2064d0ef988d1ec3d56868e823ea8823a5cac00f2742560052633529407def"
+  },
+  {
+   "id": "d00c2b3c9fff",
+   "name": "劈砍",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/劈砍.ogg",
+   "bytes": 9370,
+   "sha256": "d00c2b3c9fff07e376145c8c8c45c90e5084ec192f6ce0387db233f7b86f1486"
+  },
+  {
+   "id": "276403e72c3b",
+   "name": "抽刀-01",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/抽刀-01.ogg",
+   "bytes": 11134,
+   "sha256": "276403e72c3b71c47bc24db3083970c23f8e5551ffa78f436f83483c56f3f0bb"
+  },
+  {
+   "id": "d5df6a4130cb",
+   "name": "抽刀-02",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/抽刀-02.ogg",
+   "bytes": 12395,
+   "sha256": "d5df6a4130cbb016f97b4883769a418917b9629cb4c21717030b186e0c73281a"
+  },
+  {
+   "id": "a11ae62fb1a6",
+   "name": "抽刀-03",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/抽刀-03.ogg",
+   "bytes": 12726,
+   "sha256": "a11ae62fb1a628425769d11a9de394980ad8909c31f4c9a4316f226963e21caf"
+  },
+  {
+   "id": "486988aa2d64",
+   "name": "拳击-中-01",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/拳击-中-01.ogg",
+   "bytes": 8800,
+   "sha256": "486988aa2d6440ffc4c62a0e8ccf3c23673ba84424bd4723378d451b7255eb5c"
+  },
+  {
+   "id": "e71d23abcc3f",
+   "name": "拳击-中-02",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/拳击-中-02.ogg",
+   "bytes": 8701,
+   "sha256": "e71d23abcc3f10d9d6bc9615b2a431fff70b12333a5fcdd9964457564ace4349"
+  },
+  {
+   "id": "6492f9ccbc8d",
+   "name": "拳击-中-03",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/拳击-中-03.ogg",
+   "bytes": 10399,
+   "sha256": "6492f9ccbc8d24dcef607bb1b48790b7870961474561f7fe5601e1c73a3018ef"
+  },
+  {
+   "id": "2d7c719c0599",
+   "name": "拳击-中-04",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/拳击-中-04.ogg",
+   "bytes": 9509,
+   "sha256": "2d7c719c05999e0532f4384e1018e04cd916db715140bf16dee2dff3f820e908"
+  },
+  {
+   "id": "4a256878a3af",
+   "name": "拳击-中-05",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/拳击-中-05.ogg",
+   "bytes": 10032,
+   "sha256": "4a256878a3afb994ec9a4399336687748e68c7c136872c08c9c797d8c4e2464a"
+  },
+  {
+   "id": "b33a8f14068a",
+   "name": "拳击-重-01",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/拳击-重-01.ogg",
+   "bytes": 11617,
+   "sha256": "b33a8f14068aec24ec69ba85e5e87fdc41228975f6a1a3e44a6e7d6fc3d9f8d8"
+  },
+  {
+   "id": "f92f5cb6ba4f",
+   "name": "拳击-重-02",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/拳击-重-02.ogg",
+   "bytes": 10861,
+   "sha256": "f92f5cb6ba4ff2766497292ffd90865654317eeca976f5652e0708dbdcdc0dd9"
+  },
+  {
+   "id": "7993dd4c156b",
+   "name": "拳击-重-03",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/拳击-重-03.ogg",
+   "bytes": 9025,
+   "sha256": "7993dd4c156b9979ad69f17be5ebe31850b16039a3857f8477141be54dfee1b3"
+  },
+  {
+   "id": "4ab53b26f4ea",
+   "name": "拳击-重-04",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/拳击-重-04.ogg",
+   "bytes": 10029,
+   "sha256": "4ab53b26f4ea575120dcc1348526c9e0db2afc6af7a442aa0489bdead2ca80b6"
+  },
+  {
+   "id": "f4c0c3eb8ab6",
+   "name": "拳击-重-05",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/拳击-重-05.ogg",
+   "bytes": 10452,
+   "sha256": "f4c0c3eb8ab6517583b8218ed03f28923d1b687379aab4c1d5a6d4c10cf8e500"
+  },
+  {
+   "id": "1723a9fd2510",
+   "name": "木头撞击-中-01",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/木头撞击-中-01.ogg",
+   "bytes": 6575,
+   "sha256": "1723a9fd25103ed41af06054814e84e65f4a772bac86ab2dc927da93d9592ff5"
+  },
+  {
+   "id": "15271dbe8e28",
+   "name": "木头撞击-中-02",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/木头撞击-中-02.ogg",
+   "bytes": 6555,
+   "sha256": "15271dbe8e2872dbb0ff1aeb7b12b2d2b92b7c1951c88532b9ab9158c36dfc73"
+  },
+  {
+   "id": "3f3f1917428b",
+   "name": "木头撞击-中-03",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/木头撞击-中-03.ogg",
+   "bytes": 6607,
+   "sha256": "3f3f1917428b828f733a963167833c707bf88296ff158e1559c57c5cb813d799"
+  },
+  {
+   "id": "635c37cfcd85",
+   "name": "木头撞击-中-04",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/木头撞击-中-04.ogg",
+   "bytes": 6598,
+   "sha256": "635c37cfcd854b187d643d450ff0397798dcc29ae94da32192b814fae6bd854c"
+  },
+  {
+   "id": "7ba48f2f99c9",
+   "name": "木头撞击-中-05",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/木头撞击-中-05.ogg",
+   "bytes": 6481,
+   "sha256": "7ba48f2f99c91c71be420841a91f1e69c0cbc4fe887fcd7213144d67bb87b13a"
+  },
+  {
+   "id": "eb45e35b4bed",
+   "name": "木头撞击-轻-01",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/木头撞击-轻-01.ogg",
+   "bytes": 6343,
+   "sha256": "eb45e35b4bed784d3f120de4afec4b0d6ac09d9e143cce8cfcb7d739e1b1f3c3"
+  },
+  {
+   "id": "4b76bf3ccc8e",
+   "name": "木头撞击-轻-02",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/木头撞击-轻-02.ogg",
+   "bytes": 6373,
+   "sha256": "4b76bf3ccc8e60d19188f3165b778a7817786faa6887c55d9049bcbeef3b425f"
+  },
+  {
+   "id": "b183cf7a5bd7",
+   "name": "木头撞击-轻-03",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/木头撞击-轻-03.ogg",
+   "bytes": 6366,
+   "sha256": "b183cf7a5bd783817e0e4b82af34ac6658fa1927049089dadc8b15c2ecc771dc"
+  },
+  {
+   "id": "cdfbe8af2fe7",
+   "name": "木头撞击-轻-04",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/木头撞击-轻-04.ogg",
+   "bytes": 6381,
+   "sha256": "cdfbe8af2fe7ff9ee28f337a0a989deee0f327620da456c8413644880e9d0004"
+  },
+  {
+   "id": "e10009f67dda",
+   "name": "木头撞击-轻-05",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/木头撞击-轻-05.ogg",
+   "bytes": 6395,
+   "sha256": "e10009f67ddaeb3a59a3e1129cfc1615d84ba60ab578eae07e7092ac223f099c"
+  },
+  {
+   "id": "15ff82332f34",
+   "name": "木头撞击-重-01",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/木头撞击-重-01.ogg",
+   "bytes": 6233,
+   "sha256": "15ff82332f342c30e469215539e1cc57e11b221aa2cf7e11e811d313a9927f3d"
+  },
+  {
+   "id": "f1b07a53ac10",
+   "name": "木头撞击-重-02",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/木头撞击-重-02.ogg",
+   "bytes": 6239,
+   "sha256": "f1b07a53ac10c615fff9ba470511fdeb722b5902e1a8520759fc20ad6f546015"
+  },
+  {
+   "id": "ce1e06f2a05f",
+   "name": "木头撞击-重-03",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/木头撞击-重-03.ogg",
+   "bytes": 6146,
+   "sha256": "ce1e06f2a05f2634c645cb72f6a1623e64bc2d92be34917430a61031fb6597d4"
+  },
+  {
+   "id": "af07511902b3",
+   "name": "木头撞击-重-04",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/木头撞击-重-04.ogg",
+   "bytes": 6181,
+   "sha256": "af07511902b309b3f6d8f0e1fafbe93869127fb88099ebdc0aa6a00a98dc3cb0"
+  },
+  {
+   "id": "2c647ae6bd29",
+   "name": "木头撞击-重-05",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/木头撞击-重-05.ogg",
+   "bytes": 6253,
+   "sha256": "2c647ae6bd29c72ae2523f7e16e325d8d331b75cc99ab4f637c48a0e11c34677"
+  },
+  {
+   "id": "8403cd7a043f",
+   "name": "木板撞击-01",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/木板撞击-01.ogg",
+   "bytes": 12016,
+   "sha256": "8403cd7a043f0391574c88c55dd205743725b5363d2407f6de145f201690b68f"
+  },
+  {
+   "id": "d7c304319f8b",
+   "name": "木板撞击-02",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/木板撞击-02.ogg",
+   "bytes": 12082,
+   "sha256": "d7c304319f8beac616231b62041fa8da74045b62d7155965516efb9b19303df4"
+  },
+  {
+   "id": "f6a14da45994",
+   "name": "木板撞击-03",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/木板撞击-03.ogg",
+   "bytes": 12313,
+   "sha256": "f6a14da45994229676b4f29e6a35f504b5c2ec2b8166fb1a3b1aa004bc6911ef"
+  },
+  {
+   "id": "0602a7b3eab5",
+   "name": "木板撞击-04",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/木板撞击-04.ogg",
+   "bytes": 12138,
+   "sha256": "0602a7b3eab5f53484f10fe775ee4204e7a2ba9703c886b302e012f7f6fab8de"
+  },
+  {
+   "id": "6a51318c1c63",
+   "name": "木板撞击-05",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/木板撞击-05.ogg",
+   "bytes": 12084,
+   "sha256": "6a51318c1c63821ea757622b57fafbf44c16c28129f6d39406a784260d87c447"
+  },
+  {
+   "id": "9252d50bfb85",
+   "name": "玻璃撞击-中-01",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/玻璃撞击-中-01.ogg",
+   "bytes": 8400,
+   "sha256": "9252d50bfb85edb17d6073c4a7806e10cdb9de56d3dbfc93a4b9727146d2df6d"
+  },
+  {
+   "id": "d3d806cb3012",
+   "name": "玻璃撞击-中-02",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/玻璃撞击-中-02.ogg",
+   "bytes": 8605,
+   "sha256": "d3d806cb3012c9ddd87010b30295ccb74d6d8b690077d19e67afd09a9d8feb03"
+  },
+  {
+   "id": "48616f22c955",
+   "name": "玻璃撞击-中-03",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/玻璃撞击-中-03.ogg",
+   "bytes": 8341,
+   "sha256": "48616f22c95589ed9fe55babf0fd012721d7b2ef1b9e85c2ad6408a2cd7c164f"
+  },
+  {
+   "id": "dccea1ecc3d9",
+   "name": "玻璃撞击-中-04",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/玻璃撞击-中-04.ogg",
+   "bytes": 8596,
+   "sha256": "dccea1ecc3d942ee5fd217c684632638f6c039c97cd3ae59c75ab15d0c3f0b59"
+  },
+  {
+   "id": "853fe77ad46b",
+   "name": "玻璃撞击-中-05",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/玻璃撞击-中-05.ogg",
+   "bytes": 8397,
+   "sha256": "853fe77ad46bd0cf106e40e741b039e15b90f73edecd92cde524fbad9e3ebe00"
+  },
+  {
+   "id": "d750cf88097d",
+   "name": "玻璃撞击-轻-01",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/玻璃撞击-轻-01.ogg",
+   "bytes": 6526,
+   "sha256": "d750cf88097d0c3e69920e6e14496e1444e1a9da01aa4cca8f5ec8cb44c57b4f"
+  },
+  {
+   "id": "05e513fbd428",
+   "name": "玻璃撞击-轻-02",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/玻璃撞击-轻-02.ogg",
+   "bytes": 6544,
+   "sha256": "05e513fbd42829060eb37855f8c3866722ec5c39a8937c9bfde518cc609effa2"
+  },
+  {
+   "id": "710db7451bb7",
+   "name": "玻璃撞击-轻-03",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/玻璃撞击-轻-03.ogg",
+   "bytes": 6562,
+   "sha256": "710db7451bb7857b9140dfe6afe4621ea2188ad65eda3919c569d1bb285b933d"
+  },
+  {
+   "id": "765290ce32fa",
+   "name": "玻璃撞击-轻-04",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/玻璃撞击-轻-04.ogg",
+   "bytes": 6618,
+   "sha256": "765290ce32fa108c939a0dbd6fbacbcd05abde622b57b708eb8a64058ef4225a"
+  },
+  {
+   "id": "f535b7cb7835",
+   "name": "玻璃撞击-轻-05",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/玻璃撞击-轻-05.ogg",
+   "bytes": 6641,
+   "sha256": "f535b7cb7835400d8d28bcf9e1cf047ce3c0eb7a6456bdb1a4a27acbec1ed2cb"
+  },
+  {
+   "id": "b44b39a940e8",
+   "name": "玻璃撞击-重-01",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/玻璃撞击-重-01.ogg",
+   "bytes": 7403,
+   "sha256": "b44b39a940e8948e74b9bd3776bff980df43cf220abdaf0d467dc4c43c0244a5"
+  },
+  {
+   "id": "58686e0e5626",
+   "name": "玻璃撞击-重-02",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/玻璃撞击-重-02.ogg",
+   "bytes": 8946,
+   "sha256": "58686e0e562612cc566791844a10e269f8d1921f4766c14ba43976fd0a429f4e"
+  },
+  {
+   "id": "4978654ac840",
+   "name": "玻璃撞击-重-03",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/玻璃撞击-重-03.ogg",
+   "bytes": 7661,
+   "sha256": "4978654ac840ad519692d5d5ba48a8101cabce13b9a577be73ad589185e5e9ed"
+  },
+  {
+   "id": "aed07b154f24",
+   "name": "玻璃撞击-重-04",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/玻璃撞击-重-04.ogg",
+   "bytes": 6956,
+   "sha256": "aed07b154f24410c17e5262bbef832842fb275d41fe297f721af7501d0e9c23a"
+  },
+  {
+   "id": "c7742b0e33c1",
+   "name": "玻璃撞击-重-05",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/玻璃撞击-重-05.ogg",
+   "bytes": 8300,
+   "sha256": "c7742b0e33c1733ddaf902aa68464a4f5364e4d4cb6ff11b76a7aa4151a138dd"
+  },
+  {
+   "id": "7d3ba0bb5e60",
+   "name": "软物撞击-中-01",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/软物撞击-中-01.ogg",
+   "bytes": 5351,
+   "sha256": "7d3ba0bb5e60a11b5d3e558c141303dcf494256675fbf753c0d252d2cf0481e3"
+  },
+  {
+   "id": "7642a4fd43e5",
+   "name": "软物撞击-中-02",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/软物撞击-中-02.ogg",
+   "bytes": 5506,
+   "sha256": "7642a4fd43e547afe4f7adfadb3dabb681c0ff512f52c1674bae30a726841faf"
+  },
+  {
+   "id": "5069e3571a77",
+   "name": "软物撞击-中-03",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/软物撞击-中-03.ogg",
+   "bytes": 5358,
+   "sha256": "5069e3571a77d7f7aae9ef71d0364aa245fb7d64a7c8cc9956f221d03088c089"
+  },
+  {
+   "id": "5c4a1f35fde7",
+   "name": "软物撞击-中-04",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/软物撞击-中-04.ogg",
+   "bytes": 5392,
+   "sha256": "5c4a1f35fde7e14046931da7bc3d1b23736541b7190ba107e08a379c4ca43cd6"
+  },
+  {
+   "id": "b0a4dea90eed",
+   "name": "软物撞击-中-05",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/软物撞击-中-05.ogg",
+   "bytes": 5438,
+   "sha256": "b0a4dea90eed47accf50b768beff1166f2f1486fb139e4d025b2427637624bca"
+  },
+  {
+   "id": "49e7ca88743f",
+   "name": "软物撞击-重-01",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/软物撞击-重-01.ogg",
+   "bytes": 6570,
+   "sha256": "49e7ca88743fca974bb8676ea138b751cfd8f9033b5e7af8736c2a215d6edbc1"
+  },
+  {
+   "id": "4d0096364ba9",
+   "name": "软物撞击-重-02",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/软物撞击-重-02.ogg",
+   "bytes": 6689,
+   "sha256": "4d0096364ba9e46119d2ff6df493fdc101bd2e1efae061da5e5f77a53b3fdcb6"
+  },
+  {
+   "id": "d130ae541951",
+   "name": "软物撞击-重-03",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/软物撞击-重-03.ogg",
+   "bytes": 6749,
+   "sha256": "d130ae541951243d3f6ed963d0057450a445ffe117fbf9a084d34eb1635cb563"
+  },
+  {
+   "id": "d00286a2dc62",
+   "name": "软物撞击-重-04",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/软物撞击-重-04.ogg",
+   "bytes": 6665,
+   "sha256": "d00286a2dc62ee5cb4d42bf56120e7050a855f69e655fc1294410aadd337eba3"
+  },
+  {
+   "id": "e008f0b6b14f",
+   "name": "软物撞击-重-05",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/软物撞击-重-05.ogg",
+   "bytes": 6478,
+   "sha256": "e008f0b6b14f62339c8fe9f9b45cbd6317ba4f66604c4899053b8017020a36f0"
+  },
+  {
+   "id": "f0e982611e97",
+   "name": "通用轻撞-01",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/通用轻撞-01.ogg",
+   "bytes": 5827,
+   "sha256": "f0e982611e97512fee5f777986b67e8b435434b601f94992ec044f7e89fb5acb"
+  },
+  {
+   "id": "c3cd1c073d18",
+   "name": "通用轻撞-02",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/通用轻撞-02.ogg",
+   "bytes": 5636,
+   "sha256": "c3cd1c073d186ae8fa35788ba94de581f1826e7427a7bb26490b2695fac18efa"
+  },
+  {
+   "id": "d0bf60905b59",
+   "name": "通用轻撞-03",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/通用轻撞-03.ogg",
+   "bytes": 5795,
+   "sha256": "d0bf60905b59ff630ffe01eb0edeeacd2504eaa8fb6523aeef7d2458b78264d3"
+  },
+  {
+   "id": "0e8896706130",
+   "name": "通用轻撞-04",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/通用轻撞-04.ogg",
+   "bytes": 5792,
+   "sha256": "0e8896706130f6bc88cdf1f0157aaacdbe88dce86cf0330f9136e44eb1209e81"
+  },
+  {
+   "id": "f906fa3a37ac",
+   "name": "通用轻撞-05",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/通用轻撞-05.ogg",
+   "bytes": 5747,
+   "sha256": "f906fa3a37acc4372787b496efcedefa2856045d5ec9456a3bd6c303c0eabb41"
+  },
+  {
+   "id": "36b4ea107222",
+   "name": "采矿撞击-01",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/采矿撞击-01.ogg",
+   "bytes": 12035,
+   "sha256": "36b4ea107222d073c67ca64dde26944975609202d5090b2f2021213c1a7e35cd"
+  },
+  {
+   "id": "61235a18de3f",
+   "name": "采矿撞击-02",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/采矿撞击-02.ogg",
+   "bytes": 11481,
+   "sha256": "61235a18de3f3d92118235398222dbf51d448f1be70b1c8bc962b10b86f2d9c6"
+  },
+  {
+   "id": "059558ec7511",
+   "name": "采矿撞击-03",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/采矿撞击-03.ogg",
+   "bytes": 11235,
+   "sha256": "059558ec751115ca6b1441e00f0adc837c1a3eeb0a066b109e0fd879fc5d0b0c"
+  },
+  {
+   "id": "4237fa2cd803",
+   "name": "采矿撞击-04",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/采矿撞击-04.ogg",
+   "bytes": 12160,
+   "sha256": "4237fa2cd80364ad81cd0af44f67d7497f1c5edcc7bdb02cd22be2ba4580c83d"
+  },
+  {
+   "id": "8ca3a99d85d8",
+   "name": "采矿撞击-05",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/采矿撞击-05.ogg",
+   "bytes": 11668,
+   "sha256": "8ca3a99d85d845751ad8ce7b40509da58263a62e48cde70e5a30b5ccef4c9a3b"
+  },
+  {
+   "id": "a96f879fec08",
+   "name": "金属撞击-中-01",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/金属撞击-中-01.ogg",
+   "bytes": 7117,
+   "sha256": "a96f879fec0864a8938e0c745b6996a6c5679c16a234ce31a01cc995e8401003"
+  },
+  {
+   "id": "e8a9eaba7c4d",
+   "name": "金属撞击-中-02",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/金属撞击-中-02.ogg",
+   "bytes": 6151,
+   "sha256": "e8a9eaba7c4d27422e4eeb3e6c7100d5d7dc0f83e005efc98c960adcc5265337"
+  },
+  {
+   "id": "7e89ce2ca0db",
+   "name": "金属撞击-中-03",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/金属撞击-中-03.ogg",
+   "bytes": 5857,
+   "sha256": "7e89ce2ca0dbda95ea2b78d4b50791cab35c10d20e9f5ccd45dd0b00e99ff548"
+  },
+  {
+   "id": "2a185e2e5721",
+   "name": "金属撞击-中-04",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/金属撞击-中-04.ogg",
+   "bytes": 6964,
+   "sha256": "2a185e2e57211d02c1bdd33b872d6b6a2fe83e6c14f4e56f426a95e717acf08e"
+  },
+  {
+   "id": "03e10f800199",
+   "name": "金属撞击-中-05",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/金属撞击-中-05.ogg",
+   "bytes": 5744,
+   "sha256": "03e10f800199c7166208e41c11cf4acfac6cc265467f02357da71972bc967295"
+  },
+  {
+   "id": "33b5e6e37c6e",
+   "name": "金属撞击-轻-01",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/金属撞击-轻-01.ogg",
+   "bytes": 7651,
+   "sha256": "33b5e6e37c6e9d54e07bf5a89b12c76e879f40c1ea83cdd82714df1d6f9fec6d"
+  },
+  {
+   "id": "fba69c467ddd",
+   "name": "金属撞击-轻-02",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/金属撞击-轻-02.ogg",
+   "bytes": 6967,
+   "sha256": "fba69c467ddd85da7b1d82e259f936b876d9ba6a3d6f1b24bdd10468e46bfe08"
+  },
+  {
+   "id": "25a96f90a9a1",
+   "name": "金属撞击-轻-03",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/金属撞击-轻-03.ogg",
+   "bytes": 6804,
+   "sha256": "25a96f90a9a1f88a531e824e126f0519504625e5635e65a72e4f31611428db29"
+  },
+  {
+   "id": "92d5db6bfc67",
+   "name": "金属撞击-轻-04",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/金属撞击-轻-04.ogg",
+   "bytes": 9023,
+   "sha256": "92d5db6bfc672d9dc1b4f390b2900504f013187fa36335472554fafefa9050b1"
+  },
+  {
+   "id": "9b1c35820fba",
+   "name": "金属撞击-轻-05",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/金属撞击-轻-05.ogg",
+   "bytes": 6675,
+   "sha256": "9b1c35820fba507081261f19ab5f461f69a5e2627a7d91acdb73ca3cfc997979"
+  },
+  {
+   "id": "e07045693e4a",
+   "name": "金属撞击-重-01",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/金属撞击-重-01.ogg",
+   "bytes": 6110,
+   "sha256": "e07045693e4a2b3d165c424e3dab4c781d9ff8880a386880ac89a51315d7f831"
+  },
+  {
+   "id": "83554049f81f",
+   "name": "金属撞击-重-02",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/金属撞击-重-02.ogg",
+   "bytes": 7279,
+   "sha256": "83554049f81f4db9209379e103c30bfa63f65c42189a03f300b045c2c82e23ae"
+  },
+  {
+   "id": "b914c8f1eb7c",
+   "name": "金属撞击-重-03",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/金属撞击-重-03.ogg",
+   "bytes": 5634,
+   "sha256": "b914c8f1eb7c0f34bb165d7c77f4be0351f6be0660c13c53e65424e262e2c093"
+  },
+  {
+   "id": "b0f2ba4dabde",
+   "name": "金属撞击-重-04",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/金属撞击-重-04.ogg",
+   "bytes": 6209,
+   "sha256": "b0f2ba4dabde9a87eb9c188a19d31e0c2300fd321adeba08d3b9b8aa011d7037"
+  },
+  {
+   "id": "6d65b463c055",
+   "name": "金属撞击-重-05",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/金属撞击-重-05.ogg",
+   "bytes": 5788,
+   "sha256": "6d65b463c0555dd5be16b8db6d2cbe23a94e07a4637779b8ad17d0db3e500a87"
+  },
+  {
+   "id": "b670d3045298",
+   "name": "铁板撞击-中-01",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/铁板撞击-中-01.ogg",
+   "bytes": 10921,
+   "sha256": "b670d30452983369771081319c268475edaaafe782bf4e8d70bd7eef09d8823c"
+  },
+  {
+   "id": "68ba7701b71e",
+   "name": "铁板撞击-中-02",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/铁板撞击-中-02.ogg",
+   "bytes": 11491,
+   "sha256": "68ba7701b71ef620f498f3038e832157d71ac8db7ad59424545890b250ceb24e"
+  },
+  {
+   "id": "68762e1ed49b",
+   "name": "铁板撞击-中-03",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/铁板撞击-中-03.ogg",
+   "bytes": 10250,
+   "sha256": "68762e1ed49bb59ae6602fad6ce2ebac61958478ddb2668de9106f010cd4b6b0"
+  },
+  {
+   "id": "964c5fcfb91e",
+   "name": "铁板撞击-中-04",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/铁板撞击-中-04.ogg",
+   "bytes": 11616,
+   "sha256": "964c5fcfb91e7710e2af25c2243c8b7160756b223b0984bacc9eb25bfeea057b"
+  },
+  {
+   "id": "f0e816408119",
+   "name": "铁板撞击-中-05",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/铁板撞击-中-05.ogg",
+   "bytes": 10803,
+   "sha256": "f0e8164081190839caff6c2958361b22780ffba5617f77f2d4ee3a4275b318bf"
+  },
+  {
+   "id": "6e797cf8a5bf",
+   "name": "铁板撞击-轻-01",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/铁板撞击-轻-01.ogg",
+   "bytes": 10474,
+   "sha256": "6e797cf8a5bfc52d7ed5eb47c227974c1cf2a674954fec5b539cea7d62c7282c"
+  },
+  {
+   "id": "947915c2eb6a",
+   "name": "铁板撞击-轻-02",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/铁板撞击-轻-02.ogg",
+   "bytes": 11730,
+   "sha256": "947915c2eb6ac57ee08fd3a48b297fd108d69abc72076e79882c21cad0eef56e"
+  },
+  {
+   "id": "8ac5869ea434",
+   "name": "铁板撞击-轻-03",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/铁板撞击-轻-03.ogg",
+   "bytes": 9932,
+   "sha256": "8ac5869ea434cf0d364872774efe70b2d666a4f02ba35ddfc1e051d336721be8"
+  },
+  {
+   "id": "dbfb7c1d0025",
+   "name": "铁板撞击-轻-04",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/铁板撞击-轻-04.ogg",
+   "bytes": 10626,
+   "sha256": "dbfb7c1d002576696df3e9a43d6639ee3f342068398b5e7b55bc2389d20508a9"
+  },
+  {
+   "id": "9cb33b0c0cce",
+   "name": "铁板撞击-轻-05",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/铁板撞击-轻-05.ogg",
+   "bytes": 11928,
+   "sha256": "9cb33b0c0cce948313f078b60769d2f8e4075472494fc8f8129aa4a23c951897"
+  },
+  {
+   "id": "112d4f93ddcc",
+   "name": "铁板撞击-重-01",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/铁板撞击-重-01.ogg",
+   "bytes": 10032,
+   "sha256": "112d4f93ddcc370b410630f971c0f5d991856102da9c76bc5c5540d388e75aaa"
+  },
+  {
+   "id": "142fd6c77f13",
+   "name": "铁板撞击-重-02",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/铁板撞击-重-02.ogg",
+   "bytes": 8713,
+   "sha256": "142fd6c77f13d25f318265901163f70f8dfe12f87829169a570025be43de7011"
+  },
+  {
+   "id": "b0cab75d1bef",
+   "name": "铁板撞击-重-03",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/铁板撞击-重-03.ogg",
+   "bytes": 10188,
+   "sha256": "b0cab75d1befa32b4cf215d8ee7e1c400a39182e8b105963b8e310f825b198a1"
+  },
+  {
+   "id": "59775f8979a3",
+   "name": "铁板撞击-重-04",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/铁板撞击-重-04.ogg",
+   "bytes": 8490,
+   "sha256": "59775f8979a396c8a793b0a1db206d5bdc651eae808d858e9acaee8ebda5bc6d"
+  },
+  {
+   "id": "e31bfec90630",
+   "name": "铁板撞击-重-05",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/铁板撞击-重-05.ogg",
+   "bytes": 11092,
+   "sha256": "e31bfec90630155bcc6af541d1d14ae8202c435c52b42e6b6183fdb6ffb248b0"
+  },
+  {
+   "id": "f4bbee66ca19",
+   "name": "铁罐撞击-01",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/铁罐撞击-01.ogg",
+   "bytes": 6509,
+   "sha256": "f4bbee66ca191ec744b84fc07ac9ed2a6fda955d51cfed8360f12b62815d3cbd"
+  },
+  {
+   "id": "84253095543c",
+   "name": "铁罐撞击-02",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/铁罐撞击-02.ogg",
+   "bytes": 6603,
+   "sha256": "84253095543c094d83cd749f42ecfbc96e356b60385f18a192c18eafb25b3cc6"
+  },
+  {
+   "id": "c1d2c4f9910d",
+   "name": "铁罐撞击-03",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/铁罐撞击-03.ogg",
+   "bytes": 6156,
+   "sha256": "c1d2c4f9910d4529581ae56a9a9a01454c4619fbb7d6da7616221d8ec58cc0c4"
+  },
+  {
+   "id": "0d18737d93ba",
+   "name": "铁罐撞击-04",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/铁罐撞击-04.ogg",
+   "bytes": 6541,
+   "sha256": "0d18737d93ba7aa0669f751094cbc1671bbebac4fe207783922938ce75e24334"
+  },
+  {
+   "id": "fd53e24efec3",
+   "name": "铁罐撞击-05",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/铁罐撞击-05.ogg",
+   "bytes": 6362,
+   "sha256": "fd53e24efec3d5c1cee5a46fee70f97efd4bd01e53ac5d9b5f3b6719dfe9f5aa"
+  },
+  {
+   "id": "94b8bb5f2d43",
+   "name": "铃铛撞击-01",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/铃铛撞击-01.ogg",
+   "bytes": 13915,
+   "sha256": "94b8bb5f2d43ab65e4bcc32b28562416e9bc2c51d9fd4be1e333660ee52f977f"
+  },
+  {
+   "id": "9df61e3ae9a8",
+   "name": "铃铛撞击-02",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/铃铛撞击-02.ogg",
+   "bytes": 15577,
+   "sha256": "9df61e3ae9a83dc65e5a1fd3ed19d480876f3b22b963a1b9ef6fa293592dcec4"
+  },
+  {
+   "id": "a4171ed1a4a1",
+   "name": "铃铛撞击-03",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/铃铛撞击-03.ogg",
+   "bytes": 9252,
+   "sha256": "a4171ed1a4a17fb858a38de1c59b5b42e50d8f046c525706c0e3ac8671f189f5"
+  },
+  {
+   "id": "5572ccdeb3b6",
+   "name": "铃铛撞击-04",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/铃铛撞击-04.ogg",
+   "bytes": 9429,
+   "sha256": "5572ccdeb3b62373b86fa955355b3a222c36e815f0636ba16165189a21cf2514"
+  },
+  {
+   "id": "49fe4fafa200",
+   "name": "铃铛撞击-05",
+   "category": "冲击打击",
+   "asset": "catalog/sound/冲击打击/铃铛撞击-05.ogg",
+   "bytes": 6529,
+   "sha256": "49fe4fafa2001bd0d312976796824571ca8429851f285997e1327d17bb34fd00"
+  },
+  {
+   "id": "6d38b979f64d",
+   "name": "取牌-01",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/取牌-01.ogg",
+   "bytes": 8269,
+   "sha256": "6d38b979f64d20e4153173187ed67b04c6c004767c0a43eddb65c75fa925a1c4"
+  },
+  {
+   "id": "d991829eeaf7",
+   "name": "取牌-02",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/取牌-02.ogg",
+   "bytes": 9424,
+   "sha256": "d991829eeaf7e5a6f8462594e5be0d91535309ffd6249278f34eec70470395a4"
+  },
+  {
+   "id": "12bf175b9afc",
+   "name": "堆筹码-01",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/堆筹码-01.ogg",
+   "bytes": 6469,
+   "sha256": "12bf175b9afcea112175b241ad3336c6244ac5fdcdff8b5942ecc03f2225e0c4"
+  },
+  {
+   "id": "9f985e766c35",
+   "name": "堆筹码-02",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/堆筹码-02.ogg",
+   "bytes": 5642,
+   "sha256": "9f985e766c3557eef1764240b48e30b2f0ffa870a99f05de85cd6bf0ea758ef5"
+  },
+  {
+   "id": "48cc0f01e2b6",
+   "name": "堆筹码-03",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/堆筹码-03.ogg",
+   "bytes": 7203,
+   "sha256": "48cc0f01e2b62be7677f2e8c02177906cab80e96fa8176fa05b3ced35bc2a9c2"
+  },
+  {
+   "id": "129a3af12f09",
+   "name": "堆筹码-04",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/堆筹码-04.ogg",
+   "bytes": 6095,
+   "sha256": "129a3af12f096ef9d8326b32c3c674d687f1a0b447157ccd02fb431ba134b580"
+  },
+  {
+   "id": "42dd800e3e24",
+   "name": "堆筹码-05",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/堆筹码-05.ogg",
+   "bytes": 5749,
+   "sha256": "42dd800e3e24bbd07d3ebfc86c44b6500d376641e30270dc363d95a73e90b56e"
+  },
+  {
+   "id": "5ec35171aa65",
+   "name": "堆筹码-06",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/堆筹码-06.ogg",
+   "bytes": 5821,
+   "sha256": "5ec35171aa65bf5edd977e293523a649227accf36e682bf1ac9a84286f04c682"
+  },
+  {
+   "id": "7a9758ccad88",
+   "name": "展牌-01",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/展牌-01.ogg",
+   "bytes": 12489,
+   "sha256": "7a9758ccad8899baef1b9f60b4064e4baa724a548293832fdaea07e6e07e638d"
+  },
+  {
+   "id": "5743373c9dde",
+   "name": "展牌-02",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/展牌-02.ogg",
+   "bytes": 18363,
+   "sha256": "5743373c9dde00c6eee949a2c8e65d75946522768999167e1f5632451630e848"
+  },
+  {
+   "id": "a2c495237fb0",
+   "name": "抓筹码-01",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/抓筹码-01.ogg",
+   "bytes": 9374,
+   "sha256": "a2c495237fb0dc0dc96ccc2c9840572edd226e6459398ecb631c6c9f9e5408f0"
+  },
+  {
+   "id": "099b6d7d3a71",
+   "name": "抓筹码-02",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/抓筹码-02.ogg",
+   "bytes": 8639,
+   "sha256": "099b6d7d3a71e7d22171a93d124e7366e326d32eb85d718ba29abded8a49c329"
+  },
+  {
+   "id": "7c5a86e27b2b",
+   "name": "抓筹码-03",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/抓筹码-03.ogg",
+   "bytes": 6261,
+   "sha256": "7c5a86e27b2bef839ae096dd655506cf46a82494bd01cc28f51bed6ab26cc342"
+  },
+  {
+   "id": "0d171ea00224",
+   "name": "抓筹码-04",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/抓筹码-04.ogg",
+   "bytes": 7347,
+   "sha256": "0d171ea00224709cbe31ef95a111eabaf1382606a4836c5717043b339cbed8e9"
+  },
+  {
+   "id": "589753ea21b1",
+   "name": "抓筹码-05",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/抓筹码-05.ogg",
+   "bytes": 11273,
+   "sha256": "589753ea21b1955626e82975be8979f42140f5b0645a8c33c2d1f7e33fba68cb"
+  },
+  {
+   "id": "527d4d3de55c",
+   "name": "抓筹码-06",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/抓筹码-06.ogg",
+   "bytes": 8909,
+   "sha256": "527d4d3de55cc261dc476329b71a750c296f3ad633ac50318d913976bb89857c"
+  },
+  {
+   "id": "1952cf1987b2",
+   "name": "抓骰子-01",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/抓骰子-01.ogg",
+   "bytes": 10278,
+   "sha256": "1952cf1987b2c1ebb035b30b5f0caf23604b6ce4c88b6a226fe6e6257ce730f3"
+  },
+  {
+   "id": "4eb4940d1e71",
+   "name": "抓骰子-02",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/抓骰子-02.ogg",
+   "bytes": 11437,
+   "sha256": "4eb4940d1e71aa3f6ac5f865b6b47748a492adf6a83d622c8efe6284dbebbd2c"
+  },
+  {
+   "id": "006cf9822d15",
+   "name": "抽牌-01",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/抽牌-01.ogg",
+   "bytes": 8833,
+   "sha256": "006cf9822d15d7063f8899e56041f41646df30adb6fbd8b974ee5d5420012690"
+  },
+  {
+   "id": "e674a1679ec8",
+   "name": "抽牌-02",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/抽牌-02.ogg",
+   "bytes": 9042,
+   "sha256": "e674a1679ec87b507047fe012d068ad2c412125f56186f0e732684705c2a6888"
+  },
+  {
+   "id": "af2ab62656cb",
+   "name": "抽牌-03",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/抽牌-03.ogg",
+   "bytes": 9164,
+   "sha256": "af2ab62656cb3df73316ce5771b8ee1111a840962b21607e3202151e7413c52c"
+  },
+  {
+   "id": "b9c82bcdbe6b",
+   "name": "抽牌-04",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/抽牌-04.ogg",
+   "bytes": 7912,
+   "sha256": "b9c82bcdbe6b7d00a06e2546bd2683a9ab082ca5fd090a42882f33eddd925b7f"
+  },
+  {
+   "id": "8638ab0c17f0",
+   "name": "抽牌-05",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/抽牌-05.ogg",
+   "bytes": 9180,
+   "sha256": "8638ab0c17f029aded0e27a4f9b9bb9f8c621b19a6e9975e855cb40ea63e2201"
+  },
+  {
+   "id": "be85da181ac8",
+   "name": "抽牌-06",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/抽牌-06.ogg",
+   "bytes": 8780,
+   "sha256": "be85da181ac879c20cb667d0f9f156dbdc236d3751737ad27359a15e946430a0"
+  },
+  {
+   "id": "bda2040194f4",
+   "name": "抽牌-07",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/抽牌-07.ogg",
+   "bytes": 9580,
+   "sha256": "bda2040194f43484d03ee3c65ed6fff57251882ea7227abce4214bfa30bf2705"
+  },
+  {
+   "id": "95d9aa26f8c6",
+   "name": "抽牌-08",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/抽牌-08.ogg",
+   "bytes": 9863,
+   "sha256": "95d9aa26f8c63af9934f27a8e3b7e9b583f177640f0bbd6982f12dba52b9ae6b"
+  },
+  {
+   "id": "1214059fdfbf",
+   "name": "拆牌盒-01",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/拆牌盒-01.ogg",
+   "bytes": 12715,
+   "sha256": "1214059fdfbf1c396c0702244fc833739cc346d326a71e450b731f456e54d6fb"
+  },
+  {
+   "id": "49e02479815c",
+   "name": "拆牌盒-02",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/拆牌盒-02.ogg",
+   "bytes": 10918,
+   "sha256": "49e02479815c69cd303e0d8f12952c0492d5b3e555838f3485cc25a09818e6fb"
+  },
+  {
+   "id": "1ea667aa6795",
+   "name": "推牌-01",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/推牌-01.ogg",
+   "bytes": 10690,
+   "sha256": "1ea667aa6795d5f14239192116ebcbd8f3f47eb1c7faaf2ec56844b9067b8b06"
+  },
+  {
+   "id": "8e95c1d3ae94",
+   "name": "推牌-02",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/推牌-02.ogg",
+   "bytes": 10445,
+   "sha256": "8e95c1d3ae94b5b91bc663432ad7c3bf4e03a541c22ec10fa51c65fe0e29054b"
+  },
+  {
+   "id": "399520d483a1",
+   "name": "推牌-03",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/推牌-03.ogg",
+   "bytes": 9948,
+   "sha256": "399520d483a1466fcaa850b9c407b4edbd5c7f0cbdf17e84dea12e9636326d0d"
+  },
+  {
+   "id": "0a1ad3a2f16b",
+   "name": "推牌-04",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/推牌-04.ogg",
+   "bytes": 10875,
+   "sha256": "0a1ad3a2f16bd2ed73349e6342426ca7a59a6e26b7e26e36d51d51c2c2349d6f"
+  },
+  {
+   "id": "4e6581c73465",
+   "name": "掷骰子-01",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/掷骰子-01.ogg",
+   "bytes": 9523,
+   "sha256": "4e6581c73465cdd7ec32e86a709b4ea5c682e819c9bdb7989d1df1880ba67886"
+  },
+  {
+   "id": "e0b8c370503b",
+   "name": "掷骰子-02",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/掷骰子-02.ogg",
+   "bytes": 7545,
+   "sha256": "e0b8c370503b2c5c2a72d311cccae30fe63a6afd48f2be32e771fcf1a98585d6"
+  },
+  {
+   "id": "09c13d35a9a3",
+   "name": "掷骰子-03",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/掷骰子-03.ogg",
+   "bytes": 9231,
+   "sha256": "09c13d35a9a30bfce31a5e9bca94adc5be189ddecd0b4500237d54c7fd05227c"
+  },
+  {
+   "id": "b31d716165be",
+   "name": "掷骰子-04",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/掷骰子-04.ogg",
+   "bytes": 8410,
+   "sha256": "b31d716165be60e442da3c1ca25a3968aad1e0851a7f0859f495aecc02fd9e13"
+  },
+  {
+   "id": "a2702cfe14d2",
+   "name": "掷骰子-05",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/掷骰子-05.ogg",
+   "bytes": 9824,
+   "sha256": "a2702cfe14d24aab302483a1499daa88474a4af4acd794b58d97f4af16333b3d"
+  },
+  {
+   "id": "52fc44c7bb89",
+   "name": "掷骰子-06",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/掷骰子-06.ogg",
+   "bytes": 10018,
+   "sha256": "52fc44c7bb89328a147738574c925508c34abf4c19a014575b37ffb8c6b02437"
+  },
+  {
+   "id": "6253cabcb10c",
+   "name": "掷骰子-07",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/掷骰子-07.ogg",
+   "bytes": 8159,
+   "sha256": "6253cabcb10c4152548cbc9d3ea87c1bf1bd484f0bd8d6b73c542e690509c0fd"
+  },
+  {
+   "id": "ba603441c857",
+   "name": "摇骰子-01",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/摇骰子-01.ogg",
+   "bytes": 19388,
+   "sha256": "ba603441c857204dbe3ff3345902c7e1c3f523bf1bd314acf088609bc6c1e4e5"
+  },
+  {
+   "id": "47e8e2cb0adb",
+   "name": "摇骰子-02",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/摇骰子-02.ogg",
+   "bytes": 19976,
+   "sha256": "47e8e2cb0adb95bcd7348b58db8dc2bbfe3c553e50a4e9ef007e67891ed51ca2"
+  },
+  {
+   "id": "aecd1dd0de6e",
+   "name": "摇骰子-03",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/摇骰子-03.ogg",
+   "bytes": 19722,
+   "sha256": "aecd1dd0de6e42ebb510d1f9bfe91a580a8af238dd73bdfda368b90b894b5c09"
+  },
+  {
+   "id": "d8f26c33a665",
+   "name": "放牌-01",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/放牌-01.ogg",
+   "bytes": 9624,
+   "sha256": "d8f26c33a665dcbdcc6f632f6050bc9dd548feb0d4942d4547615926d3926810"
+  },
+  {
+   "id": "903d50507185",
+   "name": "放牌-02",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/放牌-02.ogg",
+   "bytes": 8046,
+   "sha256": "903d5050718595e87864dd755643b476ab1a5533080dcc2dddc72570d33ba9f8"
+  },
+  {
+   "id": "1d988631a6e5",
+   "name": "放牌-03",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/放牌-03.ogg",
+   "bytes": 11503,
+   "sha256": "1d988631a6e5201ed1bb0d728f2e43a3ec79401258426858793598044ac95841"
+  },
+  {
+   "id": "18e3ba713b72",
+   "name": "放牌-04",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/放牌-04.ogg",
+   "bytes": 9618,
+   "sha256": "18e3ba713b7259605fd27cdc048085ed56cf86b32403f070b6cb125019f77183"
+  },
+  {
+   "id": "4b2111252ccb",
+   "name": "放筹码-01",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/放筹码-01.ogg",
+   "bytes": 5720,
+   "sha256": "4b2111252ccb64eed67f171e061053849cfbb29873536c03948646f244a3905c"
+  },
+  {
+   "id": "8ca8b2d45074",
+   "name": "放筹码-02",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/放筹码-02.ogg",
+   "bytes": 6123,
+   "sha256": "8ca8b2d450741c04ed7b4ba51ed3f73c2400c8b3dbe83b974be4fe4774a76712"
+  },
+  {
+   "id": "bf24ebb417b6",
+   "name": "放筹码-03",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/放筹码-03.ogg",
+   "bytes": 6327,
+   "sha256": "bf24ebb417b6279568800dffdb0205d3ec8854c7efe179e8964755a6341727aa"
+  },
+  {
+   "id": "96c84883a308",
+   "name": "洗牌",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/洗牌.ogg",
+   "bytes": 30002,
+   "sha256": "96c84883a30845ede723a4cf2e8369e9837e7dd4e0d4eb0212b0a7ed21b0f544"
+  },
+  {
+   "id": "f41b3d106360",
+   "name": "筹码碰撞-01",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/筹码碰撞-01.ogg",
+   "bytes": 6356,
+   "sha256": "f41b3d106360fc68ebc061a211d4265b4cb5fa1fbe86e4d57d3673510e2c3784"
+  },
+  {
+   "id": "2a10c5ff4b2f",
+   "name": "筹码碰撞-02",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/筹码碰撞-02.ogg",
+   "bytes": 5987,
+   "sha256": "2a10c5ff4b2fbaa55a317fc258ddce3fec85bd26db2d3c2ad298b3b33ce23bc6"
+  },
+  {
+   "id": "1c5e885f72b6",
+   "name": "筹码碰撞-03",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/筹码碰撞-03.ogg",
+   "bytes": 6301,
+   "sha256": "1c5e885f72b64c38fff7ef05579e49310e7acf026cf123ffb65fffb57fb06e1c"
+  },
+  {
+   "id": "1ffa34af64ad",
+   "name": "筹码碰撞-04",
+   "category": "卡通趣味",
+   "asset": "catalog/sound/卡通趣味/筹码碰撞-04.ogg",
+   "bytes": 6038,
+   "sha256": "1ffa34af64adc62fce583c5aa9a3c98287b1673ef191576a5571f1ffd39529dd"
+  },
+  {
+   "id": "c9134651ebbd",
+   "name": "关门-01",
+   "category": "环境氛围",
+   "asset": "catalog/sound/环境氛围/关门-01.ogg",
+   "bytes": 20369,
+   "sha256": "c9134651ebbd7c016f90393aee495ff8120bd343bb7569b689a7506987ebd6c2"
+  },
+  {
+   "id": "2153e83ff988",
+   "name": "关门-02",
+   "category": "环境氛围",
+   "asset": "catalog/sound/环境氛围/关门-02.ogg",
+   "bytes": 21561,
+   "sha256": "2153e83ff9880c78f9539aa5dcce80fc9e3b39c6fa0f8dec9325ec6d7ea2c9d5"
+  },
+  {
+   "id": "01c7d15e90ae",
+   "name": "关门-03",
+   "category": "环境氛围",
+   "asset": "catalog/sound/环境氛围/关门-03.ogg",
+   "bytes": 20530,
+   "sha256": "01c7d15e90ae1b218812597d04c20e3df872367ebf22cd99d66dddd5fdb542a4"
+  },
+  {
+   "id": "c2916f2a062c",
+   "name": "力场-01",
+   "category": "环境氛围",
+   "asset": "catalog/sound/环境氛围/力场-01.ogg",
+   "bytes": 25672,
+   "sha256": "c2916f2a062c8ddd1aca2826d134fe90847037db31342726ffb0f9097afe339c"
+  },
+  {
+   "id": "5574e69dd04e",
+   "name": "力场-02",
+   "category": "环境氛围",
+   "asset": "catalog/sound/环境氛围/力场-02.ogg",
+   "bytes": 28947,
+   "sha256": "5574e69dd04e5f59322c5ddffde5978f077b09170ae5e29cec0bd9901828cd90"
+  },
+  {
+   "id": "051b0eafc479",
+   "name": "力场-03",
+   "category": "环境氛围",
+   "asset": "catalog/sound/环境氛围/力场-03.ogg",
+   "bytes": 27647,
+   "sha256": "051b0eafc479695af4ca3607d41fd4be41bae7c21f4f9508d004722b09f1bd63"
+  },
+  {
+   "id": "15e3fe971ffd",
+   "name": "力场-04",
+   "category": "环境氛围",
+   "asset": "catalog/sound/环境氛围/力场-04.ogg",
+   "bytes": 23938,
+   "sha256": "15e3fe971ffd3415e5ab641d3a4d043fb31f6712b0956315b524ba29c3889cda"
+  },
+  {
+   "id": "05609bb296cb",
+   "name": "力场-05",
+   "category": "环境氛围",
+   "asset": "catalog/sound/环境氛围/力场-05.ogg",
+   "bytes": 26885,
+   "sha256": "05609bb296cbc287ae95ac8924c89809d69c89d7bb357cc6a117ec1b1ef65e09"
+  },
+  {
+   "id": "5b7e07eccd44",
+   "name": "开门-01",
+   "category": "环境氛围",
+   "asset": "catalog/sound/环境氛围/开门-01.ogg",
+   "bytes": 19616,
+   "sha256": "5b7e07eccd4413ad9ef3720c2d14f9cc699f4c50111e9b2f48bd60e6f1a164c3"
+  },
+  {
+   "id": "8c204ca94eb7",
+   "name": "开门-02",
+   "category": "环境氛围",
+   "asset": "catalog/sound/环境氛围/开门-02.ogg",
+   "bytes": 21442,
+   "sha256": "8c204ca94eb722d3af95f29221f4551938ca3c217fda32c14dabe2cf6a9c782b"
+  },
+  {
+   "id": "84473b70b0b2",
+   "name": "开门-03",
+   "category": "环境氛围",
+   "asset": "catalog/sound/环境氛围/开门-03.ogg",
+   "bytes": 19864,
+   "sha256": "84473b70b0b2f69bd325fffee5790f030ff6597d178efddc7e4c201933a6c6c1"
+  },
+  {
+   "id": "1527944e16eb",
+   "name": "电脑噪声-01",
+   "category": "环境氛围",
+   "asset": "catalog/sound/环境氛围/电脑噪声-01.ogg",
+   "bytes": 119024,
+   "sha256": "1527944e16eb14b48ee03fe3e7ce6aae94262833a4e1f83928d451a7414fe4e1"
+  },
+  {
+   "id": "29b4842f6d8c",
+   "name": "电脑噪声-02",
+   "category": "环境氛围",
+   "asset": "catalog/sound/环境氛围/电脑噪声-02.ogg",
+   "bytes": 120178,
+   "sha256": "29b4842f6d8c0ba2b0cb00bfaff3b852b492bb43197a82e697917aacbe106757"
+  },
+  {
+   "id": "6ae9bb261c65",
+   "name": "电脑噪声-03",
+   "category": "环境氛围",
+   "asset": "catalog/sound/环境氛围/电脑噪声-03.ogg",
+   "bytes": 130861,
+   "sha256": "6ae9bb261c6536d1699972da0cdbf6e0762cf7e9b925adb64a06ff375255cb71"
+  },
+  {
+   "id": "5b1b73bbe6e6",
+   "name": "电脑噪声-04",
+   "category": "环境氛围",
+   "asset": "catalog/sound/环境氛围/电脑噪声-04.ogg",
+   "bytes": 123515,
+   "sha256": "5b1b73bbe6e6ad1b1d39422f640f1bbee3376e8e18916f9305b04b9d143f5cf3"
+  },
+  {
+   "id": "956c6612a256",
+   "name": "金属撞击-01",
+   "category": "环境氛围",
+   "asset": "catalog/sound/环境氛围/金属撞击-01.ogg",
+   "bytes": 15491,
+   "sha256": "956c6612a256aa1a67a2327fffe2454f6b1d82e4c1c2be28fd66916335d5b1d6"
+  },
+  {
+   "id": "4a2b76f20052",
+   "name": "金属撞击-02",
+   "category": "环境氛围",
+   "asset": "catalog/sound/环境氛围/金属撞击-02.ogg",
+   "bytes": 15305,
+   "sha256": "4a2b76f20052819c6ace57cc5ba55ec58deffcf74e3ed30694d619c582cc8e8e"
+  },
+  {
+   "id": "0c1bb4db8a4d",
+   "name": "金属撞击-03",
+   "category": "环境氛围",
+   "asset": "catalog/sound/环境氛围/金属撞击-03.ogg",
+   "bytes": 12708,
+   "sha256": "0c1bb4db8a4d48b2b8c2e65a175d9056b845f1063837599995d81be1c5957d2c"
+  },
+  {
+   "id": "ef29c3943ee7",
+   "name": "金属撞击-04",
+   "category": "环境氛围",
+   "asset": "catalog/sound/环境氛围/金属撞击-04.ogg",
+   "bytes": 17303,
+   "sha256": "ef29c3943ee701616f65e3d596c13eb3ff6b11ca5b3ac01e7bc923366a5c6f76"
+  },
+  {
+   "id": "0032710d1fc8",
+   "name": "金属撞击-05",
+   "category": "环境氛围",
+   "asset": "catalog/sound/环境氛围/金属撞击-05.ogg",
+   "bytes": 11290,
+   "sha256": "0032710d1fc88c217946cd54492f275eb4363bb8025a4bc1b7ce08df7b3c60de"
+  },
+  {
+   "id": "480ee82b6901",
+   "name": "黏液体-01",
+   "category": "环境氛围",
+   "asset": "catalog/sound/环境氛围/黏液体-01.ogg",
+   "bytes": 20870,
+   "sha256": "480ee82b690136ea9db6966a3c3033356b8274752795c4e37afd6b6defcfacff"
+  },
+  {
+   "id": "822ca475d71e",
+   "name": "黏液体-02",
+   "category": "环境氛围",
+   "asset": "catalog/sound/环境氛围/黏液体-02.ogg",
+   "bytes": 159177,
+   "sha256": "822ca475d71e18ef6bba707dbe6bff2bd493d3457b2552f7473d23022c1257ca"
+  },
+  {
+   "id": "834d29c60a8a",
+   "name": "关门-01",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/关门-01.ogg",
+   "bytes": 18564,
+   "sha256": "834d29c60a8a8bfb50b158cdb6b7dfa8f02812a408a1ee9703d038dfab0b1aeb"
+  },
+  {
+   "id": "4aa4fe79836c",
+   "name": "关门-02",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/关门-02.ogg",
+   "bytes": 17598,
+   "sha256": "4aa4fe79836c53cd6d0cb0b22ddc33b9901429463ae1bb75131f072683f63f21"
+  },
+  {
+   "id": "d0a2540e5e16",
+   "name": "关门-03",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/关门-03.ogg",
+   "bytes": 20889,
+   "sha256": "d0a2540e5e1639bc2fbeef34e76f28e9f9cb8a151736a0ac4c13859994328d0e"
+  },
+  {
+   "id": "fd21c0e7a9d0",
+   "name": "关门-04",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/关门-04.ogg",
+   "bytes": 16902,
+   "sha256": "fd21c0e7a9d0317375d2561590f0770dd3380ee35507d064862cb44d6f71595b"
+  },
+  {
+   "id": "81e976532565",
+   "name": "合书",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/合书.ogg",
+   "bytes": 9292,
+   "sha256": "81e976532565f4372abd14e83d2684195fa548d0a28d345de221e56052454f32"
+  },
+  {
+   "id": "8a346186fd29",
+   "name": "吱呀声-01",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/吱呀声-01.ogg",
+   "bytes": 15761,
+   "sha256": "8a346186fd297254248cab8e8117060a52a5cf2a84f603153a762108550ea95e"
+  },
+  {
+   "id": "8a990afdc03a",
+   "name": "吱呀声-02",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/吱呀声-02.ogg",
+   "bytes": 19012,
+   "sha256": "8a990afdc03aebb91d528f5385e2f95582dbfa8e2c12c71098ab01be9142294a"
+  },
+  {
+   "id": "f9638787f950",
+   "name": "吱呀声-03",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/吱呀声-03.ogg",
+   "bytes": 10408,
+   "sha256": "f9638787f95004b9d2d06f8eff8e99d4e594c21b51947daf562856fbcec905d1"
+  },
+  {
+   "id": "ddb93a367123",
+   "name": "布料摩擦-01",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/布料摩擦-01.ogg",
+   "bytes": 16508,
+   "sha256": "ddb93a3671233f95da0e0b10367f082f7eb42fa6caaddcf776410aa8833c747d"
+  },
+  {
+   "id": "8a7451193c38",
+   "name": "布料摩擦-02",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/布料摩擦-02.ogg",
+   "bytes": 11787,
+   "sha256": "8a7451193c38bc05483aec25dd193e163a15d44cf7fff04ac7912573231b0201"
+  },
+  {
+   "id": "a48632d17a4f",
+   "name": "布料摩擦-03",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/布料摩擦-03.ogg",
+   "bytes": 12432,
+   "sha256": "a48632d17a4f1416541d261a32a31612e01267144c407fa3ecab3ff410f0085b"
+  },
+  {
+   "id": "e7ab9a6c4466",
+   "name": "布料摩擦-04",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/布料摩擦-04.ogg",
+   "bytes": 11043,
+   "sha256": "e7ab9a6c4466dea874196c61f59bf1da05cfe58748f42fadd695d441a154a99b"
+  },
+  {
+   "id": "f29560a2aea9",
+   "name": "布腰带-01",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/布腰带-01.ogg",
+   "bytes": 21491,
+   "sha256": "f29560a2aea95bbfeb643e1e8f56ec2b6f7e32f32ce4e140645a36db81de3253"
+  },
+  {
+   "id": "d545b1d9f20e",
+   "name": "布腰带-02",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/布腰带-02.ogg",
+   "bytes": 20013,
+   "sha256": "d545b1d9f20e6188140aaf551a96f1e82fe0d15f7ca066fac8b065e1231e0038"
+  },
+  {
+   "id": "953390534377",
+   "name": "开书",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/开书.ogg",
+   "bytes": 8273,
+   "sha256": "953390534377222bee89ac8cd9e60a58fdc037c71a4d7c18c43cd647c7f34ba8"
+  },
+  {
+   "id": "4ab93bab9652",
+   "name": "开门-01",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/开门-01.ogg",
+   "bytes": 22848,
+   "sha256": "4ab93bab96522d8eb109ff96dc57cb6765deb02448fe14c10472084be5bb2a0b"
+  },
+  {
+   "id": "68962fb0458c",
+   "name": "开门-02",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/开门-02.ogg",
+   "bytes": 30280,
+   "sha256": "68962fb0458c9bac59dec3adefa9849703c7c89d34712de03dd0075d095e79e9"
+  },
+  {
+   "id": "26f3ce60fbde",
+   "name": "放书-01",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/放书-01.ogg",
+   "bytes": 9901,
+   "sha256": "26f3ce60fbde85b678b0ad7f6624d80535fe540d88232ad1e38e47a96662d977"
+  },
+  {
+   "id": "831874e8fd14",
+   "name": "放书-02",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/放书-02.ogg",
+   "bytes": 11185,
+   "sha256": "831874e8fd142d4d0a03ff009f1f83966338a7878c0f6f38c613ae5b80dd731e"
+  },
+  {
+   "id": "b1afa711e1ca",
+   "name": "放书-03",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/放书-03.ogg",
+   "bytes": 9570,
+   "sha256": "b1afa711e1cabfe5b2c56e20e20e0f9d82142d067727447fa992ddc43dbdb06e"
+  },
+  {
+   "id": "ae3cbf695aa0",
+   "name": "皮革摩擦-01",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/皮革摩擦-01.ogg",
+   "bytes": 10492,
+   "sha256": "ae3cbf695aa0a8b98b5a80a835be5a3ccbd5446a24db2235cd4c3cd6fc92ed96"
+  },
+  {
+   "id": "a66f6db5918a",
+   "name": "皮革摩擦-02",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/皮革摩擦-02.ogg",
+   "bytes": 10028,
+   "sha256": "a66f6db5918ad016c28a9f2768f127a7f39b5fa04481e5a3b4e78ebe2a1c282d"
+  },
+  {
+   "id": "097e1d3b7494",
+   "name": "皮革落地",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/皮革落地.ogg",
+   "bytes": 11695,
+   "sha256": "097e1d3b74949b0145fda0519d40b7e0773ab82ec4858727f95be830927e1a45"
+  },
+  {
+   "id": "8a91f969e932",
+   "name": "硬币碰撞-01",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/硬币碰撞-01.ogg",
+   "bytes": 25394,
+   "sha256": "8a91f969e932df709df80ee124d86a51389eed9b67f22e5e716bc2bbf60d8dab"
+  },
+  {
+   "id": "4b857968d64f",
+   "name": "硬币碰撞-02",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/硬币碰撞-02.ogg",
+   "bytes": 13094,
+   "sha256": "4b857968d64f9ac9336a10ffac6694d7547e1f01566ad6857b30bc8db3ee6c32"
+  },
+  {
+   "id": "fa81ac2fedc8",
+   "name": "翻书-01",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/翻书-01.ogg",
+   "bytes": 18248,
+   "sha256": "fa81ac2fedc8c641661b87e349630a36c9800e795e0c800e029214efdbe26a7d"
+  },
+  {
+   "id": "3409042acbfa",
+   "name": "翻书-02",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/翻书-02.ogg",
+   "bytes": 12393,
+   "sha256": "3409042acbfaebc24c1a6327dc073e36f9250841712e96c5040da566a97df73c"
+  },
+  {
+   "id": "c85db5dceb3f",
+   "name": "翻书-03",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/翻书-03.ogg",
+   "bytes": 9077,
+   "sha256": "c85db5dceb3f1df073e960630277eaa88a5afda0477c1ddd68dad707621767be"
+  },
+  {
+   "id": "6fe61ef1fc3b",
+   "name": "脚步-01",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-01.ogg",
+   "bytes": 9475,
+   "sha256": "6fe61ef1fc3bcf0e253bf2eb64759db6cb69e2fe452f4d88cc597ecf78a3d601"
+  },
+  {
+   "id": "313472dba31f",
+   "name": "脚步-02",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-02.ogg",
+   "bytes": 9900,
+   "sha256": "313472dba31fd0c855376069fa368bb5a198c27251cc8398ef464578b7047a4c"
+  },
+  {
+   "id": "2d9575b7dead",
+   "name": "脚步-03",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-03.ogg",
+   "bytes": 9528,
+   "sha256": "2d9575b7dead6e1217ca113991fc5229e9b6d998ea0726ebbb277e7398ab888f"
+  },
+  {
+   "id": "a86756b9af9f",
+   "name": "脚步-04",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-04.ogg",
+   "bytes": 10559,
+   "sha256": "a86756b9af9f370455ab47844239bb07fd1bee7a113068c91f0fcd9b72703fae"
+  },
+  {
+   "id": "fd264d72a7cd",
+   "name": "脚步-05",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-05.ogg",
+   "bytes": 11303,
+   "sha256": "fd264d72a7cd622b82abde202f4ed09fa7de95d34c36473ee938ce66cdf39830"
+  },
+  {
+   "id": "817957e1f95d",
+   "name": "脚步-06",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-06.ogg",
+   "bytes": 10288,
+   "sha256": "817957e1f95d97fd36870064c41673895575cde17bccb245f50364c86ed10198"
+  },
+  {
+   "id": "6cabfe7ae95d",
+   "name": "脚步-07",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-07.ogg",
+   "bytes": 9885,
+   "sha256": "6cabfe7ae95d227a84066c6e17014ac31cc7c89b14ef51d7877e98352d4a64fb"
+  },
+  {
+   "id": "42924cdbf998",
+   "name": "脚步-08",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-08.ogg",
+   "bytes": 10264,
+   "sha256": "42924cdbf998d5b3db180a339fd74afc94c570d594a536687e337ef1bdfdb346"
+  },
+  {
+   "id": "668f14dc1254",
+   "name": "脚步-09",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-09.ogg",
+   "bytes": 9242,
+   "sha256": "668f14dc1254d0d0f33025e9c7dbcdf2c2f00462ed0e07fb8f099c1d711c1337"
+  },
+  {
+   "id": "9324ebb9b2c5",
+   "name": "脚步-10",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-10.ogg",
+   "bytes": 9356,
+   "sha256": "9324ebb9b2c5bcd078dcb523c6518d38a9f34081069d511602c2efb14ce06ce2"
+  },
+  {
+   "id": "b9524658b52a",
+   "name": "脚步-地毯-01",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-地毯-01.ogg",
+   "bytes": 6353,
+   "sha256": "b9524658b52a99a20590f8feefc103088637fd13ea8ec35811aee785e1f2f330"
+  },
+  {
+   "id": "9af3c3f76705",
+   "name": "脚步-地毯-02",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-地毯-02.ogg",
+   "bytes": 6411,
+   "sha256": "9af3c3f76705107339e72036e4053bdca3eaa50ad31c8c929f42ce8d40e5d781"
+  },
+  {
+   "id": "9af3c3f76705",
+   "name": "脚步-地毯-03",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-地毯-03.ogg",
+   "bytes": 6411,
+   "sha256": "9af3c3f76705107339e72036e4053bdca3eaa50ad31c8c929f42ce8d40e5d781"
+  },
+  {
+   "id": "4ae7454338d5",
+   "name": "脚步-地毯-04",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-地毯-04.ogg",
+   "bytes": 6301,
+   "sha256": "4ae7454338d57c7d102145919ae653c7d010eb542797c4f25a1c7470be3a7e4c"
+  },
+  {
+   "id": "4ae7454338d5",
+   "name": "脚步-地毯-05",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-地毯-05.ogg",
+   "bytes": 6301,
+   "sha256": "4ae7454338d57c7d102145919ae653c7d010eb542797c4f25a1c7470be3a7e4c"
+  },
+  {
+   "id": "5f1c252942a2",
+   "name": "脚步-木地板-01",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-木地板-01.ogg",
+   "bytes": 5949,
+   "sha256": "5f1c252942a220d658121bd9417448cd19649ded9fff2ff15f6e50899373ce8e"
+  },
+  {
+   "id": "e4f68e1c9fd5",
+   "name": "脚步-木地板-02",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-木地板-02.ogg",
+   "bytes": 5929,
+   "sha256": "e4f68e1c9fd55b4dc8ca89ed2bbab6f200171bc54bdc18aa96b80d8e7336f462"
+  },
+  {
+   "id": "9ff095b05cee",
+   "name": "脚步-木地板-03",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-木地板-03.ogg",
+   "bytes": 5895,
+   "sha256": "9ff095b05cee5eec40b081defe3f0eef7232bb16d4865ce03b9f6dbab875cfdd"
+  },
+  {
+   "id": "2a68a083daa9",
+   "name": "脚步-木地板-04",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-木地板-04.ogg",
+   "bytes": 6207,
+   "sha256": "2a68a083daa9eda08fed0ea5da5280dfbe0de226196c576be02f95259dd139d9"
+  },
+  {
+   "id": "b33e0854e2b3",
+   "name": "脚步-木地板-05",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-木地板-05.ogg",
+   "bytes": 5799,
+   "sha256": "b33e0854e2b3f6b6492e25c25ef8f90447a332f7c6bb25dd02edced9581d3441"
+  },
+  {
+   "id": "d7267e183067",
+   "name": "脚步-水泥-01",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-水泥-01.ogg",
+   "bytes": 5808,
+   "sha256": "d7267e183067757c92c169de2a379abea592cfca6b39bb2e8feea15221ad79fe"
+  },
+  {
+   "id": "507a75eb19b8",
+   "name": "脚步-水泥-02",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-水泥-02.ogg",
+   "bytes": 6308,
+   "sha256": "507a75eb19b897087855a3be3cf11a12d7fa37d143ad535eeebe0b8031c7325d"
+  },
+  {
+   "id": "b21fa546d749",
+   "name": "脚步-水泥-03",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-水泥-03.ogg",
+   "bytes": 6255,
+   "sha256": "b21fa546d74941196b25da8a20b7010abd8c05c4fcf93545d1f344e66a664e13"
+  },
+  {
+   "id": "8b513c2f0316",
+   "name": "脚步-水泥-04",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-水泥-04.ogg",
+   "bytes": 5805,
+   "sha256": "8b513c2f0316324060b9174b8f28df6c2147418c506e6a53b77f18e149a5547b"
+  },
+  {
+   "id": "24dd8db2413e",
+   "name": "脚步-水泥-05",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-水泥-05.ogg",
+   "bytes": 5912,
+   "sha256": "24dd8db2413e5b81ad181e1205c12a1c7801da5f85715d471b92a4b2f632e45e"
+  },
+  {
+   "id": "9d4949777740",
+   "name": "脚步-草地-01",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-草地-01.ogg",
+   "bytes": 8290,
+   "sha256": "9d49497777405d78d7cf7f2888e28277f3a23192300cfd1d79d54876b20f479f"
+  },
+  {
+   "id": "fb28781bd22b",
+   "name": "脚步-草地-02",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-草地-02.ogg",
+   "bytes": 8313,
+   "sha256": "fb28781bd22b2eefdc14077f1adf5c94d7fe9c3a130194633b55f3e0d39d9f04"
+  },
+  {
+   "id": "73a520139f5b",
+   "name": "脚步-草地-03",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-草地-03.ogg",
+   "bytes": 8278,
+   "sha256": "73a520139f5be716a403bfe9c80e0e94d1e61d8e9de04a354b336392164b53dc"
+  },
+  {
+   "id": "0546e1d8ab2d",
+   "name": "脚步-草地-04",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-草地-04.ogg",
+   "bytes": 8129,
+   "sha256": "0546e1d8ab2def714425701a18bd34c5ee2794b12e858e5b595aabcf38a34137"
+  },
+  {
+   "id": "086fd4ab3546",
+   "name": "脚步-草地-05",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-草地-05.ogg",
+   "bytes": 7800,
+   "sha256": "086fd4ab3546a507ea5f5c759a9a10e535c95ade13705c238bc0eeffd7d4e8ba"
+  },
+  {
+   "id": "c05fa4a9dc9a",
+   "name": "脚步-雪地-01",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-雪地-01.ogg",
+   "bytes": 7880,
+   "sha256": "c05fa4a9dc9a7aabc04996466fb589537e49af76de9998d8f9e6270ec92dcef7"
+  },
+  {
+   "id": "980fb9a1c922",
+   "name": "脚步-雪地-02",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-雪地-02.ogg",
+   "bytes": 7794,
+   "sha256": "980fb9a1c9227aed7995067b0357f373053337f2416316db8ea0438418542fb4"
+  },
+  {
+   "id": "db52bafdc663",
+   "name": "脚步-雪地-03",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-雪地-03.ogg",
+   "bytes": 7694,
+   "sha256": "db52bafdc66304f3b999f2c29227826c65993916e630ac2ffbca17d07b263178"
+  },
+  {
+   "id": "68272e3f1cab",
+   "name": "脚步-雪地-04",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-雪地-04.ogg",
+   "bytes": 7860,
+   "sha256": "68272e3f1cabcabd02d328fd344454d7c04cb58b5a86972fcdd858f845e3d007"
+  },
+  {
+   "id": "7fe9ce5f5732",
+   "name": "脚步-雪地-05",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/脚步-雪地-05.ogg",
+   "bytes": 7630,
+   "sha256": "7fe9ce5f5732aaa0a50ef02bb1ac162c27f6bd85214e86aaea6e13e7a41dbc00"
+  },
+  {
+   "id": "2ef665bd8b65",
+   "name": "腰带扣-01",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/腰带扣-01.ogg",
+   "bytes": 10820,
+   "sha256": "2ef665bd8b65dbe669f4560be38a6d8f04a162e618b15a49e3e71b58e558aab0"
+  },
+  {
+   "id": "f3b692d5c832",
+   "name": "腰带扣-02",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/腰带扣-02.ogg",
+   "bytes": 15410,
+   "sha256": "f3b692d5c83263c25bce779805b212dbab515d18a603c695fc6a1e8650cf5366"
+  },
+  {
+   "id": "9851a69d0c61",
+   "name": "金属咔哒",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/金属咔哒.ogg",
+   "bytes": 13615,
+   "sha256": "9851a69d0c613e13bceef08060ecc4148f098ef487927cbebe270d642398a3b3"
+  },
+  {
+   "id": "ba9ba60b172b",
+   "name": "金属搭扣",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/金属搭扣.ogg",
+   "bytes": 10208,
+   "sha256": "ba9ba60b172b3ebc131a940f25793cd2e207aca7af73dc80d637277f060f1708"
+  },
+  {
+   "id": "159def979e8e",
+   "name": "金属罐-01",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/金属罐-01.ogg",
+   "bytes": 31619,
+   "sha256": "159def979e8e386c2c539f5e99cc30a080eb2dcb6c911fa2e4ccc0785b2522fd"
+  },
+  {
+   "id": "8e1f820d217d",
+   "name": "金属罐-02",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/金属罐-02.ogg",
+   "bytes": 22471,
+   "sha256": "8e1f820d217d380fde10e969d109db34303e3f4d11c3951926eddef813d04ae2"
+  },
+  {
+   "id": "d306e5b848f6",
+   "name": "金属罐-03",
+   "category": "生活拟音",
+   "asset": "catalog/sound/生活拟音/金属罐-03.ogg",
+   "bytes": 23142,
+   "sha256": "d306e5b848f6843332d0ca19f8f7dfe5796aeb56d8273902b085df463273f1dc"
+  },
+  {
+   "id": "bdf21eb12e65",
+   "name": "三连音-01",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/三连音-01.ogg",
+   "bytes": 7361,
+   "sha256": "bdf21eb12e65507f091d074886fdac820e1ccae51d060caa168e5567acadb84b"
+  },
+  {
+   "id": "124198c80ff2",
+   "name": "三连音-02",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/三连音-02.ogg",
+   "bytes": 8082,
+   "sha256": "124198c80ff2e1826230be606aa3dcdd90262272bb545f621a9eb91dccfd5c9d"
+  },
+  {
+   "id": "b4b3bc7420e7",
+   "name": "低频三音",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/低频三音.ogg",
+   "bytes": 7035,
+   "sha256": "b4b3bc7420e71bfbec49a6ea13b8c12d76a5751cbdf063d8a8ac017c0b1e1d87"
+  },
+  {
+   "id": "e0215fcfd8b9",
+   "name": "低频下降",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/低频下降.ogg",
+   "bytes": 5956,
+   "sha256": "e0215fcfd8b9d7877f74d5c46b239a13d7db0d25998da97b80404931ef9eef5d"
+  },
+  {
+   "id": "ceefeeeb6982",
+   "name": "低频随机",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/低频随机.ogg",
+   "bytes": 5416,
+   "sha256": "ceefeeeb6982838d78ac9059a845ca614b3bd94580a9a9127fd5834d6206f739"
+  },
+  {
+   "id": "44af8249b933",
+   "name": "关闭-01",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/关闭-01.ogg",
+   "bytes": 9915,
+   "sha256": "44af8249b933e0fd35ec957a638bb1a0b01f85b53fbe9674bf77bd3ca3168ef4"
+  },
+  {
+   "id": "bc4279d2bb2b",
+   "name": "关闭-02",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/关闭-02.ogg",
+   "bytes": 14752,
+   "sha256": "bc4279d2bb2bf86592473eab6a8eab55e51b54a8619315000dbd780a83b102d8"
+  },
+  {
+   "id": "39a1a7f3bc00",
+   "name": "关闭-03",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/关闭-03.ogg",
+   "bytes": 15648,
+   "sha256": "39a1a7f3bc001766c1881841e9903c6b16f5a10b5666e0791d7f6444677d8b05"
+  },
+  {
+   "id": "41b41e01ac75",
+   "name": "关闭-04",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/关闭-04.ogg",
+   "bytes": 16263,
+   "sha256": "41b41e01ac75f4bc5a9c8dc3b0de744fa7f877757463692783c12a8ae4bfae6b"
+  },
+  {
+   "id": "ca1d2dde5f0b",
+   "name": "切换-01",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/切换-01.ogg",
+   "bytes": 7369,
+   "sha256": "ca1d2dde5f0b286abac4f070e23edab8f30927c8a533665cdf2ac6492a415e49"
+  },
+  {
+   "id": "1f564f5520cf",
+   "name": "切换-02",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/切换-02.ogg",
+   "bytes": 8056,
+   "sha256": "1f564f5520cfa0764028ce245ad97599d3ece8f0ab504554c403af92ac72b900"
+  },
+  {
+   "id": "7e69aba356d5",
+   "name": "切换-03",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/切换-03.ogg",
+   "bytes": 8654,
+   "sha256": "7e69aba356d590826cce291bbd9dc6a85d7c53858b0e3712fcad30e1ad080b23"
+  },
+  {
+   "id": "d7bf2236fc95",
+   "name": "切换-04",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/切换-04.ogg",
+   "bytes": 6695,
+   "sha256": "d7bf2236fc95a0fe1e3b278259392bcb062644e2d4ec5f9c96f7c09a9928262f"
+  },
+  {
+   "id": "5c294d2e1a6b",
+   "name": "刮擦-01",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/刮擦-01.ogg",
+   "bytes": 8989,
+   "sha256": "5c294d2e1a6b6d07ee2d75b17105a55ad3527e5482dd60652dc49c2ea4c70096"
+  },
+  {
+   "id": "2b07edafc1f3",
+   "name": "刮擦-02",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/刮擦-02.ogg",
+   "bytes": 9319,
+   "sha256": "2b07edafc1f3f49c4813f2b0ae9481c566c1f9962a22d5f5b79da7111e058e56"
+  },
+  {
+   "id": "2d80371b55eb",
+   "name": "刮擦-03",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/刮擦-03.ogg",
+   "bytes": 8849,
+   "sha256": "2d80371b55ebe2e8b916b84093a8ae7717d09a80c6b617079ade5bd0dacba7b7"
+  },
+  {
+   "id": "26009c67ef90",
+   "name": "刮擦-04",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/刮擦-04.ogg",
+   "bytes": 16478,
+   "sha256": "26009c67ef90ee7a5a2bc458ef9e7f5a9da83da9397a830cff9e4a1813914687"
+  },
+  {
+   "id": "65742c15dca9",
+   "name": "刮擦-05",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/刮擦-05.ogg",
+   "bytes": 15824,
+   "sha256": "65742c15dca9853611e1c9e83bd04ac0d693f79896715cafa90bad39745d7a62"
+  },
+  {
+   "id": "12c6a1955aad",
+   "name": "单音",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/单音.ogg",
+   "bytes": 6634,
+   "sha256": "12c6a1955aad54cb04206b5e9985df4379ebc598a01b65070609e0b0a3b9b026"
+  },
+  {
+   "id": "8732f14d6398",
+   "name": "双音-01",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/双音-01.ogg",
+   "bytes": 7362,
+   "sha256": "8732f14d6398407a8f1df77b986c2099cfd88f6583e1272cb60497cb2fe8da1d"
+  },
+  {
+   "id": "e8e4a2d9faa4",
+   "name": "双音-02",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/双音-02.ogg",
+   "bytes": 7349,
+   "sha256": "e8e4a2d9faa4344f4722de9ef81103290858bbcd80f1dc686879128cae52e9f0"
+  },
+  {
+   "id": "efdd1d1e2904",
+   "name": "开关-01",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-01.ogg",
+   "bytes": 6104,
+   "sha256": "efdd1d1e2904fb2d81259cd96bb80101caceae94be02baa4b5310714a6708b19"
+  },
+  {
+   "id": "bf61b3f3af39",
+   "name": "开关-02",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-02.ogg",
+   "bytes": 6456,
+   "sha256": "bf61b3f3af39b2c680e70ee2f791786edd2bca2016ea683947059f079849bbf3"
+  },
+  {
+   "id": "a8d445bd96fe",
+   "name": "开关-03",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-03.ogg",
+   "bytes": 6248,
+   "sha256": "a8d445bd96fe3842ff2dcdd42ae728330baa8928032ca5f3d5cd4b926929550a"
+  },
+  {
+   "id": "dab0c21eacb6",
+   "name": "开关-04",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-04.ogg",
+   "bytes": 4588,
+   "sha256": "dab0c21eacb6536724d139c27c0d60c932c87171752dc8d24d7a826694377f94"
+  },
+  {
+   "id": "54d1e63b9072",
+   "name": "开关-05",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-05.ogg",
+   "bytes": 4467,
+   "sha256": "54d1e63b907274bb415a8de7f652194756a8eeab4079a7cf769ec153b93a436a"
+  },
+  {
+   "id": "c640b370738c",
+   "name": "开关-06",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-06.ogg",
+   "bytes": 4522,
+   "sha256": "c640b370738c816eda3d1196d8a8dda7130825b4094f3bb3cbba22a9f6f9b7c9"
+  },
+  {
+   "id": "5a20a9d5365d",
+   "name": "开关-07",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-07.ogg",
+   "bytes": 6325,
+   "sha256": "5a20a9d5365dec8fec1311731540f56429cab38822326133c7ce60fbcf9fd275"
+  },
+  {
+   "id": "d2e9dd4fd291",
+   "name": "开关-08",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-08.ogg",
+   "bytes": 6991,
+   "sha256": "d2e9dd4fd2918132f8400e270701384e93139f2207ac115705a2c183cf3d2098"
+  },
+  {
+   "id": "d09974d4cf5c",
+   "name": "开关-09",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-09.ogg",
+   "bytes": 6686,
+   "sha256": "d09974d4cf5ccb2d75647e2464cd424e7e3c7a0374e73e8a22577662031a3677"
+  },
+  {
+   "id": "ba759707fc2e",
+   "name": "开关-10",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-10.ogg",
+   "bytes": 7633,
+   "sha256": "ba759707fc2e55f4e7d1edd1dd78a4110267f4dc564edfb989c00f062ef69d8c"
+  },
+  {
+   "id": "63753f884e4e",
+   "name": "开关-11",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-11.ogg",
+   "bytes": 7177,
+   "sha256": "63753f884e4e0d44b0939bee9f048b32e658d996958930363c0579ffa0f810c1"
+  },
+  {
+   "id": "aa8ad6e4745e",
+   "name": "开关-12",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-12.ogg",
+   "bytes": 6042,
+   "sha256": "aa8ad6e4745e87c84c24a0335e0e0f8629ccbbc474ccfd544fe07d7f3a1b2280"
+  },
+  {
+   "id": "276b402ee484",
+   "name": "开关-13",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-13.ogg",
+   "bytes": 6965,
+   "sha256": "276b402ee4840f88a8df4eca6ece029b61c5840fa9149b0c5008fe4bda89cc21"
+  },
+  {
+   "id": "8a3fdc5d35c7",
+   "name": "开关-14",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-14.ogg",
+   "bytes": 7453,
+   "sha256": "8a3fdc5d35c74ae4ce4ec75c1f85c7f5fac1a2a6ac838353b09c48c5d7888fc9"
+  },
+  {
+   "id": "913261ad55fa",
+   "name": "开关-15",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-15.ogg",
+   "bytes": 7116,
+   "sha256": "913261ad55fa0692902e4027a7a139844e7589d30c4286ab10e6d637f28b1d9f"
+  },
+  {
+   "id": "148d91722dd8",
+   "name": "开关-16",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-16.ogg",
+   "bytes": 7177,
+   "sha256": "148d91722dd819b450d8b50e65686d9b1d39d38ca05b361caa387bcbd2a90d81"
+  },
+  {
+   "id": "aec5e91eef35",
+   "name": "开关-17",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-17.ogg",
+   "bytes": 6340,
+   "sha256": "aec5e91eef35c4a64d3bec7a25e54a68fa0448f4cf3179455e18c72c3dda60e9"
+  },
+  {
+   "id": "ba31fc9a780a",
+   "name": "开关-18",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-18.ogg",
+   "bytes": 7130,
+   "sha256": "ba31fc9a780a6908809154e0108e8d2728b5b9a6e769c8f56d61d920fba100ae"
+  },
+  {
+   "id": "1a628e2fbede",
+   "name": "开关-19",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-19.ogg",
+   "bytes": 6031,
+   "sha256": "1a628e2fbede99afdb57533fa367f352fede596df18c91deb841a21f8171654a"
+  },
+  {
+   "id": "a6a3a5fa5403",
+   "name": "开关-20",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-20.ogg",
+   "bytes": 6445,
+   "sha256": "a6a3a5fa54037e3b69c0fe7f2d9b50422cb23dd616bb7f72ac0a2a028a810028"
+  },
+  {
+   "id": "2f7b627d85ce",
+   "name": "开关-21",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-21.ogg",
+   "bytes": 5916,
+   "sha256": "2f7b627d85ce1530faef5374d3826bfca1ff2823b1b41d5f908448976061e2d4"
+  },
+  {
+   "id": "b2923ed170e9",
+   "name": "开关-22",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-22.ogg",
+   "bytes": 6769,
+   "sha256": "b2923ed170e963b5e211bf73e75f8eeb41f6b49a46eb52f3b3fc43234c713a16"
+  },
+  {
+   "id": "75d87dc60b7d",
+   "name": "开关-23",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-23.ogg",
+   "bytes": 6270,
+   "sha256": "75d87dc60b7d29df838530af8c9e28205102234e07b5f1e849aa3d95c3922bd0"
+  },
+  {
+   "id": "d220abb5218f",
+   "name": "开关-24",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-24.ogg",
+   "bytes": 7151,
+   "sha256": "d220abb5218fccc6d37649e17e7cce2a4e253f474332d9ea2b0f0518264aff5a"
+  },
+  {
+   "id": "bca5f3047e73",
+   "name": "开关-25",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-25.ogg",
+   "bytes": 8180,
+   "sha256": "bca5f3047e73d28f6619d49a45dee1984340c165da5fa49b239068c2cb9b4be1"
+  },
+  {
+   "id": "b740f507ad38",
+   "name": "开关-26",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-26.ogg",
+   "bytes": 7868,
+   "sha256": "b740f507ad386a1d09bb5ca69a75231656a71375df11348fcd2d5e323b8d6727"
+  },
+  {
+   "id": "977ecead4b27",
+   "name": "开关-27",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-27.ogg",
+   "bytes": 8530,
+   "sha256": "977ecead4b27cf9801aed433bfa4bdfcf49444c15990d27d2e472401a1fb2742"
+  },
+  {
+   "id": "6e7943ed133c",
+   "name": "开关-28",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-28.ogg",
+   "bytes": 7910,
+   "sha256": "6e7943ed133c1b559d009da5028da0a318fee0b1bcfe6e4fa49744ba2cd3975b"
+  },
+  {
+   "id": "1ec7f5a76318",
+   "name": "开关-29",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-29.ogg",
+   "bytes": 6935,
+   "sha256": "1ec7f5a76318f88c499d37567167f565cb564266d52b37112aac6467fe4126cb"
+  },
+  {
+   "id": "1dd3cf292912",
+   "name": "开关-30",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-30.ogg",
+   "bytes": 6616,
+   "sha256": "1dd3cf29291219ab2eed0292d5c3b06b1e102ea70821099e741fc127734ffa04"
+  },
+  {
+   "id": "25faa57a3e81",
+   "name": "开关-31",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-31.ogg",
+   "bytes": 6822,
+   "sha256": "25faa57a3e819a3e3a2191934226e540467fcd11680131a7a77b47271048327e"
+  },
+  {
+   "id": "d5c164ba622e",
+   "name": "开关-32",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-32.ogg",
+   "bytes": 7303,
+   "sha256": "d5c164ba622e3c7904eb0f442a81cff9985bebbd8951202348d2a7c8a449309b"
+  },
+  {
+   "id": "687a42c24e5d",
+   "name": "开关-33",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-33.ogg",
+   "bytes": 6477,
+   "sha256": "687a42c24e5d25be1a256f35a439fe858548fe76d43ccfb17db546618b0d36db"
+  },
+  {
+   "id": "8a5c85c0009c",
+   "name": "开关-34",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-34.ogg",
+   "bytes": 6181,
+   "sha256": "8a5c85c0009cfd985634e8fdb4e0350690be5d85fd49f43a90b35c7de0bef7c0"
+  },
+  {
+   "id": "34d37cbfe678",
+   "name": "开关-35",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-35.ogg",
+   "bytes": 6610,
+   "sha256": "34d37cbfe6785cab2f3217b613fc976ba05b869c0ce61381eafa67ee257ecc9d"
+  },
+  {
+   "id": "7a3032d1dae6",
+   "name": "开关-36",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-36.ogg",
+   "bytes": 5707,
+   "sha256": "7a3032d1dae63d1096cf2f1e59cb43e598d5229dcb9617e9d3fb13e96c78d5f2"
+  },
+  {
+   "id": "c7bf07f8d58a",
+   "name": "开关-37",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-37.ogg",
+   "bytes": 6253,
+   "sha256": "c7bf07f8d58ac62faac2427868619631b1a89b0ab08e87c7c01621a086fa1873"
+  },
+  {
+   "id": "069861740681",
+   "name": "开关-38",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-38.ogg",
+   "bytes": 6009,
+   "sha256": "069861740681c528866483e3d528d79034f24d744c4fc79f7045b7d9ed999e26"
+  },
+  {
+   "id": "3b74efad87f1",
+   "name": "开关-39",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-39.ogg",
+   "bytes": 6753,
+   "sha256": "3b74efad87f1e69dbd1d05c5ad952ab90859b5a3d11da6ec5bd79b4f03b42afa"
+  },
+  {
+   "id": "6fc395be2ad1",
+   "name": "开关-40",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-40.ogg",
+   "bytes": 7097,
+   "sha256": "6fc395be2ad1f99ce318a5d28f98fb76dbeb676d83a0b28239d8c1fb90736180"
+  },
+  {
+   "id": "ca12dd32103f",
+   "name": "开关-41",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-41.ogg",
+   "bytes": 9653,
+   "sha256": "ca12dd32103f401481d5aff56d5e9831174e99bb577139c09b07d046eb8b837e"
+  },
+  {
+   "id": "541c19cc1ab7",
+   "name": "开关-42",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-42.ogg",
+   "bytes": 7248,
+   "sha256": "541c19cc1ab712a9efc5765df602e7d0da09d9cafdd297ce1e19b092289fd62f"
+  },
+  {
+   "id": "e94dfab6fd65",
+   "name": "开关-43",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-43.ogg",
+   "bytes": 7814,
+   "sha256": "e94dfab6fd6558068ab3ea97e22e4b4f16b83ee440e6abf33ec4c4e9fbe8a70e"
+  },
+  {
+   "id": "2676ddc4e341",
+   "name": "开关-44",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-44.ogg",
+   "bytes": 7873,
+   "sha256": "2676ddc4e341ee557b4d1dc8767ef8655540d66fb3ded6a1614080dbc4dc6f18"
+  },
+  {
+   "id": "eeaf60c2abc7",
+   "name": "开关-45",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/开关-45.ogg",
+   "bytes": 7921,
+   "sha256": "eeaf60c2abc7e1b715e2b032401bcbf6b3753b77f96b238f861a034a75515967"
+  },
+  {
+   "id": "4eb47e2e1540",
+   "name": "悬停-01",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/悬停-01.ogg",
+   "bytes": 5932,
+   "sha256": "4eb47e2e1540c44847b47a89825e21335c820a4e54cacf8c4c1eb5100e36af42"
+  },
+  {
+   "id": "d0bc0fcba496",
+   "name": "悬停-02",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/悬停-02.ogg",
+   "bytes": 4701,
+   "sha256": "d0bc0fcba496d73df1da8c145e5330df75f87ab5a4f33a9b71461b006b5c338e"
+  },
+  {
+   "id": "641df2c95468",
+   "name": "悬停-03",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/悬停-03.ogg",
+   "bytes": 4778,
+   "sha256": "641df2c95468f1f035ff0ae964129da10543b4ea8ff6c13f66bcbd899dcfc113"
+  },
+  {
+   "id": "8b70e47aa1d5",
+   "name": "悬停-04",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/悬停-04.ogg",
+   "bytes": 5188,
+   "sha256": "8b70e47aa1d51d220a3609a02cc50ceed6e05a20f51c6f8daaf5fd83eae42cf3"
+  },
+  {
+   "id": "3e1805b914a6",
+   "name": "悬停-05",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/悬停-05.ogg",
+   "bytes": 5258,
+   "sha256": "3e1805b914a66e63695913d19ba98c5ec584cc69d29c7167d83c460ab752a5d3"
+  },
+  {
+   "id": "18f6f69f5fdb",
+   "name": "悬停-06",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/悬停-06.ogg",
+   "bytes": 5385,
+   "sha256": "18f6f69f5fdbf55c175ca4eca8447d4ad5d8a315efd985038424f922dadefad8"
+  },
+  {
+   "id": "a27c6bb0df7d",
+   "name": "打开-01",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/打开-01.ogg",
+   "bytes": 9834,
+   "sha256": "a27c6bb0df7da1e6af5dd5937593c98bc58b6e513f42fe6a3254cd6a6949c648"
+  },
+  {
+   "id": "24ff224fe2c0",
+   "name": "打开-02",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/打开-02.ogg",
+   "bytes": 14975,
+   "sha256": "24ff224fe2c09c6aed1b41249825382dc74cf324b887ff279d8494912ce2beee"
+  },
+  {
+   "id": "bcdca6b5c9c3",
+   "name": "打开-03",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/打开-03.ogg",
+   "bytes": 15046,
+   "sha256": "bcdca6b5c9c33aa15ca3fb18a1fa8d98a01b528b85be08c5a610e57c75fc022d"
+  },
+  {
+   "id": "4e02b8287bc4",
+   "name": "打开-04",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/打开-04.ogg",
+   "bytes": 15879,
+   "sha256": "4e02b8287bc4d9e7bf7a889cb9e48613c8eb22a310dfb0bf29c2bfd0a1e4bea5"
+  },
+  {
+   "id": "be97ec4893a0",
+   "name": "拨弦-01",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/拨弦-01.ogg",
+   "bytes": 6317,
+   "sha256": "be97ec4893a02d6eccfb678daa76c83e34cb2583b834ec2593d2641def739fa4"
+  },
+  {
+   "id": "c977fe249ff4",
+   "name": "拨弦-02",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/拨弦-02.ogg",
+   "bytes": 6941,
+   "sha256": "c977fe249ff42d1c93a552b33abc13a8399df3879fa510475426e5c4bbac1da9"
+  },
+  {
+   "id": "da78c642bbd9",
+   "name": "故障-01",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/故障-01.ogg",
+   "bytes": 5121,
+   "sha256": "da78c642bbd95da2c364ed0e991ebbfc5a4c0d281165d932b5819e0dd31a39d2"
+  },
+  {
+   "id": "1da06a2e63ce",
+   "name": "故障-02",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/故障-02.ogg",
+   "bytes": 5473,
+   "sha256": "1da06a2e63ce131f5e0316ca27c75fc0d672db7a8f9b986c70693f2bd992eabc"
+  },
+  {
+   "id": "d55e0c64aee9",
+   "name": "故障-03",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/故障-03.ogg",
+   "bytes": 4915,
+   "sha256": "d55e0c64aee9f1ab2ba9523d0e256ca76639c3ec2f230405e2ff25aff36020b3"
+  },
+  {
+   "id": "d0f4db4d12f8",
+   "name": "故障-04",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/故障-04.ogg",
+   "bytes": 5225,
+   "sha256": "d0f4db4d12f88592bc328bd621d356d099eaa2dda37bab37a6cf17891c5026d1"
+  },
+  {
+   "id": "fd3e75e1de2f",
+   "name": "最大化-01",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/最大化-01.ogg",
+   "bytes": 12111,
+   "sha256": "fd3e75e1de2f2fda90aceeacaeb0427ac8bddd3b07a6ce2a8f9ba923df3771f9"
+  },
+  {
+   "id": "cc51162cb450",
+   "name": "最大化-02",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/最大化-02.ogg",
+   "bytes": 9915,
+   "sha256": "cc51162cb4506158b953b121bf479aad070056533ade5c5cd2f980183127ceb4"
+  },
+  {
+   "id": "df16f25d4518",
+   "name": "最大化-03",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/最大化-03.ogg",
+   "bytes": 11748,
+   "sha256": "df16f25d45189f5d44d6a482ab20d5067350ca8525a9affa1f8ce599e31a20a5"
+  },
+  {
+   "id": "59c7a24b204b",
+   "name": "最大化-04",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/最大化-04.ogg",
+   "bytes": 17723,
+   "sha256": "59c7a24b204be24d2a44a86d1e4d18c2cf51fa0446967a14b2590e8fb3afaf34"
+  },
+  {
+   "id": "0ee06fc3ee49",
+   "name": "最大化-05",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/最大化-05.ogg",
+   "bytes": 20900,
+   "sha256": "0ee06fc3ee494723fc95b2224f9dc0af857f2903e7f94d5d33d8e67f454b3cf7"
+  },
+  {
+   "id": "f050b3bb77cb",
+   "name": "最大化-06",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/最大化-06.ogg",
+   "bytes": 11618,
+   "sha256": "f050b3bb77cb0b901bc8df43d2cc1872c353aebae10b4030cf8ae681726ad343"
+  },
+  {
+   "id": "3400931f3f3a",
+   "name": "最大化-07",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/最大化-07.ogg",
+   "bytes": 8097,
+   "sha256": "3400931f3f3a1e9cf253efef9069bcdf053edd2234e4ee9bf88977c389943484"
+  },
+  {
+   "id": "57c074e600e1",
+   "name": "最大化-08",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/最大化-08.ogg",
+   "bytes": 9085,
+   "sha256": "57c074e600e193a303ce781c04c0ccc191c6030f9f106594fd94a65e55435c17"
+  },
+  {
+   "id": "b4d56386258b",
+   "name": "最大化-09",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/最大化-09.ogg",
+   "bytes": 7650,
+   "sha256": "b4d56386258b3cc1c8f6e5a22465f8cd65de3d4309e022664050f43151e466cd"
+  },
+  {
+   "id": "8481912bc7fa",
+   "name": "最小化-01",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/最小化-01.ogg",
+   "bytes": 11924,
+   "sha256": "8481912bc7fa5828924a00ef15b6cd613b994956e0817bd3122065c9b2896d2d"
+  },
+  {
+   "id": "670e47846dc0",
+   "name": "最小化-02",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/最小化-02.ogg",
+   "bytes": 9441,
+   "sha256": "670e47846dc003fe29d39c8dfebb8635bfcacae3c0916392c0e8bff659493ad6"
+  },
+  {
+   "id": "400e1041499d",
+   "name": "最小化-03",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/最小化-03.ogg",
+   "bytes": 11739,
+   "sha256": "400e1041499de85ec8b5529a35ff36787288175c4696cf2018ecff24a3a3fd29"
+  },
+  {
+   "id": "fcfe6fbb03a7",
+   "name": "最小化-04",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/最小化-04.ogg",
+   "bytes": 17099,
+   "sha256": "fcfe6fbb03a728e90b907f34d2ec7bf3ea1857397c3e47ee01990c1be059e4f6"
+  },
+  {
+   "id": "4e6792a98c75",
+   "name": "最小化-05",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/最小化-05.ogg",
+   "bytes": 19501,
+   "sha256": "4e6792a98c75d3ff187c0c55561c38c569e02c64757ebebb98831cfe84e3e172"
+  },
+  {
+   "id": "39d7c47855b9",
+   "name": "最小化-06",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/最小化-06.ogg",
+   "bytes": 11292,
+   "sha256": "39d7c47855b9642f43548b7b132c20e20a1490c7eb13d10008c32fcb24da19f8"
+  },
+  {
+   "id": "e951505044de",
+   "name": "最小化-07",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/最小化-07.ogg",
+   "bytes": 7677,
+   "sha256": "e951505044de0d5d87b72ce7f312ac3fbbdde025ec8c10db70f9d2651a2c8947"
+  },
+  {
+   "id": "bc14c1787543",
+   "name": "最小化-08",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/最小化-08.ogg",
+   "bytes": 9298,
+   "sha256": "bc14c17875436dcaaf809c25db5e61454dbc35612880f329ff37a95ef9b6a865"
+  },
+  {
+   "id": "885c20fc8b5b",
+   "name": "最小化-09",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/最小化-09.ogg",
+   "bytes": 7665,
+   "sha256": "885c20fc8b5b52226288794842a403821cd16e9800ec1d76be7a2f1655542eb8"
+  },
+  {
+   "id": "320c6aafb2c7",
+   "name": "滚动-01",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/滚动-01.ogg",
+   "bytes": 21633,
+   "sha256": "320c6aafb2c7a503eae508dc443b72d7f7c0a317bfd16813157ed400cd04cf16"
+  },
+  {
+   "id": "6fbcda22bc45",
+   "name": "滚动-02",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/滚动-02.ogg",
+   "bytes": 24628,
+   "sha256": "6fbcda22bc45349c66f1ba4b56d6c211b12264e83667de4b9af1e4ffcef74be5"
+  },
+  {
+   "id": "c2fecaa6e37c",
+   "name": "滚动-03",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/滚动-03.ogg",
+   "bytes": 29488,
+   "sha256": "c2fecaa6e37c73d7141d0bd303d1c2231428d97c19ce83d50236a56804818643"
+  },
+  {
+   "id": "431398a3c12b",
+   "name": "滚动-04",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/滚动-04.ogg",
+   "bytes": 20348,
+   "sha256": "431398a3c12ba3aa30ead97f3e2f9b05eb00978facf04b31bda138ab77a2f54c"
+  },
+  {
+   "id": "e39d05946222",
+   "name": "滚动-05",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/滚动-05.ogg",
+   "bytes": 20448,
+   "sha256": "e39d059462225efa31f758fb2e01871cc96781972b5062873a24a55c88174e02"
+  },
+  {
+   "id": "9d057b918024",
+   "name": "滴答-01",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/滴答-01.ogg",
+   "bytes": 4497,
+   "sha256": "9d057b918024c787bbe6c00beed13a7ef72a3fa0c259add3cef36582792f4230"
+  },
+  {
+   "id": "869442f54214",
+   "name": "滴答-02",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/滴答-02.ogg",
+   "bytes": 4514,
+   "sha256": "869442f54214be902ec7437f79e400dc91c1bfd90d18a6dd2d5b7e41ffbf457b"
+  },
+  {
+   "id": "0253d5f7d8d2",
+   "name": "滴答-03",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/滴答-03.ogg",
+   "bytes": 5031,
+   "sha256": "0253d5f7d8d2afbbc370eac2a4539bb844239f0c98343e516d376b137c06d27c"
+  },
+  {
+   "id": "f2f44effce08",
+   "name": "激励音-01",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/激励音-01.ogg",
+   "bytes": 6019,
+   "sha256": "f2f44effce087e47683f0fea05a71002bd8dca78fb10bf93d9f0b38d49f9590e"
+  },
+  {
+   "id": "5a33494e622c",
+   "name": "激励音-02",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/激励音-02.ogg",
+   "bytes": 5910,
+   "sha256": "5a33494e622c15c4587e0a19447cf55c86283faac0e6c1238b550f43a30f16a3"
+  },
+  {
+   "id": "5e9f2b4a0b14",
+   "name": "激励音-03",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/激励音-03.ogg",
+   "bytes": 5590,
+   "sha256": "5e9f2b4a0b14e65a157d0bbcb28cf816926583afa96e753489c722ec3d810a78"
+  },
+  {
+   "id": "8afd1776651e",
+   "name": "激励音-04",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/激励音-04.ogg",
+   "bytes": 5948,
+   "sha256": "8afd1776651eb3155e1b588f26d6c9b5cc183e9c53297685763f51ac63e63673"
+  },
+  {
+   "id": "4dc9824b319e",
+   "name": "激励音-05",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/激励音-05.ogg",
+   "bytes": 6422,
+   "sha256": "4dc9824b319efd915bac82d8e2767e51d5f6503224d358fda6e2d445f2934bc8"
+  },
+  {
+   "id": "59175ac17cd4",
+   "name": "点击-01",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/点击-01.ogg",
+   "bytes": 4983,
+   "sha256": "59175ac17cd49a68dd736285738441287636112a84a6f7ce0d89921bda5a5360"
+  },
+  {
+   "id": "c394b46bc673",
+   "name": "点击-02",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/点击-02.ogg",
+   "bytes": 4656,
+   "sha256": "c394b46bc6737f7f7edfbfa3031ce621b7a43d498d456d6198364eee9cd3e306"
+  },
+  {
+   "id": "e3e7fc7ccd9c",
+   "name": "点击-03",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/点击-03.ogg",
+   "bytes": 4880,
+   "sha256": "e3e7fc7ccd9c5cfdf77bffa05aee10d4973812076c76dc889ba2b16ea434127f"
+  },
+  {
+   "id": "9c02bbfc872b",
+   "name": "点击-04",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/点击-04.ogg",
+   "bytes": 4558,
+   "sha256": "9c02bbfc872b50eb8750adf4b7c343120f19f5d2f04ab06a7a8948368a77b872"
+  },
+  {
+   "id": "52d41e0bb012",
+   "name": "点击-05",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/点击-05.ogg",
+   "bytes": 4532,
+   "sha256": "52d41e0bb012731bf2a391d53ffb52265ef21589c7701e66b391d5e36a65b293"
+  },
+  {
+   "id": "ccfb7fa0cccd",
+   "name": "点击-06",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/点击-06.ogg",
+   "bytes": 4876,
+   "sha256": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9"
+  },
+  {
+   "id": "adcd1f4adc35",
+   "name": "点击-07",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/点击-07.ogg",
+   "bytes": 4275,
+   "sha256": "adcd1f4adc35f1b41bc1b5bbefeff7aa44f2f3f0d96d3199b544140c7c1e761c"
+  },
+  {
+   "id": "2fa929138bc3",
+   "name": "点击-08",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/点击-08.ogg",
+   "bytes": 4371,
+   "sha256": "2fa929138bc3a0f432696588f66eac94b8f6d463905ec8808c6461ce4b054292"
+  },
+  {
+   "id": "09e2c1b643b7",
+   "name": "点击-09",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/点击-09.ogg",
+   "bytes": 4486,
+   "sha256": "09e2c1b643b71b9aff9932b4e02d78db116446b9a14b00a5b2a9b28d2668fd8e"
+  },
+  {
+   "id": "a3ee7ebb036b",
+   "name": "点击-10",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/点击-10.ogg",
+   "bytes": 4410,
+   "sha256": "a3ee7ebb036bc3cdc218ae52bb27548c4f49bcf07505274f8b61b1af8236acc2"
+  },
+  {
+   "id": "183eebee20eb",
+   "name": "玻璃-01",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/玻璃-01.ogg",
+   "bytes": 6103,
+   "sha256": "183eebee20eb0a532b0b85104d139cbf2673eb66d95c3cc733ac9ea98362e7e8"
+  },
+  {
+   "id": "08e972c73e53",
+   "name": "玻璃-02",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/玻璃-02.ogg",
+   "bytes": 4917,
+   "sha256": "08e972c73e53c91d6d310e107e80db60edce78ae47225889a028e628a6f3da49"
+  },
+  {
+   "id": "9a6f16e3c2ef",
+   "name": "玻璃-03",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/玻璃-03.ogg",
+   "bytes": 5732,
+   "sha256": "9a6f16e3c2eff6fe5d017a4755a28306b14555728831cd00d70308e8f9689566"
+  },
+  {
+   "id": "2379b58f953e",
+   "name": "玻璃-04",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/玻璃-04.ogg",
+   "bytes": 8323,
+   "sha256": "2379b58f953e3d86982aa8cddcae763022c6258e9820171bf905ce58b4e97766"
+  },
+  {
+   "id": "1f6c88008d0d",
+   "name": "玻璃-05",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/玻璃-05.ogg",
+   "bytes": 6206,
+   "sha256": "1f6c88008d0d9fe449197512811785e1d4638daf408a96a4a02756530e019172"
+  },
+  {
+   "id": "840500be4807",
+   "name": "玻璃-06",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/玻璃-06.ogg",
+   "bytes": 6956,
+   "sha256": "840500be48078f1210f1fd7a9ac4e5665ed9b6f4a2b8dce91a237152a65e94cc"
+  },
+  {
+   "id": "4e4bf11c671a",
+   "name": "电击-01",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/电击-01.ogg",
+   "bytes": 8126,
+   "sha256": "4e4bf11c671a4be0723022a7177f8e122329fa32a0c59555581f4193ed111585"
+  },
+  {
+   "id": "169cf3876647",
+   "name": "电击-02",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/电击-02.ogg",
+   "bytes": 9819,
+   "sha256": "169cf3876647bae0a28a7eb3fc5b5bd573ab9efae7b56b64a8700ff9bafb3494"
+  },
+  {
+   "id": "52da0ff5e219",
+   "name": "电击三音上升",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/电击三音上升.ogg",
+   "bytes": 9590,
+   "sha256": "52da0ff5e219179df4521b38276abde0ed6ba27e0cf030b0d1209b8857406eff"
+  },
+  {
+   "id": "272e60bc62a1",
+   "name": "电击三音下降",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/电击三音下降.ogg",
+   "bytes": 9936,
+   "sha256": "272e60bc62a1685f990fa50d163c3cb7f85073c1c3f89e3c3409e7ec938703c5"
+  },
+  {
+   "id": "7d5871b7b01f",
+   "name": "电击双音-01",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/电击双音-01.ogg",
+   "bytes": 9847,
+   "sha256": "7d5871b7b01f631bee006772cc4fb6ab6a1eb5c78d5be42edc722b57157c00f5"
+  },
+  {
+   "id": "9da93e8dade1",
+   "name": "电击双音-02",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/电击双音-02.ogg",
+   "bytes": 9016,
+   "sha256": "9da93e8dade111d1913cb9dc582925712afed9f69206a80ebf89510756909a06"
+  },
+  {
+   "id": "abb8f9e4eb20",
+   "name": "疑问-01",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/疑问-01.ogg",
+   "bytes": 11700,
+   "sha256": "abb8f9e4eb2071491b0b15f84ee302386b1847609310c1b000ae174639a6cc5a"
+  },
+  {
+   "id": "46056f10c70d",
+   "name": "疑问-02",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/疑问-02.ogg",
+   "bytes": 9455,
+   "sha256": "46056f10c70dda860e93bd27b66f4d33c0b7154eff28def06471b50028efa5b3"
+  },
+  {
+   "id": "00bafc564e29",
+   "name": "疑问-03",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/疑问-03.ogg",
+   "bytes": 8233,
+   "sha256": "00bafc564e29c12e99da584864a750260e7110378251d63d3aa5b3d727836efe"
+  },
+  {
+   "id": "585ecb58b529",
+   "name": "疑问-04",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/疑问-04.ogg",
+   "bytes": 9821,
+   "sha256": "585ecb58b529dc49b5c5ce5ba93427bf73b7052bae55e49c43ba8f169c93ac99"
+  },
+  {
+   "id": "063564703b60",
+   "name": "确认-01",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/确认-01.ogg",
+   "bytes": 8968,
+   "sha256": "063564703b6094d70718a3e787a55cc9141611e4ecd6b6637f8828f79b4a8c3a"
+  },
+  {
+   "id": "33b17a9a9a23",
+   "name": "确认-02",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/确认-02.ogg",
+   "bytes": 14169,
+   "sha256": "33b17a9a9a2397c62b285c52c33a907fdffb476909c99e42dde603f6a7a8b12c"
+  },
+  {
+   "id": "3091bf0be049",
+   "name": "确认-03",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/确认-03.ogg",
+   "bytes": 9535,
+   "sha256": "3091bf0be0497f825769ee0733ca7bdc3bcd59bd6c6e8f2ba8f93d580ff38022"
+  },
+  {
+   "id": "568967a3d9f8",
+   "name": "确认-04",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/确认-04.ogg",
+   "bytes": 12391,
+   "sha256": "568967a3d9f8a8f6af54ea01729c4882284308f2a27d78c07ffd7ee0d6951661"
+  },
+  {
+   "id": "692ee3a6f182",
+   "name": "落下-01",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/落下-01.ogg",
+   "bytes": 5859,
+   "sha256": "692ee3a6f1821402ca649ff735bee9591dc4846c8098fc7d6a90fd15fa57c1af"
+  },
+  {
+   "id": "4ac4d1cef7e9",
+   "name": "落下-02",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/落下-02.ogg",
+   "bytes": 6411,
+   "sha256": "4ac4d1cef7e936965cbf795852ca2020300b9e2ba7daa59f2bf4f1f7bf416218"
+  },
+  {
+   "id": "43d086d50f90",
+   "name": "落下-03",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/落下-03.ogg",
+   "bytes": 6288,
+   "sha256": "43d086d50f90493a98cd2e09aa6dbf150d164f1578e1ec768d21cb185571ad87"
+  },
+  {
+   "id": "10738707f930",
+   "name": "落下-04",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/落下-04.ogg",
+   "bytes": 7230,
+   "sha256": "10738707f9300f9b963ceba46d5da2ed4a221faf7d39484a643c2d3bc151c5f2"
+  },
+  {
+   "id": "07db973f79f6",
+   "name": "返回-01",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/返回-01.ogg",
+   "bytes": 6997,
+   "sha256": "07db973f79f6ae0f2edc34561e7592e24d0577455919fb602cb8ecc0da991dcf"
+  },
+  {
+   "id": "61581c58194e",
+   "name": "返回-02",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/返回-02.ogg",
+   "bytes": 7029,
+   "sha256": "61581c58194e3f19f531072edabbc344204c7e0a2887b8ededce4357bcf09195"
+  },
+  {
+   "id": "ff5e87de1230",
+   "name": "返回-03",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/返回-03.ogg",
+   "bytes": 7208,
+   "sha256": "ff5e87de1230b1a5f1fa83e5a4ba9d7eb1c07154267ac34b510a17d4caa03cef"
+  },
+  {
+   "id": "c22e3c49f42c",
+   "name": "返回-04",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/返回-04.ogg",
+   "bytes": 6923,
+   "sha256": "c22e3c49f42c2a5ba6748e91283efe124f32822469c1258c3e5d7b3d7ab9361c"
+  },
+  {
+   "id": "aec0c31ea934",
+   "name": "选择-01",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/选择-01.ogg",
+   "bytes": 5468,
+   "sha256": "aec0c31ea934a35936ae0d2ab8fac8123c93aa5647f935853a58dbaf90278b7a"
+  },
+  {
+   "id": "4cc6ac5341b9",
+   "name": "选择-02",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/选择-02.ogg",
+   "bytes": 5463,
+   "sha256": "4cc6ac5341b9b2c86fef80c347de028e9ab9f2e037586ac7d9fa59a403a1c012"
+  },
+  {
+   "id": "9a612fd2f513",
+   "name": "选择-03",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/选择-03.ogg",
+   "bytes": 6901,
+   "sha256": "9a612fd2f513d52a296906b41071c990f75defe56be3bee60d2d4e2423b51b8b"
+  },
+  {
+   "id": "eb6cb435f3f2",
+   "name": "选择-04",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/选择-04.ogg",
+   "bytes": 6909,
+   "sha256": "eb6cb435f3f2ab14f85f46a2bdd9073ec511d0f1f8d8c890c6636045703a5fd4"
+  },
+  {
+   "id": "ad09146e4ea3",
+   "name": "选择-05",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/选择-05.ogg",
+   "bytes": 6767,
+   "sha256": "ad09146e4ea33b931b2f5dfb4051a4f1fe4a36f1a48c42c5e9269c292ae21214"
+  },
+  {
+   "id": "b44550fa8d32",
+   "name": "选择-06",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/选择-06.ogg",
+   "bytes": 8101,
+   "sha256": "b44550fa8d3276c072ce7c3c1315d949f7a28a95bc22b3618ad4eea62eac8abe"
+  },
+  {
+   "id": "cd4390dd2b24",
+   "name": "选择-07",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/选择-07.ogg",
+   "bytes": 6580,
+   "sha256": "cd4390dd2b24f09016a5fa1be63334fa0f1859811f4cf29c02e8e2750f6a2cd0"
+  },
+  {
+   "id": "f703b6b1c62d",
+   "name": "选择-08",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/选择-08.ogg",
+   "bytes": 6339,
+   "sha256": "f703b6b1c62dae1c246a46d5c2442802588f68be2df4d17e0d65cf7e0dbfc826"
+  },
+  {
+   "id": "46e67425d163",
+   "name": "错误-01",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/错误-01.ogg",
+   "bytes": 7373,
+   "sha256": "46e67425d16339772e8d328fb36a49426c9467418686e11beeb71ff84b0f6433"
+  },
+  {
+   "id": "76810ec365f4",
+   "name": "错误-02",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/错误-02.ogg",
+   "bytes": 7369,
+   "sha256": "76810ec365f41078fd0507101da5bb7b8730fe011dde43908329fdabd8575e79"
+  },
+  {
+   "id": "885b28175c7b",
+   "name": "错误-03",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/错误-03.ogg",
+   "bytes": 12256,
+   "sha256": "885b28175c7b511118bcffab95675b48bbac9005cf6514656ebdad979276b3ab"
+  },
+  {
+   "id": "0b574cea597d",
+   "name": "错误-04",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/错误-04.ogg",
+   "bytes": 6393,
+   "sha256": "0b574cea597d96507e782ae9764f88482ce49f46e931e57054bf7150047f2d69"
+  },
+  {
+   "id": "3f75b11df5b0",
+   "name": "错误-05",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/错误-05.ogg",
+   "bytes": 7266,
+   "sha256": "3f75b11df5b06d68d2c25fbf0e9c9d9e7dd9250562a4007ee34856b8a309a2ae"
+  },
+  {
+   "id": "a97513d7fd2b",
+   "name": "错误-06",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/错误-06.ogg",
+   "bytes": 8288,
+   "sha256": "a97513d7fd2b12b1210c423be943b4c1ab0e899b11db95855e9b74836e646ae0"
+  },
+  {
+   "id": "f1ee4c1ac8bf",
+   "name": "错误-07",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/错误-07.ogg",
+   "bytes": 10225,
+   "sha256": "f1ee4c1ac8bfe1a82eacb54b26f49e8974bab93bcf10c01800bc10dbf730f559"
+  },
+  {
+   "id": "eba17ecb2a42",
+   "name": "错误-08",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/错误-08.ogg",
+   "bytes": 9215,
+   "sha256": "eba17ecb2a426bfd4a8a6acff5f8a86202b6424a77af0fd842e37809a1ab6d81"
+  },
+  {
+   "id": "d21d0f0b7824",
+   "name": "闷响",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/闷响.ogg",
+   "bytes": 4848,
+   "sha256": "d21d0f0b782445db579d11e2506b24cd1ac9d664ee33aeaf807761aa7b6fd710"
+  },
+  {
+   "id": "cbc1c3c7ccf5",
+   "name": "高频上升",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/高频上升.ogg",
+   "bytes": 6135,
+   "sha256": "cbc1c3c7ccf5d7903818144a4c3f5b2ed2385095792f29d8d7c76360ba4fa559"
+  },
+  {
+   "id": "cdbea353b2e4",
+   "name": "高频下降",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/高频下降.ogg",
+   "bytes": 5803,
+   "sha256": "cdbea353b2e435b4f869c7b045af81079c5d5eb81cfbbc805013ccc3a7a0f36a"
+  },
+  {
+   "id": "23cb78cea76d",
+   "name": "鼠标松开",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/鼠标松开.ogg",
+   "bytes": 4775,
+   "sha256": "23cb78cea76d8f1bb1266af228101a09b5d62063f4ac87ead15b1d395c6181f0"
+  },
+  {
+   "id": "ece1210c62cc",
+   "name": "鼠标点击",
+   "category": "界面提示",
+   "asset": "catalog/sound/界面提示/鼠标点击.ogg",
+   "bytes": 4686,
+   "sha256": "ece1210c62ccae6c9ea4f4c59466d9d453d6b357c7d4b1a6c31196e5e6fea1bf"
+  },
+  {
+   "id": "3cb48d86dab6",
+   "name": "低频爆炸-01",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/低频爆炸-01.ogg",
+   "bytes": 14317,
+   "sha256": "3cb48d86dab63140cfb9aaeea4d4a6846abaca5831d157d8adbec0490da26343"
+  },
+  {
+   "id": "cdda50600a49",
+   "name": "低频爆炸-02",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/低频爆炸-02.ogg",
+   "bytes": 9408,
+   "sha256": "cdda50600a4928f2f1b8371224d53c171ac799c1cf2c30b11999508985250b3b"
+  },
+  {
+   "id": "2a203a007d24",
+   "name": "复古激光-01",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/复古激光-01.ogg",
+   "bytes": 12588,
+   "sha256": "2a203a007d24cc7e607eb8bec1d86bedba7f551911217ce2c4c1f31393aed32c"
+  },
+  {
+   "id": "a0a99efaa755",
+   "name": "复古激光-02",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/复古激光-02.ogg",
+   "bytes": 12732,
+   "sha256": "a0a99efaa755594982d5dfebf3d9cecaed5249bdf1f0de29cf26ca9ea24c191a"
+  },
+  {
+   "id": "df6112dc4eba",
+   "name": "复古激光-03",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/复古激光-03.ogg",
+   "bytes": 13130,
+   "sha256": "df6112dc4eba5444bc28a1c8b80f6ce942bb2696beb466ac8e736b2ebf3e15b9"
+  },
+  {
+   "id": "4442b847419f",
+   "name": "复古激光-04",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/复古激光-04.ogg",
+   "bytes": 14271,
+   "sha256": "4442b847419f5f203ef8ba16f19957124884da176c843d68d48a22e9cd022796"
+  },
+  {
+   "id": "e42c226741e7",
+   "name": "复古激光-05",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/复古激光-05.ogg",
+   "bytes": 12701,
+   "sha256": "e42c226741e73fa6f3a501835dcca8c6d51105ee039f5d0ee29e0a3e5450a635"
+  },
+  {
+   "id": "c06e84fb6734",
+   "name": "太空引擎-01",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/太空引擎-01.ogg",
+   "bytes": 109059,
+   "sha256": "c06e84fb6734ddd0ce7242351e0952d560b3b3e47430172e8944f761d7bb1fc8"
+  },
+  {
+   "id": "ee53af299758",
+   "name": "太空引擎-02",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/太空引擎-02.ogg",
+   "bytes": 121385,
+   "sha256": "ee53af299758b664c086d9ca99efecb41168596ea9fb1c5c24ac4389f94aea6b"
+  },
+  {
+   "id": "5a1b1cc6d335",
+   "name": "太空引擎-03",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/太空引擎-03.ogg",
+   "bytes": 111072,
+   "sha256": "5a1b1cc6d335944dd9ef94578b6bad939195d3020f61780c19425d2f6b3583db"
+  },
+  {
+   "id": "e100065a0c2d",
+   "name": "太空引擎-04",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/太空引擎-04.ogg",
+   "bytes": 67503,
+   "sha256": "e100065a0c2ddc2c4aa301fe5b002e251fb31a07bad674a51183964a6b6a0e6a"
+  },
+  {
+   "id": "d7deee8d7217",
+   "name": "太空引擎-低-01",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/太空引擎-低-01.ogg",
+   "bytes": 99760,
+   "sha256": "d7deee8d7217ce63aab802ad7365a59cacfd243392dc1bd03b0a9d454aa494df"
+  },
+  {
+   "id": "307dfd8fbfe7",
+   "name": "太空引擎-低-02",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/太空引擎-低-02.ogg",
+   "bytes": 99120,
+   "sha256": "307dfd8fbfe7e6f2d59dec4de445cf02bd4fff86005803096b8c95e333836a70"
+  },
+  {
+   "id": "3b1adf8645a4",
+   "name": "太空引擎-低-03",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/太空引擎-低-03.ogg",
+   "bytes": 72688,
+   "sha256": "3b1adf8645a40c35fcad25eee224c82c9836dc443102a9af5586eb22cbedabcc"
+  },
+  {
+   "id": "e8f7ce4dbc20",
+   "name": "太空引擎-低-04",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/太空引擎-低-04.ogg",
+   "bytes": 85760,
+   "sha256": "e8f7ce4dbc20b5aeead35b94f1c8927b0baa416edaa5b39f1699703031111488"
+  },
+  {
+   "id": "c489079d9e8d",
+   "name": "太空引擎-低-05",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/太空引擎-低-05.ogg",
+   "bytes": 100444,
+   "sha256": "c489079d9e8d577ceae4b1ea71fbe282ea1bce8b873dfa9166f9c962f7df81d3"
+  },
+  {
+   "id": "885aeda16116",
+   "name": "太空引擎-大-01",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/太空引擎-大-01.ogg",
+   "bytes": 189900,
+   "sha256": "885aeda16116b715be5e8fd03d0d77959761015e1ca5823fd3b53d4fd965107f"
+  },
+  {
+   "id": "fcf4aec5587a",
+   "name": "太空引擎-大-02",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/太空引擎-大-02.ogg",
+   "bytes": 212818,
+   "sha256": "fcf4aec5587aa29cdb82fd24801ebd37accd57d61eb67683de8c48cb73ba899e"
+  },
+  {
+   "id": "dc1a5c00a93d",
+   "name": "太空引擎-大-03",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/太空引擎-大-03.ogg",
+   "bytes": 214424,
+   "sha256": "dc1a5c00a93d24bd5fd1d3cfca70483054e7c025b40d255980309544428084de"
+  },
+  {
+   "id": "c1e6542f9ad0",
+   "name": "太空引擎-大-04",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/太空引擎-大-04.ogg",
+   "bytes": 214580,
+   "sha256": "c1e6542f9ad0839083072d9b2d4d77208b9ceb60e5f3fd9873047de7f0c57a83"
+  },
+  {
+   "id": "1021ea050c66",
+   "name": "太空引擎-大-05",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/太空引擎-大-05.ogg",
+   "bytes": 210809,
+   "sha256": "1021ea050c664d021e4e847d92148fa6781bcf1fe573d94e91b6b18aea1c16ee"
+  },
+  {
+   "id": "2bec8ff75d81",
+   "name": "太空引擎-小-01",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/太空引擎-小-01.ogg",
+   "bytes": 116880,
+   "sha256": "2bec8ff75d81f0c37a6b78bd63beea6c70375e49ee30b0bbe7f38d654d576831"
+  },
+  {
+   "id": "a87d5d8b2233",
+   "name": "太空引擎-小-02",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/太空引擎-小-02.ogg",
+   "bytes": 133181,
+   "sha256": "a87d5d8b2233f7bd803df78927b52c27be251e8d1354c6cc9ea00ce26215e3da"
+  },
+  {
+   "id": "3d7da67ca2d2",
+   "name": "太空引擎-小-03",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/太空引擎-小-03.ogg",
+   "bytes": 120467,
+   "sha256": "3d7da67ca2d24ca2abd1e257556d74ff28cf152402968c2035d6f1ea92517f25"
+  },
+  {
+   "id": "78f6c1f0a46e",
+   "name": "太空引擎-小-04",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/太空引擎-小-04.ogg",
+   "bytes": 129935,
+   "sha256": "78f6c1f0a46e3693f56ed6922bd23e5af9a4093aac9b653c1ce9ee7b33081c29"
+  },
+  {
+   "id": "009ef3beadec",
+   "name": "太空引擎-小-05",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/太空引擎-小-05.ogg",
+   "bytes": 130520,
+   "sha256": "009ef3beadec605ab0e60cd64c73b6ca42590058e8491e72b4bc813ba0e3ab57"
+  },
+  {
+   "id": "8f702781627c",
+   "name": "太空碎片-01",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/太空碎片-01.ogg",
+   "bytes": 12132,
+   "sha256": "8f702781627c95cf9f91724dab3bcdb46bb87cc0ccf2a350748798dba6bc82aa"
+  },
+  {
+   "id": "1b3a14886d25",
+   "name": "太空碎片-02",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/太空碎片-02.ogg",
+   "bytes": 12640,
+   "sha256": "1b3a14886d25a471273eec5d55ff3a7e7c7c6df4e82f3659046dafed982a76d4"
+  },
+  {
+   "id": "03fd29fd857c",
+   "name": "太空碎片-03",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/太空碎片-03.ogg",
+   "bytes": 12413,
+   "sha256": "03fd29fd857c67b4401e7ffbc321568229844a10051ae455af497b2335f37d6c"
+  },
+  {
+   "id": "d0c659b2c810",
+   "name": "太空碎片-04",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/太空碎片-04.ogg",
+   "bytes": 12685,
+   "sha256": "d0c659b2c8108a7bccfeac94dbac6b770f89e4b71c0b4c6c3024941287094f34"
+  },
+  {
+   "id": "7b74e7c5c9df",
+   "name": "太空碎片-05",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/太空碎片-05.ogg",
+   "bytes": 11729,
+   "sha256": "7b74e7c5c9df8023bd6bdc595045ef96bd3e606da5457cfbbb6ff9d4dd32a005"
+  },
+  {
+   "id": "0fdc474d93f2",
+   "name": "推进器点火-01",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/推进器点火-01.ogg",
+   "bytes": 201216,
+   "sha256": "0fdc474d93f209debf1fc4ea77765a669dcb7676db31b4d8a0a509685bccf374"
+  },
+  {
+   "id": "924636edc923",
+   "name": "推进器点火-02",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/推进器点火-02.ogg",
+   "bytes": 204218,
+   "sha256": "924636edc923fe4aab5829b69dc5dc1c5d659dec5739865434dabee752a3bb79"
+  },
+  {
+   "id": "5f7731c30196",
+   "name": "推进器点火-03",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/推进器点火-03.ogg",
+   "bytes": 205657,
+   "sha256": "5f7731c30196d73777d62eec7cb36a28bf63852e70244057b7625b888e71a3a8"
+  },
+  {
+   "id": "04f558ca5abf",
+   "name": "推进器点火-04",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/推进器点火-04.ogg",
+   "bytes": 196273,
+   "sha256": "04f558ca5abf30788e49ed4370289dfd7e38c7f054d2ea35c2a013210374f1e5"
+  },
+  {
+   "id": "5297afd01c3e",
+   "name": "推进器点火-05",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/推进器点火-05.ogg",
+   "bytes": 209339,
+   "sha256": "5297afd01c3e91a13d08ec1f673d89997bd17012fa8645a20c94fba240f0f1b2"
+  },
+  {
+   "id": "0bf468769b48",
+   "name": "激光-01",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/激光-01.ogg",
+   "bytes": 9315,
+   "sha256": "0bf468769b48a834dc1c6e38e457f2c71159b010225a9aedf84316795e8cc3e5"
+  },
+  {
+   "id": "50470d64f939",
+   "name": "激光-02",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/激光-02.ogg",
+   "bytes": 8524,
+   "sha256": "50470d64f9397855e5d9a334484da9c5232b3e0524c52f088b8a73822bd89f45"
+  },
+  {
+   "id": "caede23d2b65",
+   "name": "激光-03",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/激光-03.ogg",
+   "bytes": 8302,
+   "sha256": "caede23d2b65299acdc4e9cab16d06c247d69c7ca1c74caa5e9da21cbdbc1400"
+  },
+  {
+   "id": "13f34561740a",
+   "name": "激光-04",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/激光-04.ogg",
+   "bytes": 9208,
+   "sha256": "13f34561740aadbd3438b971dfe248cf56ea09d333eb7a0278561e09e27c3557"
+  },
+  {
+   "id": "8d7b30b35112",
+   "name": "激光-05",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/激光-05.ogg",
+   "bytes": 8484,
+   "sha256": "8d7b30b35112bedf4dd6f03796a5f33af85414b02947187e4063819fd80cf3e2"
+  },
+  {
+   "id": "cec018b67fdd",
+   "name": "激光-06",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/激光-06.ogg",
+   "bytes": 8928,
+   "sha256": "cec018b67fdd9a857e692be0596cec070617346853e5341c3e2df3aae950473d"
+  },
+  {
+   "id": "ec67a33a99dc",
+   "name": "激光-07",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/激光-07.ogg",
+   "bytes": 8848,
+   "sha256": "ec67a33a99dce15b93d74ee4d32c903150dcd04b822853f417eafd526ca041fd"
+  },
+  {
+   "id": "c87572c683af",
+   "name": "激光-08",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/激光-08.ogg",
+   "bytes": 9383,
+   "sha256": "c87572c683af43f2c0050138a0d72ca049d7cae0ad0a6ae27ba3bd7ddf29bcd6"
+  },
+  {
+   "id": "ae77fe3e3f34",
+   "name": "激光-09",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/激光-09.ogg",
+   "bytes": 9331,
+   "sha256": "ae77fe3e3f3488e64b83f0526640af512e5ef452d88e79b4b97404803a047e9f"
+  },
+  {
+   "id": "a56d95794cd7",
+   "name": "激光-大-01",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/激光-大-01.ogg",
+   "bytes": 25566,
+   "sha256": "a56d95794cd732d6c2d66ce488c14cf557fe526c282897c9a77675c2bd9b77e6"
+  },
+  {
+   "id": "e678aca63149",
+   "name": "激光-大-02",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/激光-大-02.ogg",
+   "bytes": 26220,
+   "sha256": "e678aca631495b7dfef4ac625f0349875ccac81a60f538d530e072241af3e4bd"
+  },
+  {
+   "id": "e5e0b6ccc4d5",
+   "name": "激光-大-03",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/激光-大-03.ogg",
+   "bytes": 27440,
+   "sha256": "e5e0b6ccc4d5720c8174a3e5b7cc6f9be3057352a89cbb2e99a00efc6fe5cc11"
+  },
+  {
+   "id": "3c7b3c9d856e",
+   "name": "激光-大-04",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/激光-大-04.ogg",
+   "bytes": 26104,
+   "sha256": "3c7b3c9d856ee31fa1b92d29322f6ee472446627381595baeaba2af35c07135f"
+  },
+  {
+   "id": "86c749483b40",
+   "name": "激光-大-05",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/激光-大-05.ogg",
+   "bytes": 26283,
+   "sha256": "86c749483b40e1bba9bfea6a04e884d479e5481e52efb6f113341141de516b3b"
+  },
+  {
+   "id": "72b589eadd41",
+   "name": "激光-小-01",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/激光-小-01.ogg",
+   "bytes": 7286,
+   "sha256": "72b589eadd41781257ac859e4f4d030222e623390e4a1a83f6d05329a6e026f1"
+  },
+  {
+   "id": "ab87913aba97",
+   "name": "激光-小-02",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/激光-小-02.ogg",
+   "bytes": 7448,
+   "sha256": "ab87913aba9790a0c5fa173d086267ba521ad522fcad2252271db49988313cf5"
+  },
+  {
+   "id": "e70139466c3e",
+   "name": "激光-小-03",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/激光-小-03.ogg",
+   "bytes": 8973,
+   "sha256": "e70139466c3e801358c9041ee17db7ff82c0e9a9cdf44647ad0ea6b9f8458f63"
+  },
+  {
+   "id": "cfa4391ca280",
+   "name": "激光-小-04",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/激光-小-04.ogg",
+   "bytes": 8179,
+   "sha256": "cfa4391ca280933f567ce81c646b16f7cb2a090866eae674159a20f07641833c"
+  },
+  {
+   "id": "a464e34436f3",
+   "name": "激光-小-05",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/激光-小-05.ogg",
+   "bytes": 8632,
+   "sha256": "a464e34436f3c2a09f0e3a03dc0658a9036148062bbf293722007df4cfd8ff08"
+  },
+  {
+   "id": "4b597d658d0a",
+   "name": "爆裂-01",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/爆裂-01.ogg",
+   "bytes": 28274,
+   "sha256": "4b597d658d0ae101f0a030fbeea5fc3a4292ab85f017470a8254a8e7959cbd69"
+  },
+  {
+   "id": "fdd04d6f0032",
+   "name": "爆裂-02",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/爆裂-02.ogg",
+   "bytes": 47916,
+   "sha256": "fdd04d6f0032d4d57c134ad37f3587d2d00e58c9572715275bd8cf4f43593576"
+  },
+  {
+   "id": "be2b8ddc62e4",
+   "name": "爆裂-03",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/爆裂-03.ogg",
+   "bytes": 47907,
+   "sha256": "be2b8ddc62e4a24c91e2e77793de98549ce216faf2f323a917e7d6f34321ff97"
+  },
+  {
+   "id": "8c7197bb3a1c",
+   "name": "爆裂-04",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/爆裂-04.ogg",
+   "bytes": 54824,
+   "sha256": "8c7197bb3a1c504690319c3abe0e62a5423ee246dd70caab57963d0b7aa8144f"
+  },
+  {
+   "id": "9c3a1c73cadf",
+   "name": "爆裂-05",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/爆裂-05.ogg",
+   "bytes": 79250,
+   "sha256": "9c3a1c73cadf0de5d5a578b31a264f20b1ac7cb6ec9bbd34a203f58402ea5390"
+  },
+  {
+   "id": "8ab85f9fa85e",
+   "name": "环形引擎-01",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/环形引擎-01.ogg",
+   "bytes": 177470,
+   "sha256": "8ab85f9fa85e9e692287f98acb36b9ac3ba15313b007c039055e286b736f4e3a"
+  },
+  {
+   "id": "e1df3a942842",
+   "name": "环形引擎-02",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/环形引擎-02.ogg",
+   "bytes": 199100,
+   "sha256": "e1df3a942842a24f7c4056db3177e8008edd73d4f3985fd95f55362bc85058bc"
+  },
+  {
+   "id": "5f364bd42269",
+   "name": "环形引擎-03",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/环形引擎-03.ogg",
+   "bytes": 188542,
+   "sha256": "5f364bd42269e111df1d421fa2b45f0b2f0cc99a873ceae2d55b34898ad0d779"
+  },
+  {
+   "id": "f592ec530438",
+   "name": "环形引擎-04",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/环形引擎-04.ogg",
+   "bytes": 184193,
+   "sha256": "f592ec53043887cf5aeec60d545372da3b4459fba3f634265ee9d5251a4edf4e"
+  },
+  {
+   "id": "ce286b2d637b",
+   "name": "环形引擎-05",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/环形引擎-05.ogg",
+   "bytes": 180870,
+   "sha256": "ce286b2d637b0d71c230f0f12bc95c1d2a8cf0419aa13e66fcdde1f9096acae7"
+  },
+  {
+   "id": "4423d459fc15",
+   "name": "相位上升-01",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/相位上升-01.ogg",
+   "bytes": 7390,
+   "sha256": "4423d459fc15fdd8593a4584d71e272ec2e5f8bdc11b759db623fc613ffd957c"
+  },
+  {
+   "id": "8f158744623b",
+   "name": "相位上升-02",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/相位上升-02.ogg",
+   "bytes": 6895,
+   "sha256": "8f158744623b8d7a6d68aec5ba0716b8edd76a7461646071120c81f81dc54792"
+  },
+  {
+   "id": "d6edcbde2c71",
+   "name": "相位上升-03",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/相位上升-03.ogg",
+   "bytes": 7222,
+   "sha256": "d6edcbde2c7190e275ef3eba08a8886129153a361cd0e16dc0fb58206deb5e53"
+  },
+  {
+   "id": "a64a69368af9",
+   "name": "相位上升-04",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/相位上升-04.ogg",
+   "bytes": 6332,
+   "sha256": "a64a69368af9d85dfce8dd38432fd6c9935a7766621782193102c9cb276571fc"
+  },
+  {
+   "id": "704433167121",
+   "name": "相位上升-05",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/相位上升-05.ogg",
+   "bytes": 6289,
+   "sha256": "704433167121712c456fa7f06af96c975a28f9a022d91feb68196bb073704ea0"
+  },
+  {
+   "id": "39616fbeb3cf",
+   "name": "相位上升-06",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/相位上升-06.ogg",
+   "bytes": 6349,
+   "sha256": "39616fbeb3cf28288873502e99acfc590705d54bf7f58ef3f1a23cec72dd22db"
+  },
+  {
+   "id": "47ff0828ef14",
+   "name": "相位上升-07",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/相位上升-07.ogg",
+   "bytes": 6410,
+   "sha256": "47ff0828ef14d4944689e771a50bc4e991a88067bea1ba46a06c6aeb1e03c2a3"
+  },
+  {
+   "id": "d2d046cd0247",
+   "name": "相位下降-01",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/相位下降-01.ogg",
+   "bytes": 7113,
+   "sha256": "d2d046cd0247045f8819905fc9719a7237ccbd590b3128ce58a61a81f50d208b"
+  },
+  {
+   "id": "0eaadbbc5c25",
+   "name": "相位下降-02",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/相位下降-02.ogg",
+   "bytes": 6093,
+   "sha256": "0eaadbbc5c259cc89a1dfbb0c99b61ca07e08710d035cc9bfc805b68cb0bdc9e"
+  },
+  {
+   "id": "19fd2f5bb844",
+   "name": "相位下降-03",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/相位下降-03.ogg",
+   "bytes": 7329,
+   "sha256": "19fd2f5bb8448e022381f1a72c36117d4adcb521ebeb697e888bfaf7945cfa56"
+  },
+  {
+   "id": "c60069ed7108",
+   "name": "相位跳跃-01",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/相位跳跃-01.ogg",
+   "bytes": 6733,
+   "sha256": "c60069ed7108678dd6a1306404d168a93cc2575cda37b06add9dd6c4d46352a3"
+  },
+  {
+   "id": "5d85717cfca2",
+   "name": "相位跳跃-02",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/相位跳跃-02.ogg",
+   "bytes": 6342,
+   "sha256": "5d85717cfca231f7da7887cef5f44b2131bbe3308eb0c1fee0b4f9e61d59b571"
+  },
+  {
+   "id": "69e25a1b7b07",
+   "name": "相位跳跃-03",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/相位跳跃-03.ogg",
+   "bytes": 6854,
+   "sha256": "69e25a1b7b0781f57af84eb4424973ec406d34bc48eed8b6964787b2d74093a9"
+  },
+  {
+   "id": "90e1c90b9da3",
+   "name": "相位跳跃-04",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/相位跳跃-04.ogg",
+   "bytes": 7117,
+   "sha256": "90e1c90b9da3d0be66b54f4daa926f0fde79eba867dec7e9d1eef10524756e19"
+  },
+  {
+   "id": "322d62ab7da9",
+   "name": "相位跳跃-05",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/相位跳跃-05.ogg",
+   "bytes": 6770,
+   "sha256": "322d62ab7da973880d86c5ad217a2da85916ed95aa6c8d29991de392fd0f7522"
+  },
+  {
+   "id": "8c361b624b56",
+   "name": "能量升级-01",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/能量升级-01.ogg",
+   "bytes": 9011,
+   "sha256": "8c361b624b560c0bc30ea3063b71212bc30caebf425c9df2481c13b25561485c"
+  },
+  {
+   "id": "e4d2c7707655",
+   "name": "能量升级-02",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/能量升级-02.ogg",
+   "bytes": 6568,
+   "sha256": "e4d2c7707655361678ccd358048b7956753e4f333e99545b4ae25e07a9b2ef9b"
+  },
+  {
+   "id": "d673bfcd3aee",
+   "name": "能量升级-03",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/能量升级-03.ogg",
+   "bytes": 6495,
+   "sha256": "d673bfcd3aee32202908708fdadb3ad3033f65162c6dbae4615e181e19eee0d3"
+  },
+  {
+   "id": "a9387a2cb0b1",
+   "name": "能量升级-04",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/能量升级-04.ogg",
+   "bytes": 7278,
+   "sha256": "a9387a2cb0b13b8c794579e61ae1fb7e666e22d46a36aec6c77471635096f2fc"
+  },
+  {
+   "id": "83786b43d828",
+   "name": "能量升级-05",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/能量升级-05.ogg",
+   "bytes": 5577,
+   "sha256": "83786b43d828a399e14ac20604b63a60ca05385977f5477d00304c2adc696204"
+  },
+  {
+   "id": "59e7591f7a06",
+   "name": "能量升级-06",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/能量升级-06.ogg",
+   "bytes": 9043,
+   "sha256": "59e7591f7a068882767bc1fd61edabf479b78787466d3a70bc49dfa0533777d2"
+  },
+  {
+   "id": "df6992456056",
+   "name": "能量升级-07",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/能量升级-07.ogg",
+   "bytes": 6288,
+   "sha256": "df6992456056af760815460b66d2ca1c3a07c200cca26325db5820b90104d177"
+  },
+  {
+   "id": "528e7245a1b6",
+   "name": "能量升级-08",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/能量升级-08.ogg",
+   "bytes": 5652,
+   "sha256": "528e7245a1b61c6fd94bcb8df1d747e6e9b76dce58a36e44be992cf9e09884f8"
+  },
+  {
+   "id": "d1007bc67852",
+   "name": "能量升级-09",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/能量升级-09.ogg",
+   "bytes": 5607,
+   "sha256": "d1007bc67852cc767fad077a6b7ee016c0eb3d52a2032f1496726d7ab590e22d"
+  },
+  {
+   "id": "9048d651b51f",
+   "name": "能量升级-10",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/能量升级-10.ogg",
+   "bytes": 5868,
+   "sha256": "9048d651b51f528099c384566b0d4c6c597bee8b56c48f3adab7a901feba0fa5"
+  },
+  {
+   "id": "2a2adebaacbf",
+   "name": "能量升级-11",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/能量升级-11.ogg",
+   "bytes": 6363,
+   "sha256": "2a2adebaacbf07cc89c194e5d088c8e01cad8557800559d6cb5b6106b6739508"
+  },
+  {
+   "id": "7dfa3198ab95",
+   "name": "能量升级-12",
+   "category": "转场呼啸",
+   "asset": "catalog/sound/转场呼啸/能量升级-12.ogg",
+   "bytes": 6101,
+   "sha256": "7dfa3198ab951f09bee096bcd08db6faafcdb57a6bf416c91e1fa9a8321076e5"
+  },
+  {
+   "id": "1010c9b566d6",
+   "name": "八位机小曲-01",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/八位机小曲-01.ogg",
+   "bytes": 39948,
+   "sha256": "1010c9b566d6c090ff03a4aaaf7439e26eb4cc4f20373800d0b7e6a9057b795d"
+  },
+  {
+   "id": "dac403c193e8",
+   "name": "八位机小曲-02",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/八位机小曲-02.ogg",
+   "bytes": 11758,
+   "sha256": "dac403c193e8b6277375c25182ba75bb6868e0e453f0ac2de368d079016e0476"
+  },
+  {
+   "id": "2c0b9dcc14bd",
+   "name": "八位机小曲-03",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/八位机小曲-03.ogg",
+   "bytes": 11743,
+   "sha256": "2c0b9dcc14bdae6d66ecb40d0351e61b4b2fc570e7b13821974e2057f07c93e7"
+  },
+  {
+   "id": "64b146c4b737",
+   "name": "八位机小曲-04",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/八位机小曲-04.ogg",
+   "bytes": 16573,
+   "sha256": "64b146c4b737d4a74d60316554bdb667cfbe20681a71722948c5f70f83af7d92"
+  },
+  {
+   "id": "f396b3bb91cf",
+   "name": "八位机小曲-05",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/八位机小曲-05.ogg",
+   "bytes": 16796,
+   "sha256": "f396b3bb91cf939b51b64c734db01187d70a59cf74dd83cb9d6746e00552d50e"
+  },
+  {
+   "id": "f488e856ca7e",
+   "name": "八位机小曲-06",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/八位机小曲-06.ogg",
+   "bytes": 21439,
+   "sha256": "f488e856ca7e01df286c7e3edc853bfa7bfde91e1d39754f611bda2e844ef37d"
+  },
+  {
+   "id": "7b54cb3d789b",
+   "name": "八位机小曲-07",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/八位机小曲-07.ogg",
+   "bytes": 19138,
+   "sha256": "7b54cb3d789b6f8451ca1a81649ec5d43a4ef87c8be81e6811980dca3d3302d8"
+  },
+  {
+   "id": "eac9e04c7ccd",
+   "name": "八位机小曲-08",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/八位机小曲-08.ogg",
+   "bytes": 18971,
+   "sha256": "eac9e04c7ccdf10c9e0350e53a99f6bfb925eda725a6273b2972329170ab56a0"
+  },
+  {
+   "id": "ed99f241626d",
+   "name": "八位机小曲-09",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/八位机小曲-09.ogg",
+   "bytes": 16534,
+   "sha256": "ed99f241626d54754c8e73af1b2e9146e04a4a4a6ba353671dd9f1501c6c8109"
+  },
+  {
+   "id": "492431811535",
+   "name": "八位机小曲-10",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/八位机小曲-10.ogg",
+   "bytes": 11934,
+   "sha256": "4924318115351d89bb69ab719e514933cc7ecac2947570824ed97d162508819e"
+  },
+  {
+   "id": "9fb44945db13",
+   "name": "八位机小曲-11",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/八位机小曲-11.ogg",
+   "bytes": 12001,
+   "sha256": "9fb44945db139fcb2ea16ed786d8aff1b44ca6a749828bc433ad19f383de7e1c"
+  },
+  {
+   "id": "ee06814cd4e7",
+   "name": "八位机小曲-12",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/八位机小曲-12.ogg",
+   "bytes": 21177,
+   "sha256": "ee06814cd4e703bdd501b8035d143061b7fa21cf3b5ab2d0cb4e014dabf1054a"
+  },
+  {
+   "id": "ac678f843503",
+   "name": "八位机小曲-13",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/八位机小曲-13.ogg",
+   "bytes": 21202,
+   "sha256": "ac678f8435036f800f4b2244e6d6b929bfdd012640698ab9815b35b86bfbcd29"
+  },
+  {
+   "id": "da3b3d2334dc",
+   "name": "八位机小曲-14",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/八位机小曲-14.ogg",
+   "bytes": 25177,
+   "sha256": "da3b3d2334dcd7713f06dd3c0af28e224d1df8ee8792d9907f5a77c1630807d7"
+  },
+  {
+   "id": "d1ccfd0aa466",
+   "name": "八位机小曲-15",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/八位机小曲-15.ogg",
+   "bytes": 11717,
+   "sha256": "d1ccfd0aa466abe7240e7fb011390513c244884288b98366799bc763c6cff62d"
+  },
+  {
+   "id": "f5b12417d8f0",
+   "name": "八位机小曲-16",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/八位机小曲-16.ogg",
+   "bytes": 11849,
+   "sha256": "f5b12417d8f0283b15c0f481cb35569dbf3b8c5a79ad117594bcea64dd0eb8c8"
+  },
+  {
+   "id": "f39a24acc1a4",
+   "name": "八位机小曲-17",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/八位机小曲-17.ogg",
+   "bytes": 14057,
+   "sha256": "f39a24acc1a4be5e10628e43ca049c24a1e94c6f8d2953506cb000d5da5761cd"
+  },
+  {
+   "id": "e23d8c9e971a",
+   "name": "打击乐小曲-01",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/打击乐小曲-01.ogg",
+   "bytes": 8650,
+   "sha256": "e23d8c9e971a4e34484bc834a3ec1d560811ec6f5edd5efa2c61e583c18c504a"
+  },
+  {
+   "id": "ddca9df332d7",
+   "name": "打击乐小曲-02",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/打击乐小曲-02.ogg",
+   "bytes": 11681,
+   "sha256": "ddca9df332d7cdab525bbbe62ca26e9d61aa64bfa626d9516d5c53eb91c45322"
+  },
+  {
+   "id": "1ebd52ba108c",
+   "name": "打击乐小曲-03",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/打击乐小曲-03.ogg",
+   "bytes": 11735,
+   "sha256": "1ebd52ba108c0e749d2814c54e44bba6c39d111fa30d025fddfac70538e0e241"
+  },
+  {
+   "id": "889d4c2b76c7",
+   "name": "打击乐小曲-04",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/打击乐小曲-04.ogg",
+   "bytes": 13944,
+   "sha256": "889d4c2b76c7edd63138b3a976c3f7337aaba3de90019d19bca70ec958c93014"
+  },
+  {
+   "id": "7c20cd8d6b98",
+   "name": "打击乐小曲-05",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/打击乐小曲-05.ogg",
+   "bytes": 11424,
+   "sha256": "7c20cd8d6b98e583822e1f58abc596900a07ba75ca690ec599efe5ea58981211"
+  },
+  {
+   "id": "fe67e9e1d8c9",
+   "name": "打击乐小曲-06",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/打击乐小曲-06.ogg",
+   "bytes": 13868,
+   "sha256": "fe67e9e1d8c9da2228cc6c83fe5778c75397f87192e070ce7d956e270743cb30"
+  },
+  {
+   "id": "a79381395220",
+   "name": "打击乐小曲-07",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/打击乐小曲-07.ogg",
+   "bytes": 11854,
+   "sha256": "a793813952205365f72f45d96d82195b8c3a6fbcc57b338b60c6fc0fc6f7db35"
+  },
+  {
+   "id": "b35d7bea586f",
+   "name": "打击乐小曲-08",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/打击乐小曲-08.ogg",
+   "bytes": 8707,
+   "sha256": "b35d7bea586f6412be312753a50b708e9505ce86c42e5549117c18f8da00a4e6"
+  },
+  {
+   "id": "e82b1d3cf102",
+   "name": "打击乐小曲-09",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/打击乐小曲-09.ogg",
+   "bytes": 8613,
+   "sha256": "e82b1d3cf1020b99347acdcf76090150397d06ac90403a2718e7a738bf75f01d"
+  },
+  {
+   "id": "3114537d0d82",
+   "name": "打击乐小曲-10",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/打击乐小曲-10.ogg",
+   "bytes": 15477,
+   "sha256": "3114537d0d82f83c98037b4867c67dae4faa09e904405e511a9336088d022554"
+  },
+  {
+   "id": "8e246cd4099b",
+   "name": "打击乐小曲-11",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/打击乐小曲-11.ogg",
+   "bytes": 15019,
+   "sha256": "8e246cd4099bb170dbd53a9c4c1e2113c57f4c5469abf4fcb7953cd6ae894bff"
+  },
+  {
+   "id": "40d6f3fb9222",
+   "name": "打击乐小曲-12",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/打击乐小曲-12.ogg",
+   "bytes": 17932,
+   "sha256": "40d6f3fb92225d039a9196c5cda98c9366efdc837c10b9b6d01d94dfafae8ec9"
+  },
+  {
+   "id": "4ef863027af0",
+   "name": "打击乐小曲-13",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/打击乐小曲-13.ogg",
+   "bytes": 8666,
+   "sha256": "4ef863027af0574b7f2e83a48d9cb67922a72f3ea1b361a0f767630e135fb3af"
+  },
+  {
+   "id": "6673791db0a0",
+   "name": "打击乐小曲-14",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/打击乐小曲-14.ogg",
+   "bytes": 8577,
+   "sha256": "6673791db0a0ba935f49381ad60008092a4662440c2a973510c440d0a98c1996"
+  },
+  {
+   "id": "1ae8616ed3df",
+   "name": "打击乐小曲-15",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/打击乐小曲-15.ogg",
+   "bytes": 10099,
+   "sha256": "1ae8616ed3df0c9c0f154fb65f688f8f45eea165d50f37fdc0b086955270b35f"
+  },
+  {
+   "id": "e2929ad1acb0",
+   "name": "打击乐小曲-16",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/打击乐小曲-16.ogg",
+   "bytes": 19626,
+   "sha256": "e2929ad1acb0ff929f2367eb06d4a57d3c543be9f5a8b6a7fad7e44e440474e1"
+  },
+  {
+   "id": "8b17f8af468e",
+   "name": "打击乐小曲-17",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/打击乐小曲-17.ogg",
+   "bytes": 8445,
+   "sha256": "8b17f8af468e06cc158d5afb3853fde2e4baf9dc072b7f65b9a0fe8cb083ef2c"
+  },
+  {
+   "id": "b442ade3308a",
+   "name": "披萨店小曲-01",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/披萨店小曲-01.ogg",
+   "bytes": 10382,
+   "sha256": "b442ade3308a2bbda4b8c572c86f9f1071c7bdbcfb1e6f915d35c605b61bd475"
+  },
+  {
+   "id": "3f8f2534a297",
+   "name": "披萨店小曲-02",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/披萨店小曲-02.ogg",
+   "bytes": 16579,
+   "sha256": "3f8f2534a297d19386c233a7ee4fa8737cc40870dd206010263760e1983dde46"
+  },
+  {
+   "id": "4967dc3cd312",
+   "name": "披萨店小曲-03",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/披萨店小曲-03.ogg",
+   "bytes": 16360,
+   "sha256": "4967dc3cd31257716f455ef50f8980378726ce086954c7a5563c0c57ee129e3e"
+  },
+  {
+   "id": "88da900ec74a",
+   "name": "披萨店小曲-04",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/披萨店小曲-04.ogg",
+   "bytes": 16981,
+   "sha256": "88da900ec74a79fb845f2dcf2068383998833a9ee1b87a23f074924781af5700"
+  },
+  {
+   "id": "f98fa4af012d",
+   "name": "披萨店小曲-05",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/披萨店小曲-05.ogg",
+   "bytes": 11052,
+   "sha256": "f98fa4af012d443da636a2d90f2926adc2384ec833851918f88426be9a25acf9"
+  },
+  {
+   "id": "017e600a154f",
+   "name": "披萨店小曲-06",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/披萨店小曲-06.ogg",
+   "bytes": 10291,
+   "sha256": "017e600a154f504039b302b4848a5ad5870248280b4320b037f1d82324988bf5"
+  },
+  {
+   "id": "6389d8d473c7",
+   "name": "披萨店小曲-07",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/披萨店小曲-07.ogg",
+   "bytes": 11867,
+   "sha256": "6389d8d473c7d82375396da01584f12459039be0e709be0265ef9bda7a1ebb0c"
+  },
+  {
+   "id": "91870588924e",
+   "name": "披萨店小曲-08",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/披萨店小曲-08.ogg",
+   "bytes": 19137,
+   "sha256": "91870588924e0e498c6eb8d4f4ccf8595c9e7dc51fb553797b551062e642ce7c"
+  },
+  {
+   "id": "b3cb6e790980",
+   "name": "披萨店小曲-09",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/披萨店小曲-09.ogg",
+   "bytes": 10825,
+   "sha256": "b3cb6e790980c68be38e8d5cd2e50c408a1c9d8a7aa46ca855ab9b36c6be12c4"
+  },
+  {
+   "id": "582b561bcfc5",
+   "name": "披萨店小曲-10",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/披萨店小曲-10.ogg",
+   "bytes": 10872,
+   "sha256": "582b561bcfc53c90ef3fef8549829d3be8e01dcd9a0312363d8ed9ca83ed2565"
+  },
+  {
+   "id": "baf50beffc4c",
+   "name": "披萨店小曲-11",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/披萨店小曲-11.ogg",
+   "bytes": 14004,
+   "sha256": "baf50beffc4cc2dbb92c9d596a22732a8b5249c7648b681c0df6d0af6c561478"
+  },
+  {
+   "id": "072fe661c6ce",
+   "name": "披萨店小曲-12",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/披萨店小曲-12.ogg",
+   "bytes": 13830,
+   "sha256": "072fe661c6ce8c7672afaf0af51e27533d6effe99d35584b01d864bde800ecc1"
+  },
+  {
+   "id": "f5fc4c01b106",
+   "name": "披萨店小曲-13",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/披萨店小曲-13.ogg",
+   "bytes": 15969,
+   "sha256": "f5fc4c01b106e6317acaee1bffb51704e41c85b0fa7529dff86b447bdabf150c"
+  },
+  {
+   "id": "44f5b9d0d3ed",
+   "name": "披萨店小曲-14",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/披萨店小曲-14.ogg",
+   "bytes": 14644,
+   "sha256": "44f5b9d0d3ed9835a015e72199b4b82acc2e7f322c342c4f8f8bf1abd3537214"
+  },
+  {
+   "id": "b6c0e64f9e69",
+   "name": "披萨店小曲-15",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/披萨店小曲-15.ogg",
+   "bytes": 15212,
+   "sha256": "b6c0e64f9e69883e411e1b7595db5b516019a6e5b720c360bec8f75977549b28"
+  },
+  {
+   "id": "ae6c65768979",
+   "name": "披萨店小曲-16",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/披萨店小曲-16.ogg",
+   "bytes": 13905,
+   "sha256": "ae6c65768979a16ec802e8fb911c362a6b1423e92302d59d35dab10407324bc3"
+  },
+  {
+   "id": "1b1211b6360a",
+   "name": "披萨店小曲-17",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/披萨店小曲-17.ogg",
+   "bytes": 10201,
+   "sha256": "1b1211b6360aae37ea685fee057bcabd034a749c1dfac6a9d643086d96e9b9aa"
+  },
+  {
+   "id": "f87605d2a3c7",
+   "name": "萨克斯小曲-01",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/萨克斯小曲-01.ogg",
+   "bytes": 10335,
+   "sha256": "f87605d2a3c717e6a26e584f57d24eac44e47f5a01470dad18809e5d6c9eb618"
+  },
+  {
+   "id": "272b8160616d",
+   "name": "萨克斯小曲-02",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/萨克斯小曲-02.ogg",
+   "bytes": 17409,
+   "sha256": "272b8160616d0f924f447df3f8543ab83440c5e41168107bd5abe1140894122b"
+  },
+  {
+   "id": "70a6c8cf7d2d",
+   "name": "萨克斯小曲-03",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/萨克斯小曲-03.ogg",
+   "bytes": 17112,
+   "sha256": "70a6c8cf7d2d391eededdb6121371e01f859130595da08413a28ea0608a82e3f"
+  },
+  {
+   "id": "f240f7c553c9",
+   "name": "萨克斯小曲-04",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/萨克斯小曲-04.ogg",
+   "bytes": 19785,
+   "sha256": "f240f7c553c9d621db62d8fb8ebbdf0c8e74ec3a1ad2dfa16c9728cec2dcff6d"
+  },
+  {
+   "id": "94eeaa26800f",
+   "name": "萨克斯小曲-05",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/萨克斯小曲-05.ogg",
+   "bytes": 9786,
+   "sha256": "94eeaa26800f6a04eb71b9d9e4f25c19d779109f6903d17811d2a881d2f5614d"
+  },
+  {
+   "id": "de8be60bc25c",
+   "name": "萨克斯小曲-06",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/萨克斯小曲-06.ogg",
+   "bytes": 10183,
+   "sha256": "de8be60bc25c74e9c7dcf10bbca8e1fed1ec90efd555bb74080c756591622817"
+  },
+  {
+   "id": "f2dd409878c9",
+   "name": "萨克斯小曲-07",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/萨克斯小曲-07.ogg",
+   "bytes": 11167,
+   "sha256": "f2dd409878c90e435da196108658d6efda598afec0a1b8994a2ffb5dcaaa5bf6"
+  },
+  {
+   "id": "241c8570fbde",
+   "name": "萨克斯小曲-08",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/萨克斯小曲-08.ogg",
+   "bytes": 30900,
+   "sha256": "241c8570fbded819ee0205e4be3efa80aeb834a70df89318da88f9e219798b11"
+  },
+  {
+   "id": "2c1fbd508801",
+   "name": "萨克斯小曲-09",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/萨克斯小曲-09.ogg",
+   "bytes": 9989,
+   "sha256": "2c1fbd5088016bbf264f01daaead97a58153493891ae226611c0239830e1cf0c"
+  },
+  {
+   "id": "dc8022ce4257",
+   "name": "萨克斯小曲-10",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/萨克斯小曲-10.ogg",
+   "bytes": 10023,
+   "sha256": "dc8022ce4257957c0e7bcbd7504a2ea49b8c05df9f61f822ce85277e87e5ba8a"
+  },
+  {
+   "id": "ee9092e85852",
+   "name": "萨克斯小曲-11",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/萨克斯小曲-11.ogg",
+   "bytes": 13565,
+   "sha256": "ee9092e858526e3638f7a639f25c2218f14432466c3e4dd7e1e84073925390ae"
+  },
+  {
+   "id": "ccc09671f1cb",
+   "name": "萨克斯小曲-12",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/萨克斯小曲-12.ogg",
+   "bytes": 13737,
+   "sha256": "ccc09671f1cb59ba556e4041daa1f31de396ac3ba79245951876fdece78b5dcd"
+  },
+  {
+   "id": "be483e806ae4",
+   "name": "萨克斯小曲-13",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/萨克斯小曲-13.ogg",
+   "bytes": 16903,
+   "sha256": "be483e806ae449c37d21f192921c4bb382a19b8739b2dc2c9c4bed15b34f2dd9"
+  },
+  {
+   "id": "9a7d20a4e7d3",
+   "name": "萨克斯小曲-14",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/萨克斯小曲-14.ogg",
+   "bytes": 15654,
+   "sha256": "9a7d20a4e7d3196cded11bac0de584f230264a4bdb695a8b136493dff8f273d8"
+  },
+  {
+   "id": "05bad8a2e9e5",
+   "name": "萨克斯小曲-15",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/萨克斯小曲-15.ogg",
+   "bytes": 15119,
+   "sha256": "05bad8a2e9e557f73dcc947f7d8b525d25d0346be75965e0611bc47fcbf2aa0f"
+  },
+  {
+   "id": "9bf90fa491bd",
+   "name": "萨克斯小曲-16",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/萨克斯小曲-16.ogg",
+   "bytes": 13560,
+   "sha256": "9bf90fa491bd9aa868ba735f76f3ffb8bf15e1b9d4a0bd5236cb91cd770dd38a"
+  },
+  {
+   "id": "4d18848cf2d6",
+   "name": "萨克斯小曲-17",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/萨克斯小曲-17.ogg",
+   "bytes": 10588,
+   "sha256": "4d18848cf2d60c39d80808efa747386e329cca246381fc2ee32d16bba915f8b0"
+  },
+  {
+   "id": "8799eb726d78",
+   "name": "钢鼓小曲-01",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/钢鼓小曲-01.ogg",
+   "bytes": 15691,
+   "sha256": "8799eb726d784ae0aa1a9df80648a873ac60015bc00aea12c8e2dd1431a2bd7d"
+  },
+  {
+   "id": "099b192f120f",
+   "name": "钢鼓小曲-02",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/钢鼓小曲-02.ogg",
+   "bytes": 21019,
+   "sha256": "099b192f120f7eb7c24613be277428628b9ec9c81e1f8420254abce336fbe7e5"
+  },
+  {
+   "id": "891c2b48d358",
+   "name": "钢鼓小曲-03",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/钢鼓小曲-03.ogg",
+   "bytes": 21919,
+   "sha256": "891c2b48d3586744b38be18b8c5a35f46ac30fe06efb48f70f3f5528a0cec0c3"
+  },
+  {
+   "id": "21233e95b5e2",
+   "name": "钢鼓小曲-04",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/钢鼓小曲-04.ogg",
+   "bytes": 19117,
+   "sha256": "21233e95b5e2c167293484c9906264c632a5f1fe45744d1d5b52ba1dfb0a18fb"
+  },
+  {
+   "id": "65be5fe4af66",
+   "name": "钢鼓小曲-05",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/钢鼓小曲-05.ogg",
+   "bytes": 14951,
+   "sha256": "65be5fe4af66574f4725602e454b7ea8d2613ab536a4a719fcb3810a240fdecf"
+  },
+  {
+   "id": "7e1f170ee00a",
+   "name": "钢鼓小曲-06",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/钢鼓小曲-06.ogg",
+   "bytes": 15082,
+   "sha256": "7e1f170ee00a8265723342c8d30e797a64641603a2c59c2316d3357b8c5f60d6"
+  },
+  {
+   "id": "7a332720d8a7",
+   "name": "钢鼓小曲-07",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/钢鼓小曲-07.ogg",
+   "bytes": 18893,
+   "sha256": "7a332720d8a70ac87fe1eae55e440466c2b9a3b39068a946faa30da7753b1df8"
+  },
+  {
+   "id": "206b5cb18870",
+   "name": "钢鼓小曲-08",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/钢鼓小曲-08.ogg",
+   "bytes": 22460,
+   "sha256": "206b5cb18870c1faa393047cb857eda28441b9682380c9eb5910119ea04c2ece"
+  },
+  {
+   "id": "8b0df04c5e9e",
+   "name": "钢鼓小曲-09",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/钢鼓小曲-09.ogg",
+   "bytes": 13885,
+   "sha256": "8b0df04c5e9e1adfd1d7a99c111894956e18374db03c681e14f2fd2c7d387626"
+  },
+  {
+   "id": "6eba3198a05a",
+   "name": "钢鼓小曲-10",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/钢鼓小曲-10.ogg",
+   "bytes": 11145,
+   "sha256": "6eba3198a05a3388be4a1edc2d11135ac2b924d8418704e94636d3e0af3c2854"
+  },
+  {
+   "id": "88a6645658b1",
+   "name": "钢鼓小曲-11",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/钢鼓小曲-11.ogg",
+   "bytes": 16151,
+   "sha256": "88a6645658b15dc327a2377ca7354e364625f081cd6ff9fda0b46dc54f664b71"
+  },
+  {
+   "id": "86e97f88473e",
+   "name": "钢鼓小曲-12",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/钢鼓小曲-12.ogg",
+   "bytes": 14615,
+   "sha256": "86e97f88473e77119c24cc2fbcc711b3343a0b665d4297ea684f59ea17fc998e"
+  },
+  {
+   "id": "17842dd21980",
+   "name": "钢鼓小曲-13",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/钢鼓小曲-13.ogg",
+   "bytes": 18971,
+   "sha256": "17842dd21980be3373a01cc575eec8ddb86e2a49c3afcef7365fc5d907233c0b"
+  },
+  {
+   "id": "1eddde22f089",
+   "name": "钢鼓小曲-14",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/钢鼓小曲-14.ogg",
+   "bytes": 17122,
+   "sha256": "1eddde22f0894c2267d558198d7fbfb289423929d0a060a3c4f5e1b6ab83be49"
+  },
+  {
+   "id": "a24f6f6f7606",
+   "name": "钢鼓小曲-15",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/钢鼓小曲-15.ogg",
+   "bytes": 20532,
+   "sha256": "a24f6f6f76063d8e0442b15e660896ec4dd11a7be45d19f71088408e002c99f8"
+  },
+  {
+   "id": "764db253add9",
+   "name": "钢鼓小曲-16",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/钢鼓小曲-16.ogg",
+   "bytes": 16113,
+   "sha256": "764db253add93d5824a9329faceeb4247e10cf49a4e4e1653a46fa366d5b2138"
+  },
+  {
+   "id": "03f2048dc74d",
+   "name": "钢鼓小曲-17",
+   "category": "音乐片段",
+   "asset": "catalog/sound/音乐片段/钢鼓小曲-17.ogg",
+   "bytes": 15473,
+   "sha256": "03f2048dc74dae100bc29b8cd59b4497ac7a057dae32c207916495c5dc214083"
+  }
+ ]
+}

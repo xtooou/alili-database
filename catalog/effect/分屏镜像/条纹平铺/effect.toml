@@ -1,0 +1,33 @@
+format = 2
+
+[effect]
+id = "alili.split-tile"
+name = "条纹平铺"
+version = 2
+kind = "effect"
+category = "分屏镜像"
+order = 139
+intensity = "count"
+description = "把画面按横向条带挤压重复，做条纹拼贴。"
+
+[[param]]
+key = "count"
+label = "条数"
+type = "float"
+min = 2.0
+max = 24.0
+default = 6.0
+step = 1.0
+
+[[param]]
+key = "amount"
+label = "强度"
+type = "float"
+min = 0.0
+max = 1.0
+default = 1.0
+step = 0.01
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

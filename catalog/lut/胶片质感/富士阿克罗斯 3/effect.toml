@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-fuji-xtrans-iii-acros-ye"
+name = "富士阿克罗斯 3"
+kind = "filter"
+category = "胶片质感"
+order = 307
+description = "G'MIC 调色预设 fuji_xtrans_iii_acros+ye · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

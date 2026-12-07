@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-satid"
+name = "色彩风格 272"
+kind = "filter"
+category = "色彩风格"
+order = 271
+description = "G'MIC 调色预设 satid · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

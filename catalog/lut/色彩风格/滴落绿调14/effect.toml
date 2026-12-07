@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-drop-green-tint-14"
+name = "滴落绿调14"
+kind = "filter"
+category = "色彩风格"
+order = 742
+description = "G'MIC 调色预设 drop_green_tint_14 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

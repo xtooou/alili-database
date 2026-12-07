@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-sweet-bubblegum"
+name = "胶片质感 711"
+kind = "filter"
+category = "胶片质感"
+order = 710
+description = "G'MIC 调色预设 sweet_bubblegum · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

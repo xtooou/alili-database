@@ -1,0 +1,24 @@
+format = 2
+
+[effect]
+id = "alili.blur-block"
+name = "块状模糊"
+version = 2
+kind = "effect"
+category = "模糊特效"
+order = 117
+intensity = "size"
+description = "每块取块内平均色，比像素化更碎。"
+
+[[param]]
+key = "size"
+label = "块大小"
+type = "float"
+min = 2.0
+max = 80.0
+default = 10.0
+step = 1.0
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

@@ -1,0 +1,375 @@
+# 素材库唯一分类标准（全中文，一套）
+# 所有素材只按这里的分类名归类，界面也只显示这些名字，不出现任何英文分类。
+# builtin 字段用于把程序自带的英文分类对齐到中文名，仅作映射记录，不对外显示。
+
+[meta]
+version = 1
+updated = "2026-12-07"
+note = "替换制：本套素材为全新一套，与旧素材不共存、不叠加。"
+
+# ─────────────────────────────
+# 视频效果页（调色 + 画面特效）
+# ─────────────────────────────
+
+[[effect]]
+name = "胶片质感"
+desc = "模拟各年代胶片乳剂、颗粒与色偏"
+builtin = ["Film"]
+
+[[effect]]
+name = "复古怀旧"
+desc = "褪色、泛黄、老录像带、旧电视质感"
+builtin = ["Retro"]
+
+[[effect]]
+name = "电影调色"
+desc = "电影感青橙、暗部染色、大片色调"
+builtin = ["Cinematic"]
+
+[[effect]]
+name = "黑白单色"
+desc = "黑白、单色调、双色分离"
+builtin = ["Black & White"]
+
+[[effect]]
+name = "色彩风格"
+desc = "高饱和、冷暖偏色、鲜艳度风格化"
+builtin = ["Color"]
+
+[[effect]]
+name = "日常调色"
+desc = "生活片段、随手拍的通用提亮与通透"
+builtin = ["Everyday"]
+
+[[effect]]
+name = "人像调色"
+desc = "肤色优先、柔肤、通透人像"
+builtin = ["Portrait"]
+
+[[effect]]
+name = "风景调色"
+desc = "天空、植被、山水的层次与通透"
+builtin = ["Scenery"]
+
+[[effect]]
+name = "美食调色"
+desc = "暖色食欲、食材质感"
+builtin = ["Food"]
+
+[[effect]]
+name = "氛围调色"
+desc = "情绪色、夜景、雨天、黄昏氛围"
+builtin = ["Vibe"]
+
+[[effect]]
+name = "基础校正"
+desc = "对比、亮度、饱和度、色温校正"
+builtin = ["Adjust"]
+
+[[effect]]
+name = "光影特效"
+desc = "漏光、光晕、辉光、镜头光斑、光线扫过"
+builtin = ["Light"]
+
+[[effect]]
+name = "闪光特效"
+desc = "闪白、闪黑、频闪、曝光跳动"
+builtin = ["Flash"]
+
+[[effect]]
+name = "风格化"
+desc = "卡通化、油画、像素、素描、水彩"
+builtin = ["Stylize", "Stylised"]
+
+[[effect]]
+name = "抖动动感"
+desc = "镜头抖动、节奏震动、脉冲位移"
+builtin = ["Shake"]
+
+[[effect]]
+name = "扭曲特效"
+desc = "液化、波浪、漩涡、镜像扭曲、故障几何"
+builtin = ["Distort"]
+
+[[effect]]
+name = "故障特效"
+desc = "数据故障、色散、扫描线、信号干扰"
+builtin = ["Glitch"]
+
+[[effect]]
+name = "模糊特效"
+desc = "径向模糊、动感模糊、景深、马赛克"
+builtin = ["Blur"]
+
+[[effect]]
+name = "抠像描边"
+desc = "人物抠像、纯色背景、描边发光"
+builtin = ["Cutout"]
+
+[[effect]]
+name = "分屏镜像"
+desc = "上下左右分屏、镜像、重复平铺"
+builtin = ["Split & Mirror"]
+
+[[effect]]
+name = "纹理噪点"
+desc = "胶片颗粒、噪点、扫描纹理、划痕"
+builtin = []
+
+# ─────────────────────────────
+# 转场页
+# ─────────────────────────────
+
+[[transition]]
+name = "叠化"
+desc = "淡入淡出、交叉溶解、黑场白场过渡"
+builtin = ["Dissolve"]
+
+[[transition]]
+name = "基础叠化"
+desc = "最基础的一档过渡，作为兜底"
+builtin = ["Basic"]
+
+[[transition]]
+name = "擦除"
+desc = "各方向硬边擦除、软边擦除"
+builtin = ["Wipe"]
+
+[[transition]]
+name = "滑动"
+desc = "画面整体推入推出、平移换页"
+builtin = ["Slide"]
+
+[[transition]]
+name = "缩放推拉"
+desc = "推近拉远、缩放穿入、拉伸挤压"
+builtin = ["Zoom"]
+
+[[transition]]
+name = "旋转"
+desc = "旋转切换、螺旋、翻转"
+builtin = ["Spin"]
+
+[[transition]]
+name = "故障"
+desc = "故障切换、撕裂、信号跳变"
+builtin = ["Glitch"]
+
+[[transition]]
+name = "光影"
+desc = "闪光过渡、漏光过渡、光带扫过"
+builtin = ["Light"]
+
+[[transition]]
+name = "形状遮罩"
+desc = "圆形、菱形、星形、心形开合"
+builtin = []
+
+[[transition]]
+name = "切片"
+desc = "横向纵向切片、棋盘、条带错位"
+builtin = []
+
+[[transition]]
+name = "风扫"
+desc = "风向扫过、风吹、飘散"
+builtin = []
+
+[[transition]]
+name = "透视三维"
+desc = "翻页、立方体旋转、景深推进"
+builtin = []
+
+[[transition]]
+name = "液体形变"
+desc = "水波、涟漪、流体过渡、融化"
+builtin = []
+
+[[transition]]
+name = "扭曲"
+desc = "形变过渡、像素化过渡、漩涡旋转"
+builtin = ["Distort"]
+
+# ─────────────────────────────
+# 贴纸
+# ─────────────────────────────
+
+[[sticker]]
+name = "表情"
+desc = "各情绪人脸、表情包、拟人表情"
+
+[[sticker]]
+name = "手势"
+desc = "点赞、比心、指向、手势动作"
+
+[[sticker]]
+name = "人物"
+desc = "人物形象、职业角色、卡通小人"
+
+[[sticker]]
+name = "动物"
+desc = "宠物、野生动物、海洋生物、昆虫"
+
+[[sticker]]
+name = "食物饮品"
+desc = "餐食、水果、甜点、饮料"
+
+[[sticker]]
+name = "日常物品"
+desc = "家居、文具、电子、服饰、工具"
+
+[[sticker]]
+name = "自然天气"
+desc = "天气、植物、天象、地貌"
+
+[[sticker]]
+name = "交通工具"
+desc = "车辆、飞行器、船、道路标志"
+
+[[sticker]]
+name = "符号标记"
+desc = "箭头、序号、勾叉、警示、对话气泡"
+
+[[sticker]]
+name = "节日庆典"
+desc = "节日、礼物、烟花、装饰元素"
+
+# ─────────────────────────────
+# 音效
+# ─────────────────────────────
+
+[[sound]]
+name = "界面提示"
+desc = "点击、悬停、成功、失败、消息提醒"
+builtin = []
+
+[[sound]]
+name = "转场呼啸"
+desc = "切镜呼啸、速度感、上升下落音"
+builtin = []
+
+[[sound]]
+name = "环境氛围"
+desc = "城市、自然、室内、人群环境底噪"
+builtin = []
+
+[[sound]]
+name = "卡通趣味"
+desc = "搞怪、弹跳、滑音、喜剧提示、卡牌桌游"
+
+[[sound]]
+name = "生活拟音"
+desc = "脚步、开门、翻书、布料、器皿碰撞"
+
+[[sound]]
+name = "冲击打击"
+desc = "重击、鼓点、爆炸、地震低频"
+builtin = []
+
+[[sound]]
+name = "人声语气"
+desc = "语音播报、战斗喊话、笑声叹气"
+
+[[sound]]
+name = "音乐片段"
+desc = "8 位机小曲、过场短乐、胜负提示乐"
+
+[[sound]]
+name = "音色美化"
+desc = "音频效果（程序内置处理，不是文件素材）"
+builtin = ["Voice"]
+
+[[sound]]
+name = "声场空间"
+desc = "音频效果（程序内置处理，不是文件素材）"
+builtin = ["Space"]
+
+[[sound]]
+name = "均衡调音"
+desc = "音频效果（程序内置处理，不是文件素材）"
+builtin = ["Tone"]
+
+[[sound]]
+name = "降噪清理"
+desc = "音频效果（程序内置处理，不是文件素材）"
+builtin = ["Clean"]
+
+# ─────────────────────────────
+# 字体
+# ─────────────────────────────
+
+[[font]]
+name = "黑体"
+desc = "无衬线，最通用的标题与正文"
+
+[[font]]
+name = "宋体"
+desc = "有衬线，书卷气，适合正经叙事"
+
+[[font]]
+name = "楷体"
+desc = "楷书味，工整又有手写感"
+
+[[font]]
+name = "圆体"
+desc = "笔画圆润，亲切不锋利"
+
+[[font]]
+name = "手写"
+desc = "手写体、随笔、笔迹类"
+
+[[font]]
+name = "书法"
+desc = "毛笔、行草、篆隶、碑帖"
+
+[[font]]
+name = "卡通可爱"
+desc = "卡通、萌系、童趣、糖果感"
+
+[[font]]
+name = "复古"
+desc = "民国、老宋、铅字、怀旧风"
+
+[[font]]
+name = "创意标题"
+desc = "综艺、海报、招牌、粗黑大标题"
+
+[[font]]
+name = "像素等宽"
+desc = "像素点阵、等宽、代码感"
+
+[[font]]
+name = "艺术装饰"
+desc = "中空、描边、立体、藤蔓、潮酷造型"
+
+[[font]]
+name = "外文"
+desc = "拉丁字母与数字字体，做英文点缀用"
+
+# ─────────────────────────────
+# 文字预设
+# ─────────────────────────────
+
+[[preset]]
+name = "标题"
+desc = "开场大字、主标题样式"
+
+[[preset]]
+name = "字幕"
+desc = "对话字幕、说明文字"
+
+[[preset]]
+name = "花字"
+desc = "综艺花字、描边发光、贴纸化文字"
+
+[[preset]]
+name = "开场"
+desc = "片头文字动效"
+
+[[preset]]
+name = "片尾"
+desc = "片尾字幕、结束卡"
+
+[[preset]]
+name = "歌词"
+desc = "歌词逐字、卡拉OK高亮"

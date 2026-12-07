@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-polaroid-time-zero-expired-cold-4"
+name = "宝丽来时光零度过期卷冷调 4"
+kind = "filter"
+category = "复古怀旧"
+order = 390
+description = "G'MIC 调色预设 polaroid_time_zero_expired_cold_- · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

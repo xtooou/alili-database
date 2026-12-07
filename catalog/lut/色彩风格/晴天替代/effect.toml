@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-sunny-alt"
+name = "晴天替代"
+kind = "filter"
+category = "色彩风格"
+order = 647
+description = "G'MIC 调色预设 sunny_alt · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

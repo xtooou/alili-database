@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-golden-night-softner-43"
+name = "夜色43"
+kind = "filter"
+category = "色彩风格"
+order = 744
+description = "G'MIC 调色预设 golden_night_softner_43 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

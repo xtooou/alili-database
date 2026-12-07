@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-yellow-55b"
+name = "黄调 2"
+kind = "filter"
+category = "色彩风格"
+order = 98
+description = "G'MIC 调色预设 yellow_55b · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

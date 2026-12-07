@@ -1,0 +1,13 @@
+id = "alili.cn.5.03"
+name = "下期见"
+language = "Chinese"
+order = 143
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 800
+fontSize = 0.13
+color = "#FF7A45"
+strokeWidth = 0.012
+strokeColor = "#2B0F00"
+content = "谢谢观看"

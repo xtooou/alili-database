@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-bleachbypass-3"
+name = "电影调色 168"
+kind = "filter"
+category = "电影调色"
+order = 167
+description = "G'MIC 调色预设 bleachbypass_3 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

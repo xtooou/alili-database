@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-rollei-retro-100-tonal"
+name = "禄来复古100"
+kind = "filter"
+category = "黑白单色"
+order = 135
+description = "G'MIC 调色预设 rollei_retro_100_tonal · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

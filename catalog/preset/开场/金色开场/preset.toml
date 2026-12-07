@@ -1,0 +1,13 @@
+id = "alili.cn.4.05"
+name = "金色开场"
+language = "Chinese"
+order = 135
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 700
+fontSize = 0.15
+color = "#FFD86B"
+strokeWidth = 0.01
+strokeColor = "#3A2400"
+content = "第一集"

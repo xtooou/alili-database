@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-polaroid-669-5"
+name = "宝丽来669 4"
+kind = "filter"
+category = "复古怀旧"
+order = 438
+description = "G'MIC 调色预设 polaroid_669_+ · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

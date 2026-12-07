@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-orange-tone"
+name = "色彩风格 632"
+kind = "filter"
+category = "色彩风格"
+order = 631
+description = "G'MIC 调色预设 orange_tone · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

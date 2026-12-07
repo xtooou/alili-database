@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-darkandsomber"
+name = "色彩风格 766"
+kind = "filter"
+category = "色彩风格"
+order = 765
+description = "G'MIC 调色预设 darkandsomber · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

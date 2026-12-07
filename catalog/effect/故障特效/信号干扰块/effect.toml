@@ -1,0 +1,42 @@
+format = 2
+
+[effect]
+id = "alili.glitch-block"
+name = "信号干扰块"
+version = 2
+kind = "effect"
+category = "故障特效"
+order = 21
+intensity = "amount"
+description = "按条带随机横向错位，像信号不稳时的画面。"
+
+[[param]]
+key = "amount"
+label = "强度"
+type = "float"
+min = 0.0
+max = 1.0
+default = 0.5
+step = 0.01
+
+[[param]]
+key = "rows"
+label = "条带数"
+type = "float"
+min = 4.0
+max = 80.0
+default = 24.0
+step = 1.0
+
+[[param]]
+key = "speed"
+label = "速度"
+type = "float"
+min = 0.0
+max = 30.0
+default = 8.0
+step = 0.1
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

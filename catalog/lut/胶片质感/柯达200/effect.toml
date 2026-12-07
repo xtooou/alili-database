@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-kodak-elite-chrome-200"
+name = "柯达200"
+kind = "filter"
+category = "胶片质感"
+order = 152
+description = "G'MIC 调色预设 kodak_elite_chrome_200 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

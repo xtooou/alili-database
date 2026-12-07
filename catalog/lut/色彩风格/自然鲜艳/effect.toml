@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-natural-vivid"
+name = "自然鲜艳"
+kind = "filter"
+category = "色彩风格"
+order = 629
+description = "G'MIC 调色预设 natural_vivid · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

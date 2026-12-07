@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-uzbek-samarcande"
+name = "胶片质感 718"
+kind = "filter"
+category = "胶片质感"
+order = 717
+description = "G'MIC 调色预设 uzbek_samarcande · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

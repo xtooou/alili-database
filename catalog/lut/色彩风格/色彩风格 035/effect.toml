@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-conflict-01"
+name = "色彩风格 035"
+kind = "filter"
+category = "色彩风格"
+order = 34
+description = "G'MIC 调色预设 conflict_01 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

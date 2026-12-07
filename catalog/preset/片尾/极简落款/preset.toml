@@ -1,0 +1,12 @@
+id = "alili.cn.5.04"
+name = "极简落款"
+language = "Chinese"
+order = 144
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 400
+fontSize = 0.075
+color = "#D9D9D9"
+tracking = 0.04
+content = "谢谢观看"

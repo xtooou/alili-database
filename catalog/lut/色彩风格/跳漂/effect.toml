@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-bleach-bypass"
+name = "跳漂"
+kind = "filter"
+category = "色彩风格"
+order = 599
+description = "G'MIC 调色预设 bleach_bypass · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

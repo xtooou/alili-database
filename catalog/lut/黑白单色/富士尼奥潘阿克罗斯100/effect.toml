@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-fuji-neopan-acros-100"
+name = "富士尼奥潘阿克罗斯100"
+kind = "filter"
+category = "黑白单色"
+order = 115
+description = "G'MIC 调色预设 fuji_neopan_acros_100 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

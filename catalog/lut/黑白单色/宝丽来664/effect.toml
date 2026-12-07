@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-polaroid-664"
+name = "宝丽来664"
+kind = "filter"
+category = "黑白单色"
+order = 130
+description = "G'MIC 调色预设 polaroid_664 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

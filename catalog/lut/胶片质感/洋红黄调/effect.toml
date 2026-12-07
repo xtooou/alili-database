@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-magenta-yellow"
+name = "洋红黄调"
+kind = "filter"
+category = "胶片质感"
+order = 701
+description = "G'MIC 调色预设 magenta_yellow · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

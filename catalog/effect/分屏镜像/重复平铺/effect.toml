@@ -1,0 +1,33 @@
+format = 2
+
+[effect]
+id = "alili.split-repeat"
+name = "重复平铺"
+version = 2
+kind = "effect"
+category = "分屏镜像"
+order = 140
+intensity = "count"
+description = "把画面缩成小块并铺满整幅。"
+
+[[param]]
+key = "count"
+label = "重复数"
+type = "float"
+min = 1.0
+max = 8.0
+default = 2.0
+step = 0.5
+
+[[param]]
+key = "amount"
+label = "强度"
+type = "float"
+min = 0.0
+max = 1.0
+default = 1.0
+step = 0.01
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

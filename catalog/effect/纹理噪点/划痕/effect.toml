@@ -1,0 +1,42 @@
+format = 2
+
+[effect]
+id = "alili.tex-scratch"
+name = "划痕"
+version = 2
+kind = "effect"
+category = "纹理噪点"
+order = 63
+intensity = "amount"
+description = "随机的竖向亮划痕，做旧胶片损伤。"
+
+[[param]]
+key = "amount"
+label = "强度"
+type = "float"
+min = 0.0
+max = 1.0
+default = 0.35
+step = 0.01
+
+[[param]]
+key = "count"
+label = "密度"
+type = "float"
+min = 10.0
+max = 200.0
+default = 60.0
+step = 1.0
+
+[[param]]
+key = "speed"
+label = "速度"
+type = "float"
+min = 0.0
+max = 30.0
+default = 6.0
+step = 0.1
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

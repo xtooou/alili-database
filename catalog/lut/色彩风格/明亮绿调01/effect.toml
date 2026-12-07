@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-bright-green-01"
+name = "明亮绿调01"
+kind = "filter"
+category = "色彩风格"
+order = 31
+description = "G'MIC 调色预设 bright_green_01 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

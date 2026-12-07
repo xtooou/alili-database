@@ -1,0 +1,33 @@
+format = 2
+
+[effect]
+id = "alili.key-chroma"
+name = "绿幕抠像"
+version = 2
+kind = "effect"
+category = "抠像描边"
+order = 82
+intensity = "tolerance"
+description = "把接近绿色的像素变透明，叠到下面的画面上。"
+
+[[param]]
+key = "tolerance"
+label = "容差"
+type = "float"
+min = 0.0
+max = 1.0
+default = 0.35
+step = 0.01
+
+[[param]]
+key = "amount"
+label = "强度"
+type = "float"
+min = 0.0
+max = 1.0
+default = 1.0
+step = 0.01
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

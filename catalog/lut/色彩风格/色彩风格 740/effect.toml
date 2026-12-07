@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-denoiser-simple-40"
+name = "色彩风格 740"
+kind = "filter"
+category = "色彩风格"
+order = 739
+description = "G'MIC 调色预设 denoiser_simple_40 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

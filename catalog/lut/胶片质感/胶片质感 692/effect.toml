@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-amstragram-2"
+name = "胶片质感 692"
+kind = "filter"
+category = "胶片质感"
+order = 691
+description = "G'MIC 调色预设 amstragram · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

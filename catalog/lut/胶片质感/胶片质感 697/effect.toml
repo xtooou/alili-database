@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-delicatessen"
+name = "胶片质感 697"
+kind = "filter"
+category = "胶片质感"
+order = 696
+description = "G'MIC 调色预设 delicatessen · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

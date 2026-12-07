@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-low-contrast-blue"
+name = "对比蓝调"
+kind = "filter"
+category = "色彩风格"
+order = 70
+description = "G'MIC 调色预设 low_contrast_blue · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

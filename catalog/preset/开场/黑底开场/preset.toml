@@ -1,0 +1,15 @@
+id = "alili.cn.4.04"
+name = "黑底开场"
+language = "Chinese"
+order = 134
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 700
+fontSize = 0.15
+color = "#FFFFFF"
+background = "#0A0A0A"
+backgroundRadius = 0.02
+backgroundPaddingX = 0.06
+backgroundPaddingY = 0.03
+content = "第一集"

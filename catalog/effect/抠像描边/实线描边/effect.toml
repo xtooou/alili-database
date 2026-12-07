@@ -1,0 +1,33 @@
+format = 2
+
+[effect]
+id = "alili.key-outline-solid"
+name = "实线描边"
+version = 2
+kind = "effect"
+category = "抠像描边"
+order = 134
+intensity = "width"
+description = "沿透明边缘画一圈硬边，做贴纸式外轮廓。"
+
+[[param]]
+key = "width"
+label = "线宽"
+type = "float"
+min = 1.0
+max = 20.0
+default = 3.0
+step = 0.5
+
+[[param]]
+key = "hue"
+label = "颜色"
+type = "float"
+min = 0.0
+max = 1.0
+default = 0.0
+step = 0.01
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

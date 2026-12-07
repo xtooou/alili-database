@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-randas"
+name = "色彩风格 271"
+kind = "filter"
+category = "色彩风格"
+order = 270
+description = "G'MIC 调色预设 randas · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

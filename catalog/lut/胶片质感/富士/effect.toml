@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-fuji-fp-100c"
+name = "富士"
+kind = "filter"
+category = "胶片质感"
+order = 140
+description = "G'MIC 调色预设 fuji_fp_100c · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

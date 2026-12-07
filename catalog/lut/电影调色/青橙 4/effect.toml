@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-tealorange-3"
+name = "青橙 4"
+kind = "filter"
+category = "电影调色"
+order = 192
+description = "G'MIC 调色预设 tealorange_3 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

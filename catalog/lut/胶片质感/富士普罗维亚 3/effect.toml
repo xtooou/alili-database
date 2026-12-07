@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-fuji-provia-400x"
+name = "富士普罗维亚 3"
+kind = "filter"
+category = "胶片质感"
+order = 144
+description = "G'MIC 调色预设 fuji_provia_400x · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-eterna-for-flog"
+name = "色彩风格 014"
+kind = "filter"
+category = "色彩风格"
+order = 13
+description = "G'MIC 调色预设 eterna_for_flog · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

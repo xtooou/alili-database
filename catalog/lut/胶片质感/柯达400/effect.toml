@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-kodak-elite-chrome-400"
+name = "柯达400"
+kind = "filter"
+category = "胶片质感"
+order = 153
+description = "G'MIC 调色预设 kodak_elite_chrome_400 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

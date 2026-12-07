@@ -1,0 +1,15 @@
+id = "alili.cn.6.05"
+name = "斜体歌词"
+language = "Chinese"
+order = 155
+offsetY = 0.3
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 500
+fontSize = 0.08
+color = "#F0F0F0"
+italic = true
+strokeWidth = 0.007
+strokeColor = "#000000"
+content = "风继续吹"

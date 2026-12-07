@@ -1,0 +1,14 @@
+id = "alili.cn.3.05"
+name = "倾斜花字"
+language = "Chinese"
+order = 125
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 800
+fontSize = 0.13
+color = "#FFE14D"
+italic = true
+strokeWidth = 0.014
+strokeColor = "#1A1A1A"
+content = "划重点"

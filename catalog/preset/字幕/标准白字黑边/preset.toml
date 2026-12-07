@@ -1,0 +1,14 @@
+id = "alili.cn.2.01"
+name = "标准白字黑边"
+language = "Chinese"
+order = 111
+offsetY = 0.32
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 500
+fontSize = 0.085
+color = "#FFFFFF"
+strokeWidth = 0.008
+strokeColor = "#000000"
+content = "这一段话要打字幕"

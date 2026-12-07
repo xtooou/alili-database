@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-victory"
+name = "色彩风格 303"
+kind = "filter"
+category = "色彩风格"
+order = 302
+description = "G'MIC 调色预设 victory · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

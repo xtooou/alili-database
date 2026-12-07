@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-flat-30"
+name = "色彩风格 057"
+kind = "filter"
+category = "色彩风格"
+order = 56
+description = "G'MIC 调色预设 flat_30 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

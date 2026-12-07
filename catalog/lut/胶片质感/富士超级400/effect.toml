@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-fuji-superia-400"
+name = "富士超级400"
+kind = "filter"
+category = "胶片质感"
+order = 553
+description = "G'MIC 调色预设 fuji_superia_400 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

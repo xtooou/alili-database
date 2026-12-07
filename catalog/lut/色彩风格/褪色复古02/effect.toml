@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-faded-retro-02"
+name = "褪色复古02"
+kind = "filter"
+category = "色彩风格"
+order = 52
+description = "G'MIC 调色预设 faded_retro_02 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

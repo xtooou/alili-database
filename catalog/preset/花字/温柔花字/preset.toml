@@ -1,0 +1,14 @@
+id = "alili.cn.3.06"
+name = "温柔花字"
+language = "Chinese"
+order = 126
+font = "站酷小薇体.ttf"
+
+[style]
+fontFamily = "站酷小薇体"
+fontWeight = 400
+fontSize = 0.12
+color = "#FDE2E4"
+strokeWidth = 0.01
+strokeColor = "#9D4E5C"
+content = "划重点"

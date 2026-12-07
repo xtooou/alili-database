@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-polaroid-690"
+name = "宝丽来690"
+kind = "filter"
+category = "胶片质感"
+order = 161
+description = "G'MIC 调色预设 polaroid_690 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-kodak-tri-x-400-5"
+name = "柯达400 6"
+kind = "filter"
+category = "胶片质感"
+order = 538
+description = "G'MIC 调色预设 kodak_tri-x_400_- · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

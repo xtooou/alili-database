@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-faded-analog"
+name = "褪色 3"
+kind = "filter"
+category = "色彩风格"
+order = 611
+description = "G'MIC 调色预设 faded_analog · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

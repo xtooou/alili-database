@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-indoor-blue"
+name = "蓝调"
+kind = "filter"
+category = "色彩风格"
+order = 69
+description = "G'MIC 调色预设 indoor_blue · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-adventure-1453"
+name = "冒险1453"
+kind = "filter"
+category = "色彩风格"
+order = 25
+description = "G'MIC 调色预设 adventure_1453 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

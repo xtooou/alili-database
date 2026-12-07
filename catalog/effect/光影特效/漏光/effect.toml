@@ -1,0 +1,42 @@
+format = 2
+
+[effect]
+id = "alili.light-leak"
+name = "暖光漏光"
+version = 2
+kind = "effect"
+category = "光影特效"
+order = 10
+intensity = "amount"
+description = "从画面右上角渗进来的暖色漏光，边缘最亮，中心不受影响。"
+
+[[param]]
+key = "amount"
+label = "强度"
+type = "float"
+min = 0.0
+max = 1.5
+default = 0.6
+step = 0.01
+
+[[param]]
+key = "width"
+label = "范围"
+type = "float"
+min = 0.3
+max = 1.2
+default = 0.8
+step = 0.01
+
+[[param]]
+key = "hue"
+label = "色调"
+type = "float"
+min = 0.0
+max = 1.0
+default = 0.08
+step = 0.01
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-rollei-ir-400"
+name = "禄来红外400"
+kind = "filter"
+category = "黑白单色"
+order = 133
+description = "G'MIC 调色预设 rollei_ir_400 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

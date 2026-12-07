@@ -1,0 +1,15 @@
+id = "alili.cn.5.08"
+name = "圆角片尾"
+language = "Chinese"
+order = 148
+
+[style]
+fontFamily = "Noto Sans CJK SC"
+fontWeight = 700
+fontSize = 0.1
+color = "#1A1A1A"
+background = "#FFE14D"
+backgroundRadius = 0.026
+backgroundPaddingX = 0.032
+backgroundPaddingY = 0.016
+content = "谢谢观看"

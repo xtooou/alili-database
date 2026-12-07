@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-dream-85"
+name = "色彩风格 051"
+kind = "filter"
+category = "色彩风格"
+order = 50
+description = "G'MIC 调色预设 dream_85 · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

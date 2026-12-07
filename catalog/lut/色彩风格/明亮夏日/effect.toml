@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-goldfx-bright-summer-heat"
+name = "明亮夏日"
+kind = "filter"
+category = "色彩风格"
+order = 678
+description = "G'MIC 调色预设 goldfx_bright_summer_heat · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

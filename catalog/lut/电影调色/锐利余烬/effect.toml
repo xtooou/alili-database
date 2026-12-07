@@ -1,0 +1,16 @@
+format = 2
+
+[effect]
+id = "alili.lut-edgyember"
+name = "锐利余烬"
+kind = "filter"
+category = "电影调色"
+order = 174
+description = "G'MIC 调色预设 edgyember · 三维查找表 13 级"
+
+[lut]
+file = "look.cube"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"
