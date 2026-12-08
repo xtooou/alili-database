@@ -1,3 +1,1 @@
-# 字体文件 11.3GB 走 Release 分卷，仓库里只留清单
-catalog/font/**
-!catalog/font/index.json
+# 字体按分类单文件存放，客户端按 raw 地址逐个下载（不再走 Release 分卷）
